@@ -1,0 +1,248 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.969558,
+     50.0236221
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Ośrodek SCSK Optima",
+    "url": "https://www.booking.com/searchresults.html?ss=O%C5%9Brodek+SCSK+Optima%2C+Krakow&checkin=2027-05-17&checkout=2027-05-19&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.937222,
+     50.06166
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-17",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Main Market Square (Rynek Główny)",
+    "url": "https://en.wikipedia.org/wiki/Main_Square,_Krak%C3%B3w"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.93641,
+     50.06147
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-17",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Town Hall Tower",
+    "url": "https://www.muzeumkrakowa.pl/branches/town-hall-tower"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.947224,
+     50.053291
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-17",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Polakowski",
+    "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.93911,
+     50.06166
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-17",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "St. Mary's Basilica",
+    "url": "http://www.mariacki.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9428,
+     50.0521
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-05-17",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Kuchnia u Doroty",
+    "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.93514,
+     50.05401
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Wawel Royal Castle",
+    "url": "https://wawel.krakow.pl/en/what-to-see"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9355,
+     50.0546
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "11:45",
+    "kind": "sight",
+    "name": "Wawel Cathedral",
+    "url": "https://www.katedra-wawelska.pl/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9475,
+     50.0502
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Marchewka z Groszkiem",
+    "url": "https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.947258,
+     50.052672
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Remuh Synagogue",
+    "url": "https://en.wikipedia.org/wiki/Remah_Synagogue"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.94861,
+     50.05139
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "16:15",
+    "kind": "sight",
+    "name": "Old Synagogue",
+    "url": "https://www.muzeumkrakowa.pl/branches/old-synagogue"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9469,
+     50.0515
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2027-05-18",
+    "time": "18:00",
+    "kind": "restaurant",
+    "name": "Kapłony i Szczeżuje",
+    "url": "https://kaplonyiszczezuje.pl/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.961621,
+     50.047462
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-05-19",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Oskar Schindler's Enamel Factory",
+    "url": "https://muzeumkrakowa.pl/en/branches/oskar-schindlers-enamel-factory"
+   }
+  }
+ ]
+}

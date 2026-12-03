@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tallinn
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-1@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T124500
+DTEND:20270512T134500
+SUMMARY:Arrive in Tallinn
+DESCRIPTION:Day 1. Ferry with Tallink Grupp AS\; see Getting there and back
+ . https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+URL:https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-2@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T143000
+DTEND:20270512T153000
+SUMMARY:Town Hall Square (Raekoja plats)
+DESCRIPTION:Day 1. Free medieval marketplace square beside the oldest town 
+ hall in the region\; wander its merchant houses and the free 15th-century 
+ Town Hall Pharmacy. https://en.wikivoyage.org/wiki/Tallinn
+GEO:59.437380;24.745530
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-3@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T153000
+DTEND:20270512T170000
+SUMMARY:Toompea Castle
+DESCRIPTION:Day 1. Dane-built medieval castle now housing the Estonian Parl
+ iament\; see the Tall Hermann and Landskrone towers (indoor\, good if the 
+ weather turns)\; leave in time for its 16:00 close. https://en.wikipedia.o
+ rg/wiki/Toompea_Castle
+GEO:59.435610;24.737430
+URL:https://en.wikipedia.org/wiki/Toompea_Castle
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-4@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T170000
+DTEND:20270512T181000
+SUMMARY:Kiek in de Kök
+DESCRIPTION:Day 1. 15th-century artillery tower giving access to the old ba
+ stion tunnels under Toompea (opens 11:00 May-Sep\, so it fits after lunch)
+ . https://linnamuuseum.ee/kiek-de-kok/
+GEO:59.434701;24.741266
+URL:https://linnamuuseum.ee/kiek-de-kok/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-5@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T181000
+DTEND:20270512T190000
+SUMMARY:Estonian Knighthood House
+DESCRIPTION:Day 1. Green Renaissance-revival palace on Pikk 40 housing the 
+ Estonian Academy of Arts\; a free look at the Old Town's grandest facade b
+ efore dinner. https://en.wikivoyage.org/wiki/Tallinn
+GEO:59.437110;24.740140
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-6@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270512T190000
+DTEND:20270512T200000
+SUMMARY:Aed
+DESCRIPTION:Day 1. Organic/Demeter bistro next to Town Hall Square for a lo
+ wer-than-tourist dinner\; it opens 12:00-00:00 on Wednesdays and has full 
+ vegan options. https://en.wikivoyage.org/wiki/Tallinn
+GEO:59.437200;24.742850
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-7@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270513T093000
+DTEND:20270513T110000
+SUMMARY:Estonian History Museum (Great Guild Hall)
+DESCRIPTION:Day 2. 11\,000 years of Estonian history in the medieval Great 
+ Guild Hall\; a solid rainy-morning indoor stop (opens 10:00). https://ajal
+ oomuuseum.ee/suurgildi-hoone
+GEO:59.438290;24.745640
+URL:https://ajaloomuuseum.ee/suurgildi-hoone
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-8@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270513T113000
+DTEND:20270513T130000
+SUMMARY:City Wall and Helleman Tower
+DESCRIPTION:Day 2. Climbable medieval wall section and three towers (incl. 
+ Helleman/Tõnismäe for the best rooftop views)\; open Th-Mo 11:00-17:00\,
+  so it starts right on time on this rainy Thursday. https://en.wikivoyage.
+ org/wiki/Tallinn
+GEO:59.437472;24.749805
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-9@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270513T130000
+DTEND:20270513T134500
+SUMMARY:Kohvik Energia
+DESCRIPTION:Day 2. Old-fashioned cafeteria for a cheap indoor lunch: an Est
+ onian soup plus a sandwich and a pastry (€1-10). https://en.wikivoyage.o
+ rg/wiki/Tallinn
+GEO:59.434970;24.755870
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-10@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270513T140000
+DTEND:20270513T153000
+SUMMARY:St. Nicholas Church (Niguliste)
+DESCRIPTION:Day 2. Gothic church-turned-art-museum\, home of Bernt Notke's 
+ 1633 Danse Macabre altarpiece\; a calm rainy-afternoon indoor stop. https:
+ //nigulistemuuseum.ekm.ee/en/st-nicholas-church/
+GEO:59.435910;24.742690
+URL:https://nigulistemuuseum.ekm.ee/en/st-nicholas-church/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-11@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270513T180000
+DTEND:20270513T190000
+SUMMARY:Kohvik Moon
+DESCRIPTION:Day 2. Traditional Estonian food with a Russian influence for d
+ inner (mains €10-20)\; reservations recommended on a busy rainy Thursday
+ . https://en.wikivoyage.org/wiki/Tallinn
+GEO:59.445100;24.747800
+URL:https://en.wikivoyage.org/wiki/Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-12-to-2027-05-14-12@trip-planner
+DTSTAMP:20261203T154624Z
+DTSTART:20270514T102800
+DTEND:20270514T112800
+SUMMARY:Depart from Tallinn
+DESCRIPTION:Day 3. Ferry with Viking Line\; see Getting there and back. htt
+ ps://www.vikingline.com/find-your-trip/trips-for-individuals/
+URL:https://www.vikingline.com/find-your-trip/trips-for-individuals/
+END:VEVENT
+END:VCALENDAR

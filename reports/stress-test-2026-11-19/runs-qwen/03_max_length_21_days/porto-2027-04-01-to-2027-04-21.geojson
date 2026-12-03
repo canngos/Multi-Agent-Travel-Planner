@@ -1,0 +1,1312 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6087,
+     41.1587
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Faria 7: Private Modern Comfort",
+    "url": "https://www.airbnb.com/rooms/29490609?check_in=2027-04-01&check_out=2027-04-21&adults=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6097,
+     41.1455
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-04-01",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "São Bento Railway Station",
+    "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Bento_railway_station"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6149,
+     41.1468
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-04-01",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Livraria Lello",
+    "url": "https://en.wikipedia.org/wiki/Livraria_Lello"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6057,
+     41.1292
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-04-01",
+    "time": "17:30",
+    "kind": "sight",
+    "name": "Vila Nova de Gaia (Port wine cellars day trip)",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6283,
+     41.1477
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-04-01",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Antiqvvm",
+    "url": "http://www.antiqvvm.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6146,
+     41.1457
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-04-02",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Torre dos Clérigos (Clérigos Tower)",
+    "url": "http://www.torredosclerigos.pt/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6137131,
+     41.1452211
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-04-02",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Taberna Folias de Baco",
+    "url": "http://www.tabernafoliasdebaco.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6159,
+     41.1447
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-04-02",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Centro Português de Fotografia (Portuguese Photography Centre)",
+    "url": "https://cpf.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.611778,
+     41.149167
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-04-02",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Cervejaria Brasão Aliados",
+    "url": "https://www.brasao.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6157,
+     41.1414
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-04-03",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Palácio da Bolsa (Stock Exchange Palace)",
+    "url": "https://en.wikipedia.org/wiki/Pal%C3%A1cio_da_Bolsa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6060587,
+     41.1509425
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-04-03",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Taberna do Doutor",
+    "url": "https://taberna-do-doutor.negocio.site/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6131,
+     41.1403
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-04-03",
+    "time": "16:00",
+    "kind": "free",
+    "name": "Afternoon walk around the Baixa and Ribeira",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6052189,
+     41.1467248
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-04-03",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Casa Das Tortas",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6112,
+     41.1428
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 4,
+    "date": "2027-04-04",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Sé do Porto (Porto Cathedral)",
+    "url": "https://en.wikipedia.org/wiki/Porto_Cathedral"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6125721,
+     41.1473333
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 4,
+    "date": "2027-04-04",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Laurear",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6131,
+     41.1403
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-04-04",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Ribeira (Porto riverfront & historic centre)",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6057,
+     41.1292
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-04-04",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near Gaia",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.616,
+     41.141
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 5,
+    "date": "2027-04-05",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Igreja de São Francisco",
+    "url": "https://en.wikipedia.org/wiki/Church_of_S%C3%A3o_Francisco_(Porto)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.605811,
+     41.14667
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 5,
+    "date": "2027-04-05",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Maus Hábitos",
+    "url": "http://www.maushabitos.com/restaurant/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6129,
+     41.1376
+    ]
+   },
+   "properties": {
+    "order": 19,
+    "day": 5,
+    "date": "2027-04-05",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Teleférico de Gaia",
+    "url": "https://gaiacablecar.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.615,
+     41.1408
+    ]
+   },
+   "properties": {
+    "order": 20,
+    "day": 5,
+    "date": "2027-04-05",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "O Comercial",
+    "url": "https://ocomercial.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6153,
+     41.1401
+    ]
+   },
+   "properties": {
+    "order": 21,
+    "day": 6,
+    "date": "2027-04-06",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Museu do Vinho do Porto (Porto Wine Museum)",
+    "url": "https://www.cm-porto.pt/cultura/museus-e-arquivos/museu-do-vinho-do-porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6034339,
+     41.1492386
+    ]
+   },
+   "properties": {
+    "order": 22,
+    "day": 6,
+    "date": "2027-04-06",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Estrela do Oriente",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6105,
+     41.147
+    ]
+   },
+   "properties": {
+    "order": 23,
+    "day": 6,
+    "date": "2027-04-06",
+    "time": "14:00",
+    "kind": "free",
+    "name": "Indoor afternoon: Rua de Santa Catarina arcades and shops",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6118,
+     41.1492
+    ]
+   },
+   "properties": {
+    "order": 24,
+    "day": 6,
+    "date": "2027-04-06",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6155,
+     41.142
+    ]
+   },
+   "properties": {
+    "order": 25,
+    "day": 7,
+    "date": "2027-04-07",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Port Wine Institute (Instituto dos Vinhos do Porto)",
+    "url": "http://www.ivp.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.60967,
+     41.14834
+    ]
+   },
+   "properties": {
+    "order": 26,
+    "day": 7,
+    "date": "2027-04-07",
+    "time": "13:30",
+    "kind": "cafe",
+    "name": "Confeitaria e Pastelaria Moura",
+    "url": "https://confeitariamoura.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.60967,
+     41.14834
+    ]
+   },
+   "properties": {
+    "order": 27,
+    "day": 7,
+    "date": "2027-04-07",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6071,
+     41.1492
+    ]
+   },
+   "properties": {
+    "order": 28,
+    "day": 8,
+    "date": "2027-04-08",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Mercado do Bolhão",
+    "url": "https://mercadobolhao.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.609833,
+     41.150628
+    ]
+   },
+   "properties": {
+    "order": 29,
+    "day": 8,
+    "date": "2027-04-08",
+    "time": "12:30",
+    "kind": "cafe",
+    "name": "Chafariz da Trindade",
+    "url": "https://www.openstreetmap.org/node/2904182462"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.609833,
+     41.150628
+    ]
+   },
+   "properties": {
+    "order": 30,
+    "day": 8,
+    "date": "2027-04-08",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6079,
+     41.1384
+    ]
+   },
+   "properties": {
+    "order": 31,
+    "day": 9,
+    "date": "2027-04-09",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Mosteiro da Serra do Pilar",
+    "url": "https://en.wikipedia.org/wiki/Monastery_of_Serra_do_Pilar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6079,
+     41.1384
+    ]
+   },
+   "properties": {
+    "order": 32,
+    "day": 9,
+    "date": "2027-04-09",
+    "time": "13:30",
+    "kind": "free",
+    "name": "Lunch near Gaia",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.61,
+     41.134
+    ]
+   },
+   "properties": {
+    "order": 33,
+    "day": 9,
+    "date": "2027-04-09",
+    "time": "16:00",
+    "kind": "free",
+    "name": "Douro riverside walk back to Porto",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.612,
+     41.144
+    ]
+   },
+   "properties": {
+    "order": 34,
+    "day": 9,
+    "date": "2027-04-09",
+    "time": "20:00",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6218,
+     41.1485
+    ]
+   },
+   "properties": {
+    "order": 35,
+    "day": 10,
+    "date": "2027-04-10",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Museu Nacional Soares dos Reis",
+    "url": "http://www.museusoaresdosreis.gov.pt/en-GB/Museum/ContentList.aspx"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6143,
+     41.1471
+    ]
+   },
+   "properties": {
+    "order": 36,
+    "day": 10,
+    "date": "2027-04-10",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Galeria de Paris Restaurante Bar",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.626,
+     41.1469
+    ]
+   },
+   "properties": {
+    "order": 37,
+    "day": 10,
+    "date": "2027-04-10",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Jardins do Palácio de Cristal (Pavilhão Rosa Mota)",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.626,
+     41.1469
+    ]
+   },
+   "properties": {
+    "order": 38,
+    "day": 10,
+    "date": "2027-04-10",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6594,
+     41.1593
+    ]
+   },
+   "properties": {
+    "order": 39,
+    "day": 11,
+    "date": "2027-04-11",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Fundação de Serralves",
+    "url": "http://www.serralves.pt/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6594,
+     41.1593
+    ]
+   },
+   "properties": {
+    "order": 40,
+    "day": 11,
+    "date": "2027-04-11",
+    "time": "13:00",
+    "kind": "free",
+    "name": "Lunch at the Serralves restaurant",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6594,
+     41.1593
+    ]
+   },
+   "properties": {
+    "order": 41,
+    "day": 11,
+    "date": "2027-04-11",
+    "time": "18:00",
+    "kind": "free",
+    "name": "Tea and light dinner at Serralves",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6308,
+     41.1589
+    ]
+   },
+   "properties": {
+    "order": 42,
+    "day": 12,
+    "date": "2027-04-12",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Casa da Música",
+    "url": "https://www.casadamusica.com/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6308,
+     41.1589
+    ]
+   },
+   "properties": {
+    "order": 43,
+    "day": 12,
+    "date": "2027-04-12",
+    "time": "12:30",
+    "kind": "free",
+    "name": "Lunch near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.626,
+     41.1469
+    ]
+   },
+   "properties": {
+    "order": 44,
+    "day": 12,
+    "date": "2027-04-12",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6105,
+     41.147
+    ]
+   },
+   "properties": {
+    "order": 45,
+    "day": 13,
+    "date": "2027-04-13",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Indoor morning: Rua de Santa Catarina arcades and cafés",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.60967,
+     41.14834
+    ]
+   },
+   "properties": {
+    "order": 46,
+    "day": 13,
+    "date": "2027-04-13",
+    "time": "12:30",
+    "kind": "cafe",
+    "name": "Confeitaria e Pastelaria Moura",
+    "url": "https://confeitariamoura.pt/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6105,
+     41.147
+    ]
+   },
+   "properties": {
+    "order": 47,
+    "day": 13,
+    "date": "2027-04-13",
+    "time": "15:00",
+    "kind": "free",
+    "name": "Rainy indoor afternoon: Rua de Santa Catarina and cafés",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6105,
+     41.147
+    ]
+   },
+   "properties": {
+    "order": 48,
+    "day": 13,
+    "date": "2027-04-13",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.608071,
+     41.150226
+    ]
+   },
+   "properties": {
+    "order": 49,
+    "day": 14,
+    "date": "2027-04-14",
+    "time": "10:00",
+    "kind": "cafe",
+    "name": "Padaria Cristo Rei",
+    "url": "https://www.cristorei.com.pt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6057,
+     41.1292
+    ]
+   },
+   "properties": {
+    "order": 50,
+    "day": 14,
+    "date": "2027-04-14",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near Gaia",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6166,
+     41.1469
+    ]
+   },
+   "properties": {
+    "order": 51,
+    "day": 15,
+    "date": "2027-04-15",
+    "time": "10:30",
+    "kind": "cafe",
+    "name": "Café Piolho",
+    "url": "http://www.cafepiolho.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6057,
+     41.1292
+    ]
+   },
+   "properties": {
+    "order": 52,
+    "day": 15,
+    "date": "2027-04-15",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near Gaia",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.612,
+     41.144
+    ]
+   },
+   "properties": {
+    "order": 53,
+    "day": 16,
+    "date": "2027-04-16",
+    "time": "10:00",
+    "kind": "free",
+    "name": "Walk from the Airbnb to the Douro and back",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.612,
+     41.144
+    ]
+   },
+   "properties": {
+    "order": 54,
+    "day": 16,
+    "date": "2027-04-16",
+    "time": "13:00",
+    "kind": "free",
+    "name": "Light lunch by the Douro",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6721,
+     41.1502
+    ]
+   },
+   "properties": {
+    "order": 55,
+    "day": 16,
+    "date": "2027-04-16",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Pedro Lemos",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.612,
+     41.144
+    ]
+   },
+   "properties": {
+    "order": 56,
+    "day": 17,
+    "date": "2027-04-17",
+    "time": "13:00",
+    "kind": "free",
+    "name": "Light lunch by the river",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6057,
+     41.1292
+    ]
+   },
+   "properties": {
+    "order": 57,
+    "day": 17,
+    "date": "2027-04-17",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near Gaia",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6887,
+     41.1734
+    ]
+   },
+   "properties": {
+    "order": 58,
+    "day": 18,
+    "date": "2027-04-18",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Foz do Douro (oceanfront, surf & sunset)",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6887,
+     41.1734
+    ]
+   },
+   "properties": {
+    "order": 59,
+    "day": 18,
+    "date": "2027-04-18",
+    "time": "13:30",
+    "kind": "free",
+    "name": "Lunch near Foz",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6887,
+     41.1734
+    ]
+   },
+   "properties": {
+    "order": 60,
+    "day": 18,
+    "date": "2027-04-18",
+    "time": "19:30",
+    "kind": "free",
+    "name": "Dinner near Foz",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0805,
+     41.27
+    ]
+   },
+   "properties": {
+    "order": 61,
+    "day": 19,
+    "date": "2027-04-19",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Amarante (historic town day trip)",
+    "url": "https://en.wikivoyage.org/wiki/Porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.0805,
+     41.27
+    ]
+   },
+   "properties": {
+    "order": 62,
+    "day": 19,
+    "date": "2027-04-19",
+    "time": "13:30",
+    "kind": "free",
+    "name": "Lunch near Amarante",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.61,
+     41.1455
+    ]
+   },
+   "properties": {
+    "order": 63,
+    "day": 19,
+    "date": "2027-04-19",
+    "time": "20:00",
+    "kind": "free",
+    "name": "Dinner back in the centre",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6131,
+     41.1403
+    ]
+   },
+   "properties": {
+    "order": 64,
+    "day": 20,
+    "date": "2027-04-20",
+    "time": "10:00",
+    "kind": "free",
+    "name": "Farewalk of the Baixa/Ribeira tiles",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.60988,
+     41.150637
+    ]
+   },
+   "properties": {
+    "order": 65,
+    "day": 20,
+    "date": "2027-04-20",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Tasca do Nuno",
+    "url": "https://globaltripdiaries.com/where-to-eat-in-porto"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6009,
+     41.1474
+    ]
+   },
+   "properties": {
+    "order": 66,
+    "day": 20,
+    "date": "2027-04-20",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Euskalduna Studio",
+    "url": "http://www.euskaldunastudio.pt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6105,
+     41.147
+    ]
+   },
+   "properties": {
+    "order": 67,
+    "day": 21,
+    "date": "2027-04-21",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Indoor browse of Rua de Santa Catarina shops",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6087,
+     41.1587
+    ]
+   },
+   "properties": {
+    "order": 68,
+    "day": 21,
+    "date": "2027-04-21",
+    "time": "12:30",
+    "kind": "free",
+    "name": "Lunch near the centre",
+    "url": null
+   }
+  }
+ ]
+}

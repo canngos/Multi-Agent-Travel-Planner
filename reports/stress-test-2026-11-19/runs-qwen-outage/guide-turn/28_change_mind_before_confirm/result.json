@@ -1,0 +1,218 @@
+{
+ "id": "28_change_mind_before_confirm",
+ "title": "Changes destination and dates twice before confirming",
+ "turns": [
+  {
+   "user": "3 days in Madrid, 2 adults from Helsinki, 3-5 June 2027, mid budget 1500 euros.",
+   "seconds": 15.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip summary:\n\n- **Destination:** Madrid, Spain\n- **Dates:** 03 Jun – 05 Jun 2027 (3 days and 2 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** Mid, 1,500 € total\n\nEverything look good? Once you confirm, I'll hand it over to the planning team to find flights, a stay, sights and food for you."
+    }
+   ]
+  },
+  {
+   "user": "Actually, make it Seville instead.",
+   "seconds": 15.2,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Sure, swapping in Seville! Here's the updated summary:\n\n- **Destination:** Seville, Spain\n- **Dates:** 03 Jun – 05 Jun 2027 (3 days and 2 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** Mid, 1,500 € total\n\nDoes this look right? Once you confirm, I'll hand it over to the planning team."
+    }
+   ]
+  },
+  {
+   "user": "Hmm no, Valencia, and 4 days: 3-6 June. Budget 1800.",
+   "seconds": 32.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Updated to Valencia! Here's the new summary:\n\n- **Destination:** Valencia, Spain\n- **Dates:** 03 Jun – 06 Jun 2027 (4 days and 3 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** Mid, 1,800 € total\n\nDoes this look right? Once you confirm, I'll hand it over to the planning team."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1362.5,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Valencia (2027-06-03 to 2027-06-06)**\n\n- **Outbound:** Finnair, Wizz Air Malta flight 2027-06-03 06:45-14:45, 349 EUR\n- **Return:** Lufthansa flight 2027-06-06 18:00-01:35 (+1 day, 6 h 35 min), 406 EUR\n- **Stay:** Room with private bathroom in VLC (la Raïosa), 285 EUR in total\n\n- **Day 1 (Thu 2027-06-03):** 14:45 Arrive in Valencia · 16:45 Catedral de Santa Maria de València (Valencia Cathedral) · 18:15 Micalet (Miguelete tower)\n- **Day 2 (Fri 2027-06-04):** 10:00 L'Oceanogràfic · 13:30 Alquería del Pou · 15:30 El Museu de les Ciències Príncep Felip · 20:00 Taberna Comer Beber Amar\n- **Day 3 (Sat 2027-06-05):** 10:00 Llotja de la Seda (Silk Exchange) · 13:00 Central Bar · 16:00 Museu Nacional de Ceràmica (Palau del Marqués de Dos Aguas) · 20:00 Bodega La Rentaora\n- **Day 4 (Sun 2027-06-06):** 09:30 Centre Arqueològic de l'Almoina · 11:45 Mercat de Colón · 14:00 Torres de Serranos · 18:00 Depart from Valencia\n\nEstimated total: 1565 EUR (budget 1800 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 1806.7,
+   "replies": []
+  }
+ ],
+ "errors": [
+  "concierge: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn 'Looks good, please write the guide.': InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 05 Jun 2027, 3 days and 2 nights.",
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 05 Jun 2027, 3 days and 2 nights.",
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 06 Jun 2027, 4 days and 3 nights.",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504"
+ ],
+ "tool_calls": 50,
+ "agents": {
+  "concierge": {
+   "events": 20,
+   "tool_calls": 9,
+   "first": 6.044653900084086,
+   "last": 3232.18137190002
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 92.71279550006147,
+   "last": 1425.534313100041
+  },
+  "food_agent": {
+   "events": 13,
+   "tool_calls": 7,
+   "first": 103.39796140010003,
+   "last": 510.6117688000668
+  },
+  "airbnb_searcher": {
+   "events": 8,
+   "tool_calls": 3,
+   "first": 110.13690310006496,
+   "last": 356.951257500099
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 111.21702680003364,
+   "last": 379.50394520000555
+  },
+  "culture_agent": {
+   "events": 11,
+   "tool_calls": 8,
+   "first": 113.38274740008637,
+   "last": 445.8964343999978
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 113.59886950009968,
+   "last": 341.11115960008465
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 121.5083600000944,
+   "last": 379.65099520003423
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 356.9519354000222,
+   "last": 356.9519354000222
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 379.6520631000167,
+   "last": 379.6520631000167
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 510.6263826000504,
+   "last": 510.6263826000504
+  },
+  "itinerary_writer": {
+   "events": 28,
+   "tool_calls": 11,
+   "first": 510.62654399999883,
+   "last": 1324.6783209000714
+  },
+  "plan_critic": {
+   "events": 14,
+   "tool_calls": 4,
+   "first": 756.993793200003,
+   "last": 1425.5337849000935
+  }
+ },
+ "seconds": 3232.2,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Valencia",
+  "start_date": "2027-06-03",
+  "end_date": "2027-06-06",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 1800.0,
+  "interests": [],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 39.46971,
+  "destination_lon": -0.37634,
+  "destination_country": "Spain",
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 1564.8,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": null,
+   "issue": "research_unreadable",
+   "detail": "food_findings is not valid JSON, so its places and prices could not be checked."
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  },
+  {
+   "day": 2,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:30-20:00.",
+   "alternatives": [
+    {
+     "name": "Ciutat de les Arts i les Ciències (City of Arts and Sciences)",
+     "kind": "sight",
+     "km": 0.1,
+     "hours": "Call centre: Mon-Fri 09:00-20:00, Sat 10:00-20:00, Sun 10:00-15:00; venues differ",
+     "ticket_eur": null,
+     "budget_tier": null
+    },
+    {
+     "name": "L'Umbracle",
+     "kind": "sight",
+     "km": 0.4,
+     "hours": null,
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "schema_ok": false,
+  "schema_problems": [
+   "stay: url: Input should be a valid string"
+  ],
+  "days_match": true,
+  "ungrounded": []
+ }
+}

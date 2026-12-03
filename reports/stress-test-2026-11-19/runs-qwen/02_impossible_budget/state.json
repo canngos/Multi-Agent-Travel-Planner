@@ -1,0 +1,27 @@
+{
+ "concierge_pending_brief": {
+  "invocation_id": "e-59c5de31-c72e-42a8-85aa-ca7402426eac",
+  "brief": {
+   "origin": "helsinki",
+   "destination": "reykjavik",
+   "start_date": "2027-03-10",
+   "end_date": "2027-03-14",
+   "travellers": 2,
+   "budget_tier": "mid",
+   "total_budget_eur": 200.0,
+   "interests": [],
+   "origin_lat": 60.16662,
+   "origin_lon": 24.94354,
+   "destination_lat": 64.14598,
+   "destination_lon": -21.94224,
+   "destination_country": "iceland",
+   "avoid_modes": [],
+   "requirements": [],
+   "own_accommodation": false,
+   "own_car": false,
+   "day_start": null,
+   "day_end": null,
+   "pace": null
+  }
+ }
+}

@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Longyearbyen
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-1@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270114T235000
+DTEND:20270115T005000
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Flight with Finnair\, SAS\; see Getting there and back. 
+ https://kiwi.com/u/jtrpgy52sq
+URL:https://kiwi.com/u/jtrpgy52sq
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-2@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T113000
+DTEND:20270115T123000
+SUMMARY:Arrive in Longyearbyen
+DESCRIPTION:Day 2. Flight with Finnair\, SAS\; see Getting there and back. 
+ https://kiwi.com/u/jtrpgy52sq
+URL:https://kiwi.com/u/jtrpgy52sq
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-3@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T130000
+DTEND:20270115T140000
+SUMMARY:Stationen
+DESCRIPTION:Day 2. Whale-hunting-station themed bar\; order burgers\, fish 
+ or whale — open for lunch 11:00–15:00. https://en.wikivoyage.org/wiki/
+ Longyearbyen
+GEO:78.218756;15.640600
+URL:https://en.wikivoyage.org/wiki/Longyearbyen
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-4@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T143000
+DTEND:20270115T160000
+SUMMARY:WildPhoto Travel (Arctic photo gallery)
+DESCRIPTION:Day 2. Free-entry gallery of Arctic wildlife\; a good warm-up i
+ n town (open Fri 12:00–17:30). https://wildphoto.com/
+GEO:78.220756;15.641569
+URL:https://wildphoto.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-5@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T163000
+DTEND:20270115T171500
+SUMMARY:24-Hour Sundial
+DESCRIPTION:Day 2. Easy landmark of the town's polar identity\; decorative 
+ in polar night but a quick walk to it. https://en.wikivoyage.org/wiki/Long
+ yearbyen
+GEO:78.222300;15.629700
+URL:https://en.wikivoyage.org/wiki/Longyearbyen
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-6@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T171500
+DTEND:20270115T184500
+SUMMARY:Gruve 1A (Amerikagruva) Historic Mine
+DESCRIPTION:Day 2. Abandoned 1906 coal mine high in Longyeardalen above the
+  church — best seen from the approach walk. https://opentripmap.com/en/c
+ ard/W686576331
+GEO:78.217087;15.599052
+URL:https://opentripmap.com/en/card/W686576331
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-7@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T190000
+DTEND:20270115T200000
+SUMMARY:Barentz Pub & Spiseri
+DESCRIPTION:Day 2. The world's northernmost bar\; steak and burgers\, often
+  live music (open until 02:00). https://hurtigrutensvalbard.com/no/restaur
+ anter/barentz-gastropub
+GEO:78.220839;15.648400
+URL:https://hurtigrutensvalbard.com/no/restauranter/barentz-gastropub
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-8@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270115T210000
+DTEND:20270115T223000
+SUMMARY:Adventdalen Northern Lights Tour (Chasing the Dancing Aurora)
+DESCRIPTION:Day 2. Guided 21:00 aurora chase into Adventdalen and up to the
+  Seed Vault area — at its best in January polar night (book in advance\,
+  subject to aurora conditions). https://www.visitnorway.com/listings/chasi
+ ng-the-dancing-aurora-(northern-lights)-longyearbyen-guiding/268018
+GEO:78.235000;15.490000
+URL:https://www.visitnorway.com/listings/chasing-the-dancing-aurora-(northe
+ rn-lights)-longyearbyen-guiding/268018
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-9@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270116T093000
+DTEND:20270116T110000
+SUMMARY:North Pole Expedition Museum (Spitsbergen Airship Museum)
+DESCRIPTION:Day 3. Dirigible polar-exploration ephemera\; opens 09:00 (open
+  Mo–Su). https://en.wikipedia.org/wiki/Spitsbergen%20Airship%20Museum
+GEO:78.223319;15.653519
+URL:https://en.wikipedia.org/wiki/Spitsbergen%20Airship%20Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-10@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270116T111500
+DTEND:20270116T124500
+SUMMARY:Svalbard Museum
+DESCRIPTION:Day 3. Main museum — 'Life in Light and Ice'\, whaling and co
+ al-mining history and arctic fauna (open Mo–Su 10:00–17:00). https://e
+ n.wikipedia.org/wiki/Svalbard%20Museum
+GEO:78.222378;15.652313
+URL:https://en.wikipedia.org/wiki/Svalbard%20Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-11@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270116T133000
+DTEND:20270116T143000
+SUMMARY:Fruene AS
+DESCRIPTION:Day 3. Café lunch — daily specials such as soup or Thai\, pl
+ us espresso (open Sat 10:00–17:00). https://en.wikivoyage.org/wiki/Longy
+ earbyen
+GEO:78.218756;15.640600
+URL:https://en.wikivoyage.org/wiki/Longyearbyen
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-12@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270116T150000
+DTEND:20270116T163000
+SUMMARY:Arctic Husky Travellers – Mountain Dog Sledding (Bolterdalen/Brei
+ nosa)
+DESCRIPTION:Day 3. Picked up in town\, driven to the Bolterdalen farm and u
+ p to ~400 m to ride two-per-sled with fjord views — the main husky-sledd
+ ing experience (book in advance). https://huskytravellers.com/winter-trips
+ /mountain-dog-sledding
+GEO:78.220000;15.590000
+URL:https://huskytravellers.com/winter-trips/mountain-dog-sledding
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-13@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270116T190000
+DTEND:20270116T200000
+SUMMARY:Vinterhagen Restaurant & Peisen Bar
+DESCRIPTION:Day 3. Formal Arctic dinner — expect salmon\, whale and seal 
+ as the main meats. https://en.wikivoyage.org/wiki/Longyearbyen
+GEO:78.222067;15.633351
+URL:https://en.wikivoyage.org/wiki/Longyearbyen
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-14@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270117T083000
+DTEND:20270117T100000
+SUMMARY:Svalbard Church
+DESCRIPTION:Day 4. Always open\; the northernmost-at-construction red woode
+ n church — a short coffee-and-cookie stop\, done by ~09:15. https://en.w
+ ikipedia.org/wiki/Svalbard_Church
+GEO:78.219830;15.618279
+URL:https://en.wikipedia.org/wiki/Svalbard_Church
+END:VEVENT
+BEGIN:VEVENT
+UID:longyearbyen-2027-01-14-to-2027-01-17-15@trip-planner
+DTSTAMP:20261203T154731Z
+DTSTART:20270117T121000
+DTEND:20270117T131000
+SUMMARY:Depart from Longyearbyen
+DESCRIPTION:Day 4. Flight with Norwegian Air Shuttle\, Norwegian Air Sweden
+ \; see Getting there and back. https://kiwi.com/u/hxr2t2jt9v
+URL:https://kiwi.com/u/hxr2t2jt9v
+END:VEVENT
+END:VCALENDAR

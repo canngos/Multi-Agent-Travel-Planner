@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Riga
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-1@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270521T151500
+DTEND:20270521T153000
+SUMMARY:Arrive in Riga
+DESCRIPTION:Day 1. Bus with FlixBus-eu\; see Getting there and back. https:
+ //global.flixbus.com
+URL:https://global.flixbus.com
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-2@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270521T153000
+DTEND:20270521T170000
+SUMMARY:House of the Blackheads
+DESCRIPTION:Day 1. Medieval guild hall on Town Hall Square\; open Fri 10:00
+ -16:00\, so drop your bags at the hotel quickly and be at the door by 15:3
+ 0 for the ballroom and wine-cellar museum before it closes. https://en.wik
+ ipedia.org/wiki/House_of_the_Blackheads_(Riga)
+GEO:56.947127;24.106812
+URL:https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-3@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270521T180000
+DTEND:20270521T190000
+SUMMARY:Lido Alus sēta
+DESCRIPTION:Day 1. Low-budget Latvian dinner in a beer garden\; try kotlete
+ s (cutlets) or grey peas with bacon\, mains ~€5-7. https://www.openstree
+ tmap.org/node/3575097196
+GEO:56.948241;24.106398
+URL:https://www.openstreetmap.org/node/3575097196
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-4@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270521T203000
+DTEND:20270521T220000
+SUMMARY:Old Town (Vecrīga) nightlife streets
+DESCRIPTION:Day 1. Bar-hop the cobblestone streets around Livu laukums (Kal
+ ku\, Aldaru\, Palasta iela)\; Fri nights are lively. https://neontrails.co
+ m/latvia/rīga-party-districts-map
+GEO:56.947500;24.109444
+URL:https://neontrails.com/latvia/rīga-party-districts-map
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-5@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270521T220000
+DTEND:20270521T230000
+SUMMARY:O'Paps Pub
+DESCRIPTION:Day 1. Budget pub with outdoor seating near Livu laukums\, open
+  till 04:00 on Friday. https://www.openstreetmap.org/node/1826026292
+GEO:56.948798;24.107852
+URL:https://www.openstreetmap.org/node/1826026292
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-6@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T100000
+DTEND:20270522T113000
+SUMMARY:Riga Art Nouveau Centre (Alberta iela 12)
+DESCRIPTION:Day 2. 1905 Art Nouveau apartment museum\, the flagship for you
+ r style interest\; open from 10:00 (entrance via Strēlnieku iela corner).
+  https://jugendstils.riga.lv/
+GEO:56.959610;24.108517
+URL:https://jugendstils.riga.lv/
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-7@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T120000
+DTEND:20270522T130000
+SUMMARY:Alberta iela Art Nouveau streets
+DESCRIPTION:Day 2. Free walking route along Alberta and around the Freedom 
+ Monument\, dense with Eisenstein façades\; a quick stroll in the rain wor
+ ks well. https://en.wikivoyage.org/wiki/Riga/Centrs
+URL:https://en.wikivoyage.org/wiki/Riga/Centrs
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-8@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T130000
+DTEND:20270522T140000
+SUMMARY:Key to Riga
+DESCRIPTION:Day 2. Regional-cuisine lunch en route back toward the Old Town
+  (mid-priced). https://www.openstreetmap.org/node/445460372
+GEO:56.950008;24.105671
+URL:https://www.openstreetmap.org/node/445460372
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-9@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T150000
+DTEND:20270522T163000
+SUMMARY:Museum of the Occupation of Latvia
+DESCRIPTION:Day 2. Austere museum on Latvia's 20th-century history\; open d
+ aily 10:00-18:00\, a solid indoor stop in the rain. https://okupacijasmuze
+ js.lv/
+GEO:56.946764;24.106792
+URL:https://okupacijasmuzejs.lv/
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-10@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T173000
+DTEND:20270522T183000
+SUMMARY:Art Museum Riga Bourse
+DESCRIPTION:Day 2. World-art collection in the former stock exchange\; open
+  Sat 10:00-18:00\, last entry just before closing. https://opentripmap.com
+ /en/card/R9248240
+GEO:56.950063;24.104944
+URL:https://opentripmap.com/en/card/R9248240
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-11@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T183000
+DTEND:20270522T193000
+SUMMARY:Neiburgs
+DESCRIPTION:Day 2. Long-standing regional-Latvian dinner\; try sklandrausis
+  or griķi with cottage cheese (biezpiens). https://www.openstreetmap.org/
+ node/3172202148
+GEO:56.948510;24.105664
+URL:https://www.openstreetmap.org/node/3172202148
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-12@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270522T203000
+DTEND:20270522T213000
+SUMMARY:Victory Pub
+DESCRIPTION:Day 2. Cheap late-night drinks in the Old Town\, open till 06:0
+ 0 on Saturday. https://www.openstreetmap.org/node/4583709876
+GEO:56.948772;24.106669
+URL:https://www.openstreetmap.org/node/4583709876
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-13@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270523T083000
+DTEND:20270523T100000
+SUMMARY:Riga Central Market
+DESCRIPTION:Day 3. Zeppelin-hangar market\, Europe's largest\; grab smoked 
+ sprats on rye bread (rupjmaize) and a cottage-cheese (biezpiens) stop befo
+ re heading to the bus station (just behind the railway station). https://e
+ n.wikipedia.org/wiki/Riga_Central_Market
+GEO:56.943710;24.114904
+URL:https://en.wikipedia.org/wiki/Riga_Central_Market
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-21-to-2027-05-23-14@trip-planner
+DTSTAMP:20261203T150335Z
+DTSTART:20270523T103000
+DTEND:20270523T113000
+SUMMARY:Depart from Riga
+DESCRIPTION:Day 3. Bus with FlixBus-eu\; see Getting there and back. https:
+ //global.flixbus.com
+URL:https://global.flixbus.com
+END:VEVENT
+END:VCALENDAR

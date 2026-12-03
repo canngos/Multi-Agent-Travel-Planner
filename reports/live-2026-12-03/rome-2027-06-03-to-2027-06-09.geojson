@@ -1,0 +1,609 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4759534,
+     41.908438
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Palazzo Ripetta",
+    "url": "https://www.booking.com/searchresults.html?ss=Palazzo+Ripetta%2C+Rome&checkin=2027-06-03&checkout=2027-06-09&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.484586,
+     41.893142
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "13:00",
+    "kind": "sight",
+    "name": "Mamertine Prison (Carcere Mamertino)",
+    "url": "https://en.wikipedia.org/wiki/Mamertine%20Prison"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.48353,
+     41.889392
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "14:00",
+    "kind": "bar",
+    "name": "Anima Mundi",
+    "url": "https://www.openstreetmap.org/node/4192923989"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.493168,
+     41.89388
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "San Pietro in Vincoli (Michelangelo's Moses)",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Colosseo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.496658,
+     41.889281
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Trattoria Pizzeria Luzzi",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Colosseo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.49156,
+     41.89059
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Colosseum (Flavian Amphitheatre)",
+    "url": "https://colosseo.it/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4852,
+     41.8922
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "11:30",
+    "kind": "sight",
+    "name": "Roman Forum",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Colosseo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.471527,
+     41.887646
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Pizzeria La Boccaccia",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.497568,
+     41.889319
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Basilica of San Clemente and Mithraeum",
+    "url": "http://www.basilicasanclemente.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.492404,
+     41.878885
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Baths of Caracalla",
+    "url": "https://www.openstreetmap.org/relation/13476232"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.478018,
+     41.890795
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Sora Lella",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.45363,
+     41.90655
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "The Vatican Museums and Sistine Chapel",
+    "url": "https://www.museivaticani.va/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4703,
+     41.8983
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Pizzeria da Baffetto",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Old_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.453333,
+     41.902222
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "St. Peter's Basilica",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Vatican"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.470254,
+     41.891369
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Enoteca Ferrara",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.466347,
+     41.903074
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Castel Sant'Angelo",
+    "url": "https://www.castelsantangelo.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.46645,
+     41.901803
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Ponte Sant'Angelo",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Vatican"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.47212,
+     41.89767
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Cul de Sac",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Old_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.474667,
+     41.899583
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "San Luigi dei Francesi (Caravaggio)",
+    "url": "http://www.saintlouis-rome.net"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.473056,
+     41.898889
+    ]
+   },
+   "properties": {
+    "order": 19,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Piazza Navona",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Old_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.47724,
+     41.90105
+    ]
+   },
+   "properties": {
+    "order": 20,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "17:15",
+    "kind": "cafe",
+    "name": "Giolitti",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Old_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4728,
+     41.8899
+    ]
+   },
+   "properties": {
+    "order": 21,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Ai Bozzi",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.476829,
+     41.898602
+    ]
+   },
+   "properties": {
+    "order": 22,
+    "day": 5,
+    "date": "2027-06-07",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "The Pantheon",
+    "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4777,
+     41.8929
+    ]
+   },
+   "properties": {
+    "order": 23,
+    "day": 5,
+    "date": "2027-06-07",
+    "time": "12:00",
+    "kind": "restaurant",
+    "name": "La Taverna del Ghetto",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Old_Rome"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.486194,
+     41.895611
+    ]
+   },
+   "properties": {
+    "order": 24,
+    "day": 5,
+    "date": "2027-06-07",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Trajan's Markets and Forum",
+    "url": "https://www.mercatiditraiano.it/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.486944,
+     41.888333
+    ]
+   },
+   "properties": {
+    "order": 25,
+    "day": 5,
+    "date": "2027-06-07",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Palatine Hill",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Colosseo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.469041,
+     41.887154
+    ]
+   },
+   "properties": {
+    "order": 26,
+    "day": 5,
+    "date": "2027-06-07",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Osteria Corsetti 1921 Roma",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.467334,
+     41.893627
+    ]
+   },
+   "properties": {
+    "order": 27,
+    "day": 6,
+    "date": "2027-06-08",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Villa Farnesina (Raphael Loggia)",
+    "url": "https://www.villafarnesina.it/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.469811,
+     41.891168
+    ]
+   },
+   "properties": {
+    "order": 28,
+    "day": 6,
+    "date": "2027-06-08",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Il Vicola Da Tony",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.482758,
+     41.892875
+    ]
+   },
+   "properties": {
+    "order": 29,
+    "day": 6,
+    "date": "2027-06-08",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Capitoline Museums (Piazza del Campidoglio)",
+    "url": "https://www.museicapitolini.org/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.46918,
+     41.89051
+    ]
+   },
+   "properties": {
+    "order": 30,
+    "day": 6,
+    "date": "2027-06-08",
+    "time": "20:00",
+    "kind": "restaurant",
+    "name": "Glass Hostaria",
+    "url": "https://en.wikivoyage.org/wiki/Rome/Trastevere"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4759534,
+     41.908438
+    ]
+   },
+   "properties": {
+    "order": 31,
+    "day": 7,
+    "date": "2027-06-09",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Slow morning near the hotel",
+    "url": null
+   }
+  }
+ ]
+}

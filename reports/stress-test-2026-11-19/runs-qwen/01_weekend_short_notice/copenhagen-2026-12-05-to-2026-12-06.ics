@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Copenhagen
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-1@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T070500
+DTEND:20261205T080500
+SUMMARY:Arrive in Copenhagen
+DESCRIPTION:Day 1. Flight with SAS\; see Getting there and back. https://ki
+ wi.com/u/hqguqt3nfz
+URL:https://kiwi.com/u/hqguqt3nfz
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-2@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T103000
+DTEND:20261205T120000
+SUMMARY:Rosenborg Castle
+DESCRIPTION:Day 1. Dutch-Renaissance palace with the Crown Jewels\; in wint
+ er it closes 16:00 on Saturday\, so see it early. (Note: Nationalmuseet is
+  hosting a 'Candlelight: Tribute to Adele' concert this Sat.) https://denk
+ ongeligesamling.dk/en/rosenborg-castle/plan-your-visit/opening-hours
+GEO:55.685556;12.577778
+URL:https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/open
+ ing-hours
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-3@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T120000
+DTEND:20261205T133000
+SUMMARY:Amalienborg Palace
+DESCRIPTION:Day 1. Watch the daily 12:00 changing of the guard (free) in fr
+ ont of the royal residence\; the Amalienborg Museum (34.4 EUR\, 11:00-16:0
+ 0 Tue-Sun) is optional if you want the Rococo interiors. https://denkongel
+ igesamling.dk/en/amalienborg-museum
+GEO:55.684028;12.593333
+URL:https://denkongeligesamling.dk/en/amalienborg-museum
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-4@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T133000
+DTEND:20261205T143000
+SUMMARY:Café Petersborg
+DESCRIPTION:Day 1. Historic 17th-century café by Amalienborg\; try the Pet
+ ersborg Lunch Plate (125 kr ~17 EUR) or some classic smørrebrød. https:/
+ /en.wikivoyage.org/wiki/Copenhagen/Indre_By
+GEO:55.687310;12.592950
+URL:https://en.wikivoyage.org/wiki/Copenhagen/Indre_By
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-5@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T150000
+DTEND:20261205T163000
+SUMMARY:Marmorkirken (Marble Church)
+DESCRIPTION:Day 1. The huge Norwegian-marble dome dominating the skyline\; 
+ on Saturday it is open 10:00-17:00\, so the 15:00 visit fits (dome tours r
+ un Sa-Su at 13:00). https://marmorkirken.dk/
+GEO:55.685000;12.589444
+URL:https://marmorkirken.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-6@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T163000
+DTEND:20261205T180000
+SUMMARY:Nyhavn
+DESCRIPTION:Day 1. Stroll the coloured 17th-century canal houses and histor
+ ic wooden ships\; they look best when the facades light up in the short wi
+ nter evening. https://en.wikipedia.org/wiki/Nyhavn
+GEO:55.679687;12.590659
+URL:https://en.wikipedia.org/wiki/Nyhavn
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-7@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261205T193000
+DTEND:20261205T203000
+SUMMARY:Bøf og Ost
+DESCRIPTION:Day 1. Gråbrødre Torv bistro with French-Danish plates (mains
+  from 149 kr)\; order stegt flæsk med persillesovs if it is on\, and a gl
+ øgg to warm up. https://en.wikivoyage.org/wiki/Copenhagen/Indre_By
+GEO:55.679550;12.575940
+URL:https://en.wikivoyage.org/wiki/Copenhagen/Indre_By
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-8@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261206T110000
+DTEND:20261206T121500
+SUMMARY:Christiansborg Palace
+DESCRIPTION:Day 2. See the 12th-century castle ruins (11.5 EUR\, 10:00-17:0
+ 0) beneath the neo-baroque palace that houses parliament\, the PM's office
+  and the Supreme Court\; the free tower gives a classic panorama. https://
+ en.wikipedia.org/wiki/Christiansborg_Palace
+GEO:55.675833;12.578889
+URL:https://en.wikipedia.org/wiki/Christiansborg_Palace
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-9@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261206T121500
+DTEND:20261206T131500
+SUMMARY:Riz Raz
+DESCRIPTION:Day 2. All-you-can-eat Mediterranean-style vegetarian buffet 0.
+ 8 km from Slotsholmen — lunch is 145 kr (~20 EUR)\, excellent low-budget
+  value\; open 11:30-00:00. https://www.rizraz.dk/
+GEO:55.680162;12.574260
+URL:https://www.rizraz.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-10@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261206T133000
+DTEND:20261206T150000
+SUMMARY:Thorvaldsen Museum
+DESCRIPTION:Day 2. The near-complete works of sculptor Bertel Thorvaldsen i
+ n a striking building by the Nyhavn harbour (9.5 EUR\, Tue-Sun 10:00-17:00
+ \; free on Wednesdays). http://www.thorvaldsensmuseum.dk/
+GEO:55.676690;12.578270
+URL:http://www.thorvaldsensmuseum.dk/
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-11@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261206T150000
+DTEND:20261206T163000
+SUMMARY:Church of Our Saviour (Vor Frelsers Kirke)
+DESCRIPTION:Day 2. Climb the 442-step external spiral staircase to the dome
+  for views over the city (open Mo-Su 11:00-15:30\, free\; the carillon pla
+ ys every hour). https://en.wikipedia.org/wiki/Church_of_Our_Saviour\,_Cope
+ nhagen
+GEO:55.672915;12.594261
+URL:https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:copenhagen-2026-12-05-to-2026-12-06-12@trip-planner
+DTSTAMP:20261203T150537Z
+DTSTART:20261206T192000
+DTEND:20261206T202000
+SUMMARY:Depart from Copenhagen
+DESCRIPTION:Day 2. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/978m2st872
+URL:https://kiwi.com/u/978m2st872
+END:VEVENT
+END:VCALENDAR

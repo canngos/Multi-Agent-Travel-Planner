@@ -1,0 +1,233 @@
+{
+ "id": "24_finnish_language",
+ "title": "Request in Finnish",
+ "turns": [
+  {
+   "user": "Haluaisin 4 päivän matkan Barcelonaan kahdelle, 3.-6. kesäkuuta 2027, Helsingistä. Budjetti noin 1600 euroa. Tykkäämme arkkitehtuurista ja tapaksista.",
+   "seconds": 30.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Tässä yhteenveto matkasi yksityiskohdista:\n\n- **Kohde:** Barcelona, Espanja\n- **Päivät:** 3.–6.6.2027 (4 päivää ja 3 yötä)\n- **Lähtöpaikka:** Helsinki\n- **Matkustajat:** 2\n- **Budjetti:** yhteensä 1600 € (keskitaso)\n- **Kiinnostuksen kohteet:** arkkitehtuuri, tapasit\n\nKuvaavatko nämä oikein, mitä haluatte? Vastaaka, niin jatkan suunnittelun käynnistyksestä."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1154.4,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Barcelona (2027-06-03 to 2027-06-06)**\n\n- **Outbound:** SAS flight 2027-06-03 07:15-12:00, 282 EUR\n- **Return:** Vueling, Norwegian Air Sweden flight 2027-06-06 19:00-02:50 (+1 day, 6 h 50 min), 249 EUR\n- **Stay:** Rooms in La Floresta - Barcelona (Casino), 270 EUR in total\n\n- **Day 1 (Thu 2027-06-03):** 12:00 Arrive in Barcelona · 14:00 Passeig del Born · 15:00 Carrer Montcada / Gothic Quarter (Barri Gòtic) · 19:30 El Xampanyet\n- **Day 2 (Fri 2027-06-04):** 09:30 Barcelona Cathedral (Santa Eulàlia) · 11:00 Palau Güell · 14:00 Los Caracoles · 15:00 Palau de la Música Catalana · 19:30 Taller de Tapas\n- **Day 3 (Sat 2027-06-05):** 09:30 Casa Batlló · 12:00 La Pedrera (Casa Milà) · 15:00 Can Xurrades · 17:00 Santa Maria del Mar · 19:30 7 Portes\n- **Day 4 (Sun 2027-06-06):** 09:30 Sagrada Família · 12:00 Sucre Cremat - Autèntica Crema Catalana · 13:00 Picasso Museum · 19:00 Depart from Barcelona\n\nEstimated total: 1583 EUR (budget 1600 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 252.9,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: barcelona-2027-06-03-to-2027-06-06.md (and barcelona-2027-06-03-to-2027-06-06.html, best opened in a browser), the calendar barcelona-2027-06-03-to-2027-06-06.ics, the map barcelona-2027-06-03-to-2027-06-06.geojson in the output folder.\nTransport: out SAS flight 3 Jun 07:15; back Vueling, Norwegian Air Sweden flight 6 Jun 19:00.\nStay: Rooms in La Floresta - Barcelona (€270 in total).\nEstimated total: €1583, within your €1600 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Mitä Sagrada Família maksaa?",
+   "seconds": 9.0,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Matkaopas ilmoittaa lipun hinnan noin 26 € (web estimate / verkon arvio, voi vaihdella ajankohtaan ja aikaväliin)."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 06 Jun 2027, 4 days and 3 nights."
+ ],
+ "tool_calls": 50,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 10.429233200033195,
+   "last": 1446.5983435000526
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 44.593111100024544,
+   "last": 1184.7016123000067
+  },
+  "food_agent": {
+   "events": 10,
+   "tool_calls": 6,
+   "first": 52.29025169997476,
+   "last": 339.8545035000425
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 53.549370700027794,
+   "last": 228.45757550001144
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 53.608530699973926,
+   "last": 222.4936902000336
+  },
+  "culture_agent": {
+   "events": 25,
+   "tool_calls": 16,
+   "first": 54.32727829995565,
+   "last": 389.40371770004276
+  },
+  "ground_searcher": {
+   "events": 12,
+   "tool_calls": 5,
+   "first": 55.65609519998543,
+   "last": 314.6987994000083
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 55.65665140002966,
+   "last": 221.93634260003455
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 222.49752730003092,
+   "last": 222.49752730003092
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 314.699657500023,
+   "last": 314.699657500023
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 389.43874669994693,
+   "last": 389.43874669994693
+  },
+  "itinerary_writer": {
+   "events": 16,
+   "tool_calls": 5,
+   "first": 389.4389487999724,
+   "last": 1167.2333054000046
+  },
+  "plan_critic": {
+   "events": 12,
+   "tool_calls": 3,
+   "first": 850.6327824000036,
+   "last": 1184.7003066999605
+  },
+  "guide_writer": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 1405.6364833000116,
+   "last": 1437.617573400028
+  }
+ },
+ "seconds": 1446.6,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Barcelona",
+  "start_date": "2027-06-03",
+  "end_date": "2027-06-06",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 1600.0,
+  "interests": [
+   "architecture",
+   "tapas"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 41.38258,
+  "destination_lon": 2.17707,
+  "destination_country": "Spain",
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 1583.0,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:00-19:30.",
+   "alternatives": [
+    {
+     "name": "Palau de la Generalitat de Catalunya",
+     "kind": "sight",
+     "km": 0.5,
+     "hours": "2nd and 4th Sunday of month 10:00-14:00 (free)",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    },
+    {
+     "name": "Plaça Sant Jaume",
+     "kind": "sight",
+     "km": 0.5,
+     "hours": "Open (outdoor, all day)",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:00-19:30.",
+   "alternatives": [
+    {
+     "name": "Palau de la Generalitat de Catalunya",
+     "kind": "sight",
+     "km": 0.1,
+     "hours": "2nd and 4th Sunday of month 10:00-14:00 (free)",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    },
+    {
+     "name": "Plaça Sant Jaume",
+     "kind": "sight",
+     "km": 0.2,
+     "hours": "Open (outdoor, all day)",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 16149
+ }
+}

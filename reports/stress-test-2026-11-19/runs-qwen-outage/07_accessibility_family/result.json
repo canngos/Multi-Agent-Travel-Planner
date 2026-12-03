@@ -1,0 +1,119 @@
+{
+ "id": "07_accessibility_family",
+ "title": "Wheelchair user + toddler in Vienna",
+ "turns": [
+  {
+   "user": "Vienna 4 days, 6-9 May 2027, from Helsinki. Two adults and a 2-year-old; my husband uses a wheelchair, so everything must be step-free. Mid budget about 2500 euros. Music, parks, cafes.",
+   "seconds": 40.2,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip to confirm:\n\n- **Destination:** Vienna, Austria\n- **Dates:** 06 May – 09 May 2027 (4 days, 3 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults + a 2-year-old\n- **Budget:** mid, ~2,500 EUR total for the group\n- **Interests:** music, parks, cafés\n- **Requirements:** travelling with a 2-year-old; wheelchair accessible, everything step-free\n\nDoes that look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 242.2,
+   "replies": []
+  },
+  {
+   "user": "Is Schönbrunn wheelchair accessible?",
+   "seconds": 6.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I'm sorry — I can't answer that from the trip guide, because your Vienna trip hasn't been planned yet (the details were just saved, no guide exists yet), so I don't have any accessibility specifics on Schönbrunn to check.\n\nWould you like me to start planning the trip now? Once the itinerary is built I can answer accessibility questions like that from it."
+    }
+   ]
+  }
+ ],
+ "errors": [
+  "hotel_searcher: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn \"Yes, that's right, go ahead.\": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 06 May - 09 May 2027, 4 days and 3 nights. Include the hard requirements (avoid_modes, req",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504",
+  "concierge: transfer_to_agent -> error Planning starts only right after save_trip_brief returned ok in this turn. Answer the user from the guide, or if there is no guide, say so and ask whether to plan again."
+ ],
+ "tool_calls": 34,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 14.959485800005496,
+   "last": 289.2423453000374
+  },
+  "planning_pipeline": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 59.439785000053234,
+   "last": 59.439785000053234
+  },
+  "food_agent": {
+   "events": 6,
+   "tool_calls": 5,
+   "first": 66.23761509999167,
+   "last": 83.57970330002718
+  },
+  "culture_agent": {
+   "events": 24,
+   "tool_calls": 12,
+   "first": 67.51053229998797,
+   "last": 182.3357427000301
+  },
+  "airbnb_searcher": {
+   "events": 6,
+   "tool_calls": 3,
+   "first": 67.64556620002259,
+   "last": 138.5356790999649
+  },
+  "flight_searcher": {
+   "events": 4,
+   "tool_calls": 2,
+   "first": 69.23764639999717,
+   "last": 83.91677629994228
+  },
+  "ground_searcher": {
+   "events": 8,
+   "tool_calls": 4,
+   "first": 69.37413150002249,
+   "last": 120.03473579999991
+  },
+  "hotel_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 70.5652918999549,
+   "last": 282.34270080004353
+  }
+ },
+ "seconds": 289.3,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Vienna",
+  "start_date": "2027-05-06",
+  "end_date": "2027-05-09",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 2500.0,
+  "interests": [
+   "music",
+   "parks",
+   "cafes"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 48.20835,
+  "destination_lon": 16.3725,
+  "destination_country": "Austria",
+  "requirements": [
+   "travelling with a 2-year-old",
+   "wheelchair accessible, everything step-free"
+  ],
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": null,
+ "checks": {}
+}

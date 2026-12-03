@@ -1,0 +1,7 @@
+
+>>> USER: 4 days in Springfield, 2 adults, from Helsinki, 10-13 June 2027, mid budget 3000 euros.
+[   6.1s] <<< CONCIERGE:
+4 days in Springfield is ambiguous — it could mean Springfield in the United States (Illinois, Missouri, Massachusetts, etc.) or the UK. Which Springfield did you mean?
+
+
+=== done in 6.1 s, 0 tool calls, errors=[]

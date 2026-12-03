@@ -1,0 +1,343 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.98559,
+     37.38946
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Single Room 1 (house) - Old Town.",
+    "url": "https://www.airbnb.com/rooms/599204206104859451?check_in=2027-10-06&check_out=2027-10-10&adults=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.995,
+     37.386
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-10-06",
+    "time": "20:45",
+    "kind": "sight",
+    "name": "Tablao Flamenco Los Gallos",
+    "url": "https://sevillethingstodo.com/flamenco-shows-seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.996096,
+     37.387337
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-10-06",
+    "time": "22:00",
+    "kind": "restaurant",
+    "name": "Bodega Paco Góngora",
+    "url": "https://www.openstreetmap.org/node/4557159757"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99311,
+     37.38592
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 2,
+    "date": "2027-10-07",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Seville Cathedral and Giralda",
+    "url": "https://en.wikipedia.org/wiki/Seville_Cathedral"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99631,
+     37.38245
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-10-07",
+    "time": "11:30",
+    "kind": "sight",
+    "name": "Torre del Oro",
+    "url": "https://en.wikipedia.org/wiki/Torre_del_Oro"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9946,
+     37.385269
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-10-07",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "La Moneda",
+    "url": "https://www.openstreetmap.org/node/4413925590"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99304,
+     37.384711
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-10-07",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Archivo General de Indias",
+    "url": "https://www.openstreetmap.org/way/18536017"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99566,
+     37.38718
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-10-07",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Bodeguita Romero",
+    "url": "https://en.wikivoyage.org/wiki/Seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.99214,
+     37.38447
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 3,
+    "date": "2027-10-08",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Real Alcázar de Sevilla",
+    "url": "https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.98986,
+     37.38511
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-10-08",
+    "time": "12:30",
+    "kind": "sight",
+    "name": "Hospital de los Venerables",
+    "url": "https://hospitalvenerables.es"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9914592,
+     37.3907478
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-10-08",
+    "time": "14:00",
+    "kind": "restaurant",
+    "name": "Habanita",
+    "url": "https://en.wikivoyage.org/wiki/Seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.98695,
+     37.37712
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-10-08",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Plaza de España",
+    "url": "https://en.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a,_Seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.989299,
+     37.3859925
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-10-08",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Cafe-Bar Las Teresas",
+    "url": "http://www.lasteresas.es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.987,
+     37.3903
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 4,
+    "date": "2027-10-09",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Casa de Pilatos",
+    "url": "https://en.wikipedia.org/wiki/Casa_de_Pilatos"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.993701,
+     37.392151
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 4,
+    "date": "2027-10-09",
+    "time": "11:30",
+    "kind": "sight",
+    "name": "Museo Palacio de la Condesa de Lebrija",
+    "url": "http://www.palaciodelebrija.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9882449,
+     37.3933687
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-10-09",
+    "time": "13:45",
+    "kind": "restaurant",
+    "name": "El Rinconcillo",
+    "url": "https://en.wikivoyage.org/wiki/Seville"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9918,
+     37.39342
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-10-09",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Metropol Parasol (Las Setas)",
+    "url": "https://www.andalucia.org/en/sevilla-cultural-tourism-metropol-parasol"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -5.9895172,
+     37.3915264
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 4,
+    "date": "2027-10-09",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Los Coloniales",
+    "url": "https://en.wikivoyage.org/wiki/Seville"
+   }
+  }
+ ]
+}

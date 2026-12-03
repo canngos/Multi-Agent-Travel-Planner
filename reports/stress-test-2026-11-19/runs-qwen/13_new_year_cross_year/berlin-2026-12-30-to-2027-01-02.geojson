@@ -1,0 +1,381 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.430136,
+     52.510669
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Moxy Berlin Ostbahnhof",
+    "url": "https://www.booking.com/searchresults.html?ss=Moxy+Berlin+Ostbahnhof%2C+Berlin&checkin=2026-12-30&checkout=2027-01-02&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.401227,
+     52.517032
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Humboldt Forum (Stadtschloss)",
+    "url": "https://www.humboldtforum.org/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.388122,
+     52.520242
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Witty's Currywurst",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.409444,
+     52.520833
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Fernsehturm (TV Tower) - rooftop fireworks view",
+    "url": "http://www.tv-turm.de/en"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.41331,
+     52.52116
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Alexanderplatz (fireworks viewing)",
+    "url": "https://travel2berlin.com/post/new-years-eve-berlin-complete-guide"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3855,
+     52.5212
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2026-12-30",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Ständige Vertretung",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.378624,
+     52.513938
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Memorial to the Murdered Jews of Europe",
+    "url": "http://www.stiftung-denkmal.de/en"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3834,
+     52.51755
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Curry Wolf am Brandenburger Tor",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.377722,
+     52.516272
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Brandenburg Gate",
+    "url": "https://www.berlintourism.org/berlin-new-years-eve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3758,
+     52.5095
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Potsdamer Platz (nightlife & fireworks)",
+    "url": "https://www.berlintourism.org/berlin-new-years-eve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.37646,
+     52.51098
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Midtown Grill",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.412,
+     52.51
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2026-12-31",
+    "time": "22:30",
+    "kind": "sight",
+    "name": "Tresor (Köpenicker Str. 70)",
+    "url": "https://berlin-enjoy.com/party/clubs/the-best-techno-clubs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.43855,
+     52.508
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "11:00",
+    "kind": "free",
+    "name": "Slow New Year's Day along the Spree",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.434,
+     52.505
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "13:00",
+    "kind": "free",
+    "name": "Lunch near Holzmarkt",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.418889,
+     52.509111
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Oberbaumbrücke (fireworks over the Spree)",
+    "url": "https://travel2berlin.com/post/new-years-eve-berlin-complete-guide"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.434,
+     52.505
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "18:00",
+    "kind": "free",
+    "name": "Dinner near Holzmarkt",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.434,
+     52.505
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 3,
+    "date": "2027-01-01",
+    "time": "23:30",
+    "kind": "sight",
+    "name": "Kater Blau (Holzmarktstr. 25)",
+    "url": "https://www.berlin-escape.com/guides/berlin-techno-clubs-guide"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4431,
+     52.511
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 4,
+    "date": "2027-01-02",
+    "time": "11:00",
+    "kind": "free",
+    "name": "Slow last-morning walk around Friedrichshain",
+    "url": "https://en.wikipedia.org/wiki/Berghain"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4431,
+     52.511
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 4,
+    "date": "2027-01-02",
+    "time": "13:00",
+    "kind": "free",
+    "name": "Lunch near Berghain",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4431,
+     52.511
+    ]
+   },
+   "properties": {
+    "order": 19,
+    "day": 4,
+    "date": "2027-01-02",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Berghain",
+    "url": "https://en.wikipedia.org/wiki/Berghain"
+   }
+  }
+ ]
+}

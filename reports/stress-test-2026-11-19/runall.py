@@ -6,7 +6,7 @@ PY = r"C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Plann
 here = os.path.dirname(os.path.abspath(__file__))
 RUNS = os.environ.get("STRESS_RUNS") or os.path.join(here, "runs")  # e.g. runs-after, to keep the first runs
 os.makedirs(RUNS, exist_ok=True)
-ids = sys.argv[2:] or [s for s in SCENARIOS if s != "21_off_topic"]
+ids = sys.argv[2:] or [s for s in SCENARIOS if s != "21_off_topic" and not s.startswith("n")]
 workers = int(sys.argv[1])
 # long full plans first so the pool drains evenly
 def run(sid):

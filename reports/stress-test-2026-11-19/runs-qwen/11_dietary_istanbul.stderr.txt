@@ -1,0 +1,204 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T15:13:58.481Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T15:13:58.483Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T15:13:58.483Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T15:13:58.489Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Istanbul, Turkey",
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-16",
+    "adults": 2,
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:13:58.489Z] [INFO] Geocoding location via Photon: {
+  "location": "Istanbul, Turkey"
+}
+[2026-12-03T15:13:58.999Z] [INFO] Photon selected feature: {
+  "location": "Istanbul, Turkey",
+  "type": "state",
+  "name": "İstanbul",
+  "country": "Türkiye",
+  "hasExtent": true
+}
+[2026-12-03T15:13:58.999Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Istanbul, Turkey",
+  "coords": {
+    "sw_lat": "40.5043419",
+    "ne_lat": "41.9043316",
+    "sw_lng": "27.4738589",
+    "ne_lng": "30.4557940",
+    "displayName": "İstanbul"
+  }
+}
+[2026-12-03T15:13:58.999Z] [INFO] Performing Airbnb search: {
+  "location": "Istanbul, Turkey",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-16",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:13:59.862Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:13:59.862Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1373ms",
+  "success": true
+}
+tool plan_public_transport failed: No public-transport connection found for this route and day
+tool find_restaurants failed: Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
+). Use Wikivoyage 'Eat' listings instead.
+[2026-12-03T15:15:00.157Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-16",
+    "location": "Balat, Istanbul",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:15:00.158Z] [INFO] Geocoding location via Photon: {
+  "location": "Balat, Istanbul"
+}
+[2026-12-03T15:15:00.391Z] [INFO] Photon selected feature: {
+  "location": "Balat, Istanbul",
+  "type": "district",
+  "name": "Balat",
+  "country": "Türkiye",
+  "hasExtent": true
+}
+[2026-12-03T15:15:00.391Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Balat, Istanbul",
+  "coords": {
+    "sw_lat": "40.9243607",
+    "ne_lat": "41.1343866",
+    "sw_lng": "28.8445505",
+    "ne_lng": "29.0531866",
+    "displayName": "Balat"
+  }
+}
+[2026-12-03T15:15:00.391Z] [INFO] Performing Airbnb search: {
+  "location": "Balat, Istanbul",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-16",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:15:01.320Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:15:01.321Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1164ms",
+  "success": true
+}
+tool find_restaurants failed: Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:). Use Wikivoyage 'Eat' listings instead.
+tool plan_public_transport failed: No public-transport connection found for this route and day
+[2026-12-03T15:16:19.933Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-16",
+    "location": "Sultanahmet, Istanbul",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:16:19.933Z] [INFO] Geocoding location via Photon: {
+  "location": "Sultanahmet, Istanbul"
+}
+[2026-12-03T15:16:20.135Z] [INFO] Photon selected feature: {
+  "location": "Sultanahmet, Istanbul",
+  "type": "district",
+  "name": "Sultan Ahmet",
+  "country": "Türkiye",
+  "hasExtent": true
+}
+[2026-12-03T15:16:20.136Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Sultanahmet, Istanbul",
+  "coords": {
+    "sw_lat": "40.9010699",
+    "ne_lat": "41.1071851",
+    "sw_lng": "28.8748231",
+    "ne_lng": "29.0826005",
+    "displayName": "Sultan Ahmet"
+  }
+}
+[2026-12-03T15:16:20.136Z] [INFO] Performing Airbnb search: {
+  "location": "Sultanahmet, Istanbul",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-16",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:16:21.110Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:16:21.110Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1177ms",
+  "success": true
+}
+[2026-12-03T15:17:16.367Z] [INFO] Tool call received: {
+  "tool": "airbnb_listing_details",
+  "arguments": {
+    "id": "1602968026692903240",
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-16",
+    "adults": 2
+  }
+}
+[2026-12-03T15:17:16.367Z] [INFO] Fetching listing details: {
+  "id": "1602968026692903240",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-16",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:17:17.100Z] [INFO] Listing details fetched successfully: {
+  "id": "1602968026692903240",
+  "sectionsFound": 5,
+  "recoveredFromPdpPresentation": [
+    "AMENITIES_DEFAULT"
+  ]
+}
+[2026-12-03T15:17:17.100Z] [INFO] Tool call completed: {
+  "tool": "airbnb_listing_details",
+  "duration": "733ms",
+  "success": true
+}

@@ -1,0 +1,355 @@
+
+>>> USER: 3 days in Krakow, 2 adults from Helsinki, 17-19 May 2027, mid budget 900 euros. History and pierogi.
+[   6.8s] concierge              CALL geocode_place({"name": "Krakow"})
+[   6.8s] concierge              CALL geocode_place({"name": "Helsinki"})
+[  21.0s] concierge              CALL save_trip_brief({"destination": "Krakow", "start_date": "2027-05-17", "end_date": "2027-05-19", "origin": "Helsinki", "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900, "interests": ["history", "pierogi"], "origin_lat": 60.16662, "origin_lon": 24.94354, "destination_lat": 50.04694, "destination_lon": 1)
+[  21.0s]   ERR concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 17 May - 19 May 2027, 3 days and 2 nights.
+[  34.9s] <<< CONCIERGE:
+Here's your trip brief:
+
+- **Destination:** Krakow, Poland
+- **Dates:** 17 May – 19 May 2027 (3 days, 2 nights)
+- **Origin:** Helsinki
+- **Travellers:** 2 adults
+- **Budget:** mid tier, 900 EUR total for the group
+- **Interests:** history, pierogi
+
+Does this look good? I'll start planning as soon as you confirm.
+
+
+>>> USER: Yes, that's right, go ahead.
+[  39.6s] concierge              CALL save_trip_brief({"budget_tier": "mid", "destination": "Krakow", "destination_country": "Poland", "destination_lat": 50.04694, "destination_lon": 19.99715, "end_date": "2027-05-19", "interests": ["history", "pierogi"], "origin": "Helsinki", "origin_lat": 60.16662, "origin_lon": 24.94354, "start_date": "2027-05-17", )
+[  44.0s] food_agent             CALL local_dishes({"country": "Poland", "limit": 20})
+[  45.8s] food_agent             CALL wikivoyage_section({"page": "Krakow", "section": "Eat"})
+[  46.8s] airbnb_searcher        CALL airbnb_search({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "location": "Krakow, Poland", "propertyType": "entire_home"})
+[  47.1s] culture_agent          CALL find_sights({"lat": 50.04694, "lon": 19.99715, "interests": ["history", "pierogi"], "radius_km": 3, "limit": 15})
+[  47.3s] flight_searcher        CALL search-flight({"flyFrom": "Helsinki", "flyTo": "Krakow", "departureDate": "17/05/2027", "adults": 2, "currency": "EUR", "sort": "price"})
+[  48.9s] food_agent             CALL wikivoyage_section({"page": "Kraków/Kazimierz", "section": "Eat"})
+[  49.0s] hotel_searcher         CALL search_google_hotels({"area": "Krakow", "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "sort_by": "lowest_price", "min_rating": 4, "hotel_class": "3,4,5", "exclude_hostels": true, "max_results": 8})
+[  50.8s] ground_searcher        CALL plan_public_transport({"from_lat": 60.16662, "from_lon": 24.94354, "to_lat": 50.04694, "to_lon": 19.99715, "depart_date": "2027-05-17", "depart_time": "07:00", "max_results": 3})
+[  56.2s] culture_agent          CALL wikivoyage_section({"page": "Krakow", "section": "See"})
+[  59.5s] airbnb_searcher        CALL airbnb_search({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "location": "Stare Miasto, Krakow, Poland", "propertyType": "entire_home"})
+[  59.7s] flight_searcher        CALL search-flight({"adults": 2, "currency": "EUR", "departureDate": "19/05/2027", "flyFrom": "Krakow", "flyTo": "Helsinki", "sort": "price"})
+[  59.8s] food_agent             CALL find_restaurants({"lat": 50.0565, "lon": 19.9391, "radius_m": 800, "cuisine": "polish", "limit": 20})
+[  59.8s] hotel_searcher         CALL search_hotel_rates({"lat": 50.04694, "lon": 19.99715, "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "radius_km": 3, "max_results": 10})
+[  60.2s] culture_agent          CALL wikivoyage_section({"page": "Kraków/Old Town", "section": "See"})
+[  63.1s] ground_searcher        CALL plan_public_transport({"depart_date": "2027-05-19", "depart_time": "07:00", "from_lat": 50.04694, "from_lon": 19.99715, "max_results": 3, "to_lat": 60.16662, "to_lon": 24.94354})
+[  69.0s] culture_agent          CALL wikivoyage_section({"page": "Kraków/Kazimierz", "section": "See"})
+[  74.2s] ground_searcher        CALL web_search({"query": "FlixBus Helsinki to Krakow via Warsaw ticket price 2026"})
+[  74.9s] hotel_searcher         CALL search_google_hotels({"adults": 2, "area": "Krakow Old Town", "checkin": "2027-05-17", "checkout": "2027-05-19", "exclude_hostels": true, "hotel_class": "3,4,5", "max_results": 8, "min_rating": 4, "sort_by": "highest_rating"})
+[  75.0s] culture_agent          CALL find_sight_hours({"lat": 50.04694, "lon": 19.99715, "radius_km": 6, "limit": 60})
+[  83.0s] culture_agent          CALL wiki_summary({"title": "Wawel Castle, Kraków"})
+[  90.1s] ground_searcher        CALL web_search({"query": "Viking Line Helsinki to Tallinn ferry ticket price per person"})
+[  90.4s] culture_agent          CALL wiki_summary({"title": "Kraków Cloth Hall"})
+[  97.7s] culture_agent          CALL wiki_summary({"title": "Princes Czartoryski Museum"})
+[ 105.7s] culture_agent          CALL wiki_summary({"title": "Oscar Schindler's Enamel Factory"})
+[ 105.8s] hotel_searcher         CALL search_google_hotels({"adults": 2, "area": "Krakow Old Town", "checkin": "2027-05-17", "checkout": "2027-05-19", "exclude_hostels": true, "hotel_class": "3,4,5", "max_results": 15, "min_rating": 4, "sort_by": "most_reviewed"})
+[ 121.4s] culture_agent          CALL web_search({"query": "Krakow events May 2027 festival", "max_results": 4})
+[ 137.4s] hotel_searcher         CALL search_google_hotels({"adults": 2, "area": "Krakow Kazimierz", "checkin": "2027-05-17", "checkout": "2027-05-19", "exclude_hostels": true, "hotel_class": "3,4,5", "max_results": 10, "min_rating": 4, "sort_by": "lowest_price"})
+[ 163.7s] culture_agent          CALL web_search({"query": "Wawel Castle Royal Castle Krakow ticket price 2026 State Rooms", "max_results": 3})
+[ 164.6s] hotel_searcher         CALL search_hotel_rates({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "lat": 50.0525, "lon": 19.9465, "max_results": 10, "radius_km": 3})
+[ 191.5s] culture_agent          CALL web_search({"max_results": 2, "query": "Oskar Schindler Enamel Factory Krakow ticket price PLN 2026"})
+[ 212.4s] hotel_searcher         CALL search_hotel_rates({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "lat": 50.0500665, "lon": 19.9401386, "max_results": 10, "radius_km": 3})
+[ 212.4s]   ERR hotel_searcher: search_hotel_rates -> error Tool budget used up (6 calls): call no more tools. Write your final answer now from the results you have, and say in "notes" what is missing.
+[ 541.8s] itinerary_writer       CALL get_forecast({"lat": 50.04694, "lon": 19.99715, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[ 614.9s] itinerary_writer       CALL cluster_by_distance({"places": [{"name": "Wawel Royal Castle", "lat": 50.05401, "lon": 19.93514}, {"name": "Wawel Cathedral", "lat": 50.0546, "lon": 19.9355}, {"name": "Cloth Hall (Sukiennice)", "lat": 50.06166, "lon": 19.93736}, {"name": "St Mary's Basilica", "lat": 50.06166, "lon": 19.93911}, {"name": "Rynek Undergro)
+[ 633.7s] itinerary_writer       CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 123, "activities_total_eur": 96.04, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[ 662.0s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 80.5, "budget_tier": "mid", "days": 3, "stay_total_eur": 123, "total_budget_eur": 900, "travellers": 2, "transport_total_eur": 377})
+[ 680.6s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 72.59, "budget_tier": "mid", "days": 3, "stay_total_eur": 123, "total_budget_eur": 900, "travellers": 2, "transport_total_eur": 377})
+[ 700.1s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 72.59, "budget_tier": "mid", "days": 3, "stay_total_eur": 68, "total_budget_eur": 900, "travellers": 2, "transport_total_eur": 377})
+[1264.6s] plan_critic            CALL check_itinerary({})
+[1290.7s] plan_critic            CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 68, "activities_total_eur": 63.32, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[1511.8s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 76.73, "days": 3, "stay_total_eur": 68, "travellers": 2, "transport_total_eur": 377, "budget_tier": "mid", "total_budget_eur": 900})
+[3313.1s]   EVENT ERROR itinerary_writer: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+!!! EXCEPTION
+Traceback (most recent call last):
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 267, in _drive_root_node
+    await root_ctx._run_node_internal(  # pylint: disable=protected-access
+    ...<3 lines>...
+    )
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\context.py", line 521, in _run_node_internal
+    return await _dynamic_node_scheduler.run_node_internal(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<12 lines>...
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_dynamic_node_scheduler.py", line 846, in run_node_internal
+    raise DynamicNodeFailError(
+    ...<3 lines>...
+    )
+google.adk.workflow._errors.DynamicNodeFailError: Dynamic node planning_pipeline failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\stress-test-2026-11-19\driver.py", line 89, in send
+    await asyncio.wait_for(consume(), timeout=TURN_TIMEOUT)
+  File "C:\Users\canba\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\stress-test-2026-11-19\driver.py", line 63, in consume
+    async for ev in runner.run_async(user_id="u", session_id=session.id,
+    ...<23 lines>...
+                log(f"[{now:6.1f}s] <<< {ev.author.upper()}:\n{txt}\n")
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 1228, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 581, in _run_node_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 321, in run_node_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 300, in _run
+    await runner._cleanup_root_task(  # pylint: disable=protected-access
+        task, runner.agent.name
+    )
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 873, in _cleanup_root_task
+    await task
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 276, in _drive_root_node
+    raise e.error
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 176, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 423, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 437, in _run_node_loop
+    async for event in agen:
+    ...<8 lines>...
+        break
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 213, in run
+    item = await anext(agen, _sentinel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 388, in _run_impl
+    async for event in agen:
+    ...<6 lines>...
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\sequential_agent.py", line 130, in _run_async_impl
+    async for event in agen:
+    ...<2 lines>...
+        pause_invocation = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\loop_agent.py", line 119, in _run_async_impl
+    async for event in agen:
+    ...<4 lines>...
+        pause_invocation = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 639, in _run_async_impl
+    async for event in agen:
+    ...<8 lines>...
+        should_pause = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 298, in run_async
+    async for event in agen:
+    ...<3 lines>...
+        break
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 380, in _run_one_step_async
+    async for llm_response in agen:
+    ...<22 lines>...
+          yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 563, in _call_llm_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_model_call.py", line 324, in call_llm_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_model_call.py", line 285, in _call_llm_with_tracing
+    async for llm_response in agen:
+    ...<20 lines>...
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 613, in _run_and_handle_error
+    async for response in agen:
+      yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 579, in run_and_handle_error
+    raise model_error
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 556, in run_and_handle_error
+    async for llm_response in agen:
+      has_unfinished_partial_stream = bool(llm_response.partial)
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\utils\_runner_utils.py", line 62, in _stream_in_caller_scope
+    item = await _InContext(ctx, agen.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\utils\_runner_utils.py", line 91, in __await__
+    waiting_on = self._ctx.run(coro.throw, error)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 470, in _record_model_responses
+    async for llm_response in timed:
+      tel_ctx.record_llm_response(invocation_context, llm_response)
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 1085, in time_model_awaits
+    async for response in responses:
+      yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\travel_planner\llm_cache.py", line 107, in generate_content_async
+    async for response in super().generate_content_async(llm_request, stream=stream):
+        yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\models\lite_llm.py", line 5390, in generate_content_async
+    response = await self.llm_client.acompletion(**completion_args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\models\lite_llm.py", line 1250, in acompletion
+    return await acompletion(
+           ^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\chat_completions\dispatch.py", line 129, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\rust_bridge\dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\utils.py", line 2617, in wrapper_async
+    raise e
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\utils.py", line 2432, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\main.py", line 981, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 2915, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 2660, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 552, in _map_openai_exception
+    raise InternalServerError(
+    ...<6 lines>...
+    )
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+
+
+>>> USER: Change it: we want a cheaper hotel and we definitely don't want to visit Auschwitz.
+[3342.1s] concierge              CALL request_replan({"change_note": "A cheaper hotel; skip Auschwitz entirely.", "reason": "Hotel price affects stay research; skipping Auschwitz affects sights.", "rerun": ["stay", "culture"]})
+[3413.0s] concierge              CALL save_trip_brief({"budget_tier": "mid", "destination": "Krakow", "destination_country": "Poland", "destination_lat": 50.04694, "destination_lon": 19.99715, "end_date": "2027-05-19", "interests": ["history", "pierogi"], "origin": "Helsinki", "origin_lat": 60.16662, "origin_lon": 24.94354, "start_date": "2027-05-17", )
+[3428.0s] culture_agent          CALL find_sights({"lat": 50.04694, "lon": 19.99715, "interests": ["history", "pierogi"], "radius_km": 3, "limit": 15})
+[3429.4s] airbnb_searcher        CALL airbnb_search({"location": "Krakow, Poland", "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "propertyType": "entire_home"})
+[3431.1s] culture_agent          CALL wikivoyage_section({"page": "Krakow", "section": "See"})
+[3431.1s] hotel_searcher         CALL search_google_hotels({"area": "Krakow", "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "sort_by": "lowest_price", "min_rating": 4, "hotel_class": "3,4,5", "exclude_hostels": true, "max_results": 10})
+[3446.0s] airbnb_searcher        CALL airbnb_search({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "location": "Stare Miasto, Krakow, Poland", "propertyType": "entire_home"})
+[3447.4s] culture_agent          CALL wikivoyage_section({"page": "Kraków/Old Town", "section": "See"})
+[3462.9s] hotel_searcher         CALL search_hotel_rates({"lat": 50.04694, "lon": 19.99715, "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "radius_km": 3, "max_results": 8})
+[3464.2s] airbnb_searcher        CALL stay_deep_links({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "city": "Krakow", "rooms": 1})
+[3471.5s] culture_agent          CALL wikivoyage_section({"page": "Kraków/Kazimierz", "section": "See"})
+[3500.5s] culture_agent          CALL find_sight_hours({"lat": 50.04694, "lon": 19.99715, "radius_km": 6, "limit": 60})
+[3519.0s] culture_agent          CALL wiki_summary({"title": "Wawel Castle, Kraków"})
+[3519.0s] culture_agent          CALL wiki_summary({"title": "Royal Archcathedral Basilica of Saints Stanislaus and Wenceslaus, Kraków"})
+[3539.4s] culture_agent          CALL wiki_summary({"title": "St. Mary's Basilica, Kraków"})
+[3539.4s] culture_agent          CALL wiki_summary({"title": "Old Synagogue, Kraków"})
+[3564.7s] culture_agent          CALL wiki_summary({"title": "Schindler's Factory, Kraków"})
+[3564.7s] culture_agent          CALL wiki_summary({"title": "Princes Czartoryski Museum, Kraków"})
+[3590.4s] culture_agent          CALL web_search({"query": "Kraków events festivals May 2027", "max_results": 5})
+[3629.2s] culture_agent          CALL wiki_summary({"title": "Wawel Dragon's Cave"})
+[3667.0s] culture_agent          CALL web_search({"query": "Rynek Underground Kraków admission price Wawel Dragon's Cave ticket zł", "max_results": 4})
+[3814.5s] itinerary_writer       CALL get_forecast({"lat": 50.04694, "lon": 19.99715, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[3853.6s] itinerary_writer       CALL cluster_by_distance({"n_days": 3, "places": [{"name": "Wawel Royal Castle", "lat": 50.05401, "lon": 19.93514}, {"name": "Wawel Cathedral", "lat": 50.0546, "lon": 19.9355}, {"name": "Wawel Dragon's Cave (Smocza Jama)", "lat": 50.0529, "lon": 19.9336}, {"name": "St. Mary's Basilica", "lat": 50.06166, "lon": 19.93911}, {")
+[3859.9s] itinerary_writer       CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 92, "activities_total_eur": 28.26, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[3876.2s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 56.52, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "total_budget_eur": 900, "transport_total_eur": 377, "travellers": 2})
+[3885.6s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 113.04, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "total_budget_eur": 900, "transport_total_eur": 377, "travellers": 2})
+[3892.1s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 56.52, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "total_budget_eur": 900, "transport_total_eur": 377, "travellers": 2})
+[3898.7s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 36.06, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "total_budget_eur": 900, "transport_total_eur": 377, "travellers": 2})
+[3925.0s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 54.02, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "total_budget_eur": 900, "transport_total_eur": 377, "travellers": 2})
+[3925.0s]   ERR itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in "notes" what is missing.
+[4082.1s] plan_critic            CALL check_itinerary({})
+[4089.0s] plan_critic            CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 92, "activities_total_eur": 54.02, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[4103.2s] plan_critic            CALL calculate_trip_cost({"activities_total_eur": 23.21, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "transport_total_eur": 377, "travellers": 2, "total_budget_eur": 900})
+[4107.5s] plan_critic            CALL check_itinerary({})
+[4183.3s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 56.28, "stay_total_eur": 92, "transport_total_eur": 377, "budget_tier": "mid", "days": 3, "total_budget_eur": 900, "travellers": 2})
+[4194.8s] itinerary_writer       CALL get_forecast({"lat": 50.04694, "lon": 19.99715, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[4303.3s] plan_critic            CALL check_itinerary({})
+[4311.4s] plan_critic            CALL check_itinerary({})
+[4318.3s] plan_critic            CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 92, "activities_total_eur": 74.36, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[4357.8s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 74.36, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "transport_total_eur": 377, "travellers": 2, "total_budget_eur": 900})
+[4364.1s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 58.54, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "transport_total_eur": 377, "travellers": 2, "total_budget_eur": 900})
+[4370.5s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 74.36, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "transport_total_eur": 377, "travellers": 2, "total_budget_eur": 900})
+[4377.0s] itinerary_writer       CALL calculate_trip_cost({"activities_total_eur": 74.36, "budget_tier": "mid", "days": 3, "stay_total_eur": 92, "transport_total_eur": 377, "travellers": 2, "total_budget_eur": 900})
+[4488.2s] plan_critic            CALL check_itinerary({})
+[4494.2s] plan_critic            CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 92, "activities_total_eur": 70.45, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[4513.0s] itinerary_writer       CALL get_forecast({"lat": 50.04694, "lon": 19.99715, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[4519.5s] itinerary_writer       CALL calculate_trip_cost({"transport_total_eur": 377, "stay_total_eur": 92, "activities_total_eur": 66.45, "days": 3, "travellers": 2, "budget_tier": "mid", "total_budget_eur": 900})
+[4785.4s] plan_critic            CALL check_itinerary({})
+[4857.7s] <<< PLANNING_PIPELINE:
+**Your reviewed plan for Krakow (2027-05-17 to 2027-05-19)**
+
+- **Outbound:** Finnair flight 2027-05-17 07:05-08:05, 216 EUR
+- **Return:** Finnair flight 2027-05-19 18:55-21:50, 161 EUR
+- **Stay:** K12 Apartments (Stare Podgórze), 92 EUR in total
+
+- **Day 1 (Mon 2027-05-17):** 08:05 Arrive in Krakow · 10:45 Rynek Underground · 11:30 Town Hall Tower · 13:00 St. Mary's Basilica · 15:00 Pierogarnia Krakowiacy · 15:45 Judah Food Market · 17:00 Walk around the Cloth Hall and the Main Market Square · 19:30 Czarna kaczka
+- **Day 2 (Tue 2027-05-18):** 09:30 Poranki - breakfast, coffee & cake · 10:00 Old Synagogue (Stara Synagoga) · 11:30 Remuh Synagogue & Jewish Cemetery · 13:00 St. Michael's Church (Skałka) · 14:15 Kuchnia u Doroty · 15:45 Oskar Schindler's Enamel Factory · 18:30 Marchewka z Groszkiem
+- **Day 3 (Wed 2027-05-19):** 09:30 Wawel Royal Castle · 11:30 Wawel Cathedral · 13:00 Pod Baranem · 14:30 Wawel Dragon's Cave (Smocza Jama) · 18:55 Depart from Krakow
+
+Estimated total: 876 EUR (budget 900 EUR).
+
+Reply "looks good" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier).
+
+
+=== done in 4857.8 s, 91 tool calls, errors=['itinerary_writer: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.', 'EXCEPTION on turn "Yes, that\'s right, go ahead.": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.']

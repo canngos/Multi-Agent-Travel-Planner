@@ -1,0 +1,102 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+tool find_sights failed: No well-known sights found; try a larger radius or other interests
+[2026-12-03T15:48:29.414Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T15:48:29.416Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T15:48:29.417Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T15:48:29.423Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Mariehamn, Finland",
+    "checkin": "2027-06-04",
+    "checkout": "2027-06-06",
+    "adults": 2
+  }
+}
+[2026-12-03T15:48:29.424Z] [INFO] Geocoding location via Photon: {
+  "location": "Mariehamn, Finland"
+}
+[2026-12-03T15:48:29.782Z] [INFO] Photon selected feature: {
+  "location": "Mariehamn, Finland",
+  "type": "city",
+  "name": "Mariehamn",
+  "country": "Suomi",
+  "hasExtent": true
+}
+[2026-12-03T15:48:29.782Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Mariehamn, Finland",
+  "coords": {
+    "sw_lat": "59.9466720",
+    "ne_lat": "60.2289862",
+    "sw_lng": "19.8131089",
+    "ne_lng": "20.0732835",
+    "displayName": "Mariehamn"
+  }
+}
+[2026-12-03T15:48:29.782Z] [INFO] Performing Airbnb search: {
+  "location": "Mariehamn, Finland",
+  "checkin": "2027-06-04",
+  "checkout": "2027-06-06",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:48:30.702Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:48:30.702Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1279ms",
+  "success": true
+}
+[2026-12-03T15:49:07.930Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-06-04",
+    "checkout": "2027-06-06",
+    "location": "Nyängen, Mariehamn"
+  }
+}
+[2026-12-03T15:49:07.931Z] [INFO] Geocoding location via Photon: {
+  "location": "Nyängen, Mariehamn"
+}
+[2026-12-03T15:49:08.137Z] [INFO] Photon selected feature: {
+  "location": "Nyängen, Mariehamn",
+  "type": "district",
+  "name": "Nyängen",
+  "country": "Suomi",
+  "hasExtent": true
+}
+[2026-12-03T15:49:08.137Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Nyängen, Mariehamn",
+  "coords": {
+    "sw_lat": "60.0021195",
+    "ne_lat": "60.2113150",
+    "sw_lng": "19.8347132",
+    "ne_lng": "20.0477479",
+    "displayName": "Nyängen"
+  }
+}
+[2026-12-03T15:49:08.137Z] [INFO] Performing Airbnb search: {
+  "location": "Nyängen, Mariehamn",
+  "checkin": "2027-06-04",
+  "checkout": "2027-06-06",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:49:09.177Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:49:09.177Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1247ms",
+  "success": true
+}

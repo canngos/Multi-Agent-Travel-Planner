@@ -1,0 +1,324 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.07888,
+     41.44809
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Rooms in La Floresta - Barcelona",
+    "url": "https://www.airbnb.com/rooms/8823241?check_in=2027-06-03&check_out=2027-06-06&adults=2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.182438,
+     41.384232
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Passeig del Born",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.18131,
+     41.38483
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Carrer Montcada / Gothic Quarter (Barri Gòtic)",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.181675,
+     41.384509
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "El Xampanyet",
+    "url": "https://www.openstreetmap.org/node/1192709211"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.176389,
+     41.383889
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Barcelona Cathedral (Santa Eulàlia)",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.173861,
+     41.378889
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Palau Güell",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1764919,
+     41.3796496
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "14:00",
+    "kind": "restaurant",
+    "name": "Los Caracoles",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.175226,
+     41.387585
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Palau de la Música Catalana",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.180639,
+     41.383672
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Taller de Tapas",
+    "url": "https://www.openstreetmap.org/node/364838793"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.16476979,
+     41.3916384
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Casa Batlló",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Eixample"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.161667,
+     41.395278
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "12:00",
+    "kind": "sight",
+    "name": "La Pedrera (Casa Milà)",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Eixample"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.155753,
+     41.399497
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "15:00",
+    "kind": "restaurant",
+    "name": "Can Xurrades",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Gr%C3%A0cia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.181944,
+     41.383611
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Santa Maria del Mar",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.183442,
+     41.382238
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "7 Portes",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.174442,
+     41.403608
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Sagrada Família",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Eixample"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.181936,
+     41.383057
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "12:00",
+    "kind": "cafe",
+    "name": "Sucre Cremat - Autèntica Crema Catalana",
+    "url": "https://www.openstreetmap.org/node/4101996852"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.18103,
+     41.38504
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "13:00",
+    "kind": "sight",
+    "name": "Picasso Museum",
+    "url": "https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella"
+   }
+  }
+ ]
+}

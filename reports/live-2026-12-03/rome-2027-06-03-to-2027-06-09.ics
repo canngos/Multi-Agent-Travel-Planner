@@ -1,0 +1,395 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Rome
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-1@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270603T091000
+DTEND:20270603T101000
+SUMMARY:Arrive in Rome
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/nnqsz3cbgg
+URL:https://kiwi.com/u/nnqsz3cbgg
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-2@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270603T130000
+DTEND:20270603T140000
+SUMMARY:Mamertine Prison (Carcere Mamertino)
+DESCRIPTION:Day 1. Indoor on a rainy arrival day\; Rome's oldest prison on 
+ the Capitoline slope\, St. Peter's legendary cell above the excavated Tull
+ ianum. https://en.wikipedia.org/wiki/Mamertine%20Prison
+GEO:41.893142;12.484586
+URL:https://en.wikipedia.org/wiki/Mamertine%20Prison
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-3@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270603T140000
+DTEND:20270603T150000
+SUMMARY:Anima Mundi
+DESCRIPTION:Day 1. Lunch on the way\, just 0.6 km from the Mamertine\; bar 
+ with a full lunch menu\, open 10:00-02:00. https://www.openstreetmap.org/n
+ ode/4192923989
+GEO:41.889392;12.483530
+URL:https://www.openstreetmap.org/node/4192923989
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-4@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270603T153000
+DTEND:20270603T170000
+SUMMARY:San Pietro in Vincoli (Michelangelo's Moses)
+DESCRIPTION:Day 1. Indoor late-afternoon slot\; Michelangelo's colossal Mos
+ es in the Chigi Chapel\, key High Renaissance sculpture (open 15:00-18:00)
+ . https://en.wikivoyage.org/wiki/Rome/Colosseo
+GEO:41.893880;12.493168
+URL:https://en.wikivoyage.org/wiki/Rome/Colosseo
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-5@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270603T193000
+DTEND:20270603T203000
+SUMMARY:Trattoria Pizzeria Luzzi
+DESCRIPTION:Day 1. Low-budget Roman classics near the Colosseum\; try carbo
+ nara or carciofi alla giudia. https://en.wikivoyage.org/wiki/Rome/Colosseo
+GEO:41.889281;12.496658
+URL:https://en.wikivoyage.org/wiki/Rome/Colosseo
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-6@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T093000
+DTEND:20270604T110000
+SUMMARY:Colosseum (Flavian Amphitheatre)
+DESCRIPTION:Day 2. Enter first\, 72-80s AD amphitheatre for 50\,000\; the 
+ €18 combined ticket also covers the Forum and Palatine (dropped for pace
+ ). https://colosseo.it/
+GEO:41.890590;12.491560
+URL:https://colosseo.it/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-7@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T113000
+DTEND:20270604T130000
+SUMMARY:Roman Forum
+DESCRIPTION:Day 2. Walk the hallowed valley of temples\, basilicas and the 
+ Curia\, political heart of the empire\; same combined ticket. https://en.w
+ ikivoyage.org/wiki/Rome/Colosseo
+GEO:41.892200;12.485200
+URL:https://en.wikivoyage.org/wiki/Rome/Colosseo
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-8@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T130000
+DTEND:20270604T140000
+SUMMARY:Pizzeria La Boccaccia
+DESCRIPTION:Day 2. Lunch near the Forum\; Neapolitan-run Trastevere pizzeri
+ a\, pizza from €5\, always full of locals\, open everyday. https://en.wi
+ kivoyage.org/wiki/Rome/Trastevere
+GEO:41.887646;12.471527
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-9@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T143000
+DTEND:20270604T160000
+SUMMARY:Basilica of San Clemente and Mithraeum
+DESCRIPTION:Day 2. Layered medieval cathedral over a 4th-century church\, w
+ ith the Mithraeum below - the only place in Rome to hear the underground r
+ iver. http://www.basilicasanclemente.com/
+GEO:41.889319;12.497568
+URL:http://www.basilicasanclemente.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-10@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T170000
+DTEND:20270604T183000
+SUMMARY:Baths of Caracalla
+DESCRIPTION:Day 2. Grand 212-AD bath ruins for ~1\,600 bathers\; a last out
+ door walk before the evening. https://www.openstreetmap.org/relation/13476
+ 232
+GEO:41.878885;12.492404
+URL:https://www.openstreetmap.org/relation/13476232
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-11@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270604T193000
+DTEND:20270604T203000
+SUMMARY:Sora Lella
+DESCRIPTION:Day 2. Traditional Roman trattoria\, €44-58\; authentic local
+  dishes in a high-tier setting. https://en.wikivoyage.org/wiki/Rome/Traste
+ vere
+GEO:41.890795;12.478018
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-12@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270605T090000
+DTEND:20270605T103000
+SUMMARY:The Vatican Museums and Sistine Chapel
+DESCRIPTION:Day 3. Indoor\, as drizzle is forecast\; timed entry\, Raphael 
+ Rooms and Michelangelo's ceiling and Last Judgement - allow ~3 h. https://
+ www.museivaticani.va/
+GEO:41.906550;12.453630
+URL:https://www.museivaticani.va/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-13@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270605T123000
+DTEND:20270605T133000
+SUMMARY:Pizzeria da Baffetto
+DESCRIPTION:Day 3. Lunch\, 1.5 km from the Vatican\; old-fashioned family p
+ izzeria near Piazza Navona with some of Rome's best pizzas. https://en.wik
+ ivoyage.org/wiki/Rome/Old_Rome
+GEO:41.898300;12.470300
+URL:https://en.wikivoyage.org/wiki/Rome/Old_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-14@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270605T140000
+DTEND:20270605T153000
+SUMMARY:St. Peter's Basilica
+DESCRIPTION:Day 3. Bramante/Michelangelo dome\, Bernini interior and the Pi
+ età\; free entry (dome climb extra). https://en.wikivoyage.org/wiki/Rome/
+ Vatican
+GEO:41.902222;12.453333
+URL:https://en.wikivoyage.org/wiki/Rome/Vatican
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-15@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270605T190000
+DTEND:20270605T200000
+SUMMARY:Enoteca Ferrara
+DESCRIPTION:Day 3. Luxury Trastevere fine dining with an extensive wine lis
+ t - a special-dinner pick in the brief's high tier\; it is ~2 km from the 
+ Vatican\, a 20-minute tram/metro hop from St. Peter's. https://en.wikivoya
+ ge.org/wiki/Rome/Trastevere
+GEO:41.891369;12.470254
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-16@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T090000
+DTEND:20270606T103000
+SUMMARY:Castel Sant'Angelo
+DESCRIPTION:Day 4. Hadrian's 135-AD mausoleum turned papal fortress\; indoo
+ rs\, a good start on an overcast Sunday. https://www.castelsantangelo.com/
+GEO:41.903074;12.466347
+URL:https://www.castelsantangelo.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-17@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T110000
+DTEND:20270606T123000
+SUMMARY:Ponte Sant'Angelo
+DESCRIPTION:Day 4. Walk Hadrian's bridge lined with Bernini's ten angels\; 
+ open 24 h\, ~30 min stroll along the Tiber towards the historic centre. ht
+ tps://en.wikivoyage.org/wiki/Rome/Vatican
+GEO:41.901803;12.466450
+URL:https://en.wikivoyage.org/wiki/Rome/Vatican
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-18@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T130000
+DTEND:20270606T140000
+SUMMARY:Cul de Sac
+DESCRIPTION:Day 4. One of Old Rome's best enoteche\; pâté selection and s
+ mall plates\, kitchen open until 01:00. https://en.wikivoyage.org/wiki/Rom
+ e/Old_Rome
+GEO:41.897670;12.472120
+URL:https://en.wikivoyage.org/wiki/Rome/Old_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-19@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T153000
+DTEND:20270606T163000
+SUMMARY:San Luigi dei Francesi (Caravaggio)
+DESCRIPTION:Day 4. Three Caravaggio masterworks (The Calling of St. Matthew
+  and two others) - open this late afternoon (closed only Thu afternoon). h
+ ttp://www.saintlouis-rome.net
+GEO:41.899583;12.474667
+URL:http://www.saintlouis-rome.net
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-20@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T163000
+DTEND:20270606T171500
+SUMMARY:Piazza Navona
+DESCRIPTION:Day 4. Bernini's Fountain of the Four Rivers in the footprint o
+ f Domitian's stadium\; the pride of Baroque Rome. https://en.wikivoyage.or
+ g/wiki/Rome/Old_Rome
+GEO:41.898889;12.473056
+URL:https://en.wikivoyage.org/wiki/Rome/Old_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-21@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T171500
+DTEND:20270606T180000
+SUMMARY:Giolitti
+DESCRIPTION:Day 4. Historic Via del Corso café since 1800\; scoops of Rome
+ 's best ice cream at €2-4. https://en.wikivoyage.org/wiki/Rome/Old_Rome
+GEO:41.901050;12.477240
+URL:https://en.wikivoyage.org/wiki/Rome/Old_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-22@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270606T193000
+DTEND:20270606T203000
+SUMMARY:Ai Bozzi
+DESCRIPTION:Day 4. Trattoria with terrace\; try the fettuccine with articho
+ kes and guanciale. https://en.wikivoyage.org/wiki/Rome/Trastevere
+GEO:41.889900;12.472800
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-23@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270607T093000
+DTEND:20270607T110000
+SUMMARY:The Pantheon
+DESCRIPTION:Day 5. Hadrian's temple with the unreinforced concrete dome and
+  oculus\, intact since c. AD 126\; indoor and cool in the heat. https://en
+ .wikipedia.org/wiki/Pantheon\,_Rome
+GEO:41.898602;12.476829
+URL:https://en.wikipedia.org/wiki/Pantheon,_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-24@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270607T120000
+DTEND:20270607T130000
+SUMMARY:La Taverna del Ghetto
+DESCRIPTION:Day 5. Lunch in the Jewish Ghetto\; excellent lamb and carciofi
+  alla giudia\, the Jewish-Roman fried artichokes. https://en.wikivoyage.or
+ g/wiki/Rome/Old_Rome
+GEO:41.892900;12.477700
+URL:https://en.wikivoyage.org/wiki/Rome/Old_Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-25@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270607T140000
+DTEND:20270607T153000
+SUMMARY:Trajan's Markets and Forum
+DESCRIPTION:Day 5. Two-tiered 110-AD market on the Quirinal slope with Traj
+ an's Column and the Museum of the Imperial Fora\; 0.8 km from the Ghetto\,
+  open daily 09:30-19:30. https://www.mercatiditraiano.it/
+GEO:41.895611;12.486194
+URL:https://www.mercatiditraiano.it/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-26@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270607T160000
+DTEND:20270607T173000
+SUMMARY:Palatine Hill
+DESCRIPTION:Day 5. Ruins of the imperial villas\, the ancient seat of power
+  - the part of the €18 combined ticket deliberately skipped on Day 2 for
+  pace\; 0.5 km from Trajan's Markets\, open 08:30-19:15 in summer. https:/
+ /en.wikivoyage.org/wiki/Rome/Colosseo
+GEO:41.888333;12.486944
+URL:https://en.wikivoyage.org/wiki/Rome/Colosseo
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-27@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270607T190000
+DTEND:20270607T200000
+SUMMARY:Osteria Corsetti 1921 Roma
+DESCRIPTION:Day 5. Upscale Trastevere osteria\, €47-72\, classic Roman cu
+ isine in an elegant setting. https://en.wikivoyage.org/wiki/Rome/Trastever
+ e
+GEO:41.887154;12.469041
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-28@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270608T090000
+DTEND:20270608T103000
+SUMMARY:Villa Farnesina (Raphael Loggia)
+DESCRIPTION:Day 6. Raphael's Loggia of Galatea and High Renaissance frescoe
+ s in the 1506-10 villa of banker Agostino Chigi\; closes 14:00\, so be ear
+ ly. https://www.villafarnesina.it/
+GEO:41.893627;12.467334
+URL:https://www.villafarnesina.it/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-29@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270608T123000
+DTEND:20270608T133000
+SUMMARY:Il Vicola Da Tony
+DESCRIPTION:Day 6. Old Trastevere laneway trattoria serving one of Rome's b
+ est lasagne and seafood risotto. https://en.wikivoyage.org/wiki/Rome/Trast
+ evere
+GEO:41.891168;12.469811
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-30@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270608T153000
+DTEND:20270608T170000
+SUMMARY:Capitoline Museums (Piazza del Campidoglio)
+DESCRIPTION:Day 6. The world's oldest public museum under Michelangelo's Ca
+ mpidoglio\, with the bronze Marcus Aurelius and Bernini's Medusa\; 1.3 km 
+ from Trastevere\, open daily 09:30-19:30. https://www.museicapitolini.org/
+GEO:41.892875;12.482758
+URL:https://www.museicapitolini.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-31@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270608T200000
+DTEND:20270608T210000
+SUMMARY:Glass Hostaria
+DESCRIPTION:Day 6. Uber-modern Trastevere trattoria\, €30-50\, contempora
+ ry take on Roman classics\; opens 20:00 on Tuesdays and closes 23:00\, so 
+ be seated by 21:30. https://en.wikivoyage.org/wiki/Rome/Trastevere
+GEO:41.890510;12.469180
+URL:https://en.wikivoyage.org/wiki/Rome/Trastevere
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-32@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270609T093000
+DTEND:20270609T103000
+SUMMARY:Slow morning near the hotel
+DESCRIPTION:Day 7. Full day kept free by the 18:45 return: coffee in Campo 
+ Marzio\, last strolls and souvenir shopping around Piazza Fiume before hea
+ ding to FCO in the mid-afternoon.
+GEO:41.908438;12.475953
+END:VEVENT
+BEGIN:VEVENT
+UID:rome-2027-06-03-to-2027-06-09-33@trip-planner
+DTSTAMP:20261203T142832Z
+DTSTART:20270609T184500
+DTEND:20270609T194500
+SUMMARY:Depart from Rome
+DESCRIPTION:Day 7. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/6gqhu964hf
+URL:https://kiwi.com/u/6gqhu964hf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,273 @@
+
+>>> USER: Class trip: 12 students (16-17 years old) and 2 teachers, 4 days in Berlin, 20-23 April 2027, from Helsinki. Low budget, about 6000 euros total. History, Berlin Wall, no nightlife.
+[   8.8s] concierge              CALL geocode_place({"name": "Helsinki"})
+[   8.8s] concierge              CALL geocode_place({"name": "Berlin"})
+[  14.2s] concierge              CALL save_trip_brief({"destination": "Berlin", "start_date": "2027-04-20", "end_date": "2027-04-23", "origin": "Helsinki", "travellers": 14, "budget_tier": "low", "total_budget_eur": 6000, "interests": ["history", "Berlin Wall"], "requirements": ["class trip with 12 students aged 16-17 and 2 teachers", "no nightlife act)
+[  14.2s]   ERR concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 20 Apr - 23 Apr 2027, 4 days and 3 nights. A group of 14: flights for more than 9 people a
+[  18.4s] <<< CONCIERGE:
+Here's your trip brief:
+
+- **Destination:** Berlin, Germany
+- **Dates:** 20 Apr – 23 Apr 2027 (4 days and 3 nights)
+- **Origin:** Helsinki
+- **Travellers:** 14 (12 students, 16–17 years old, and 2 teachers)
+- **Budget:** Low, ~6,000 EUR total for the group
+- **Interests:** History, Berlin Wall
+- **Requirements:** Class trip with 2 teachers supervising; no nightlife activities
+
+Note: since the group is over 9 people, flights will be handled through the airline's group desk, so flight prices will be estimates (per-person fare × group size).
+
+Does this look right? If so, I'll hand over to the planning team.
+
+
+>>> USER: Yes, that's right, go ahead.
+[  40.7s] concierge              CALL save_trip_brief({"destination": "Berlin", "start_date": "2027-04-20", "end_date": "2027-04-23", "origin": "Helsinki", "travellers": 14, "budget_tier": "low", "total_budget_eur": 6000, "interests": ["history", "Berlin Wall"], "requirements": ["class trip with 12 students aged 16-17 and 2 teachers", "no nightlife act)
+[  45.4s] food_agent             CALL local_dishes({"country": "Germany", "limit": 15})
+[  48.3s] airbnb_searcher        CALL airbnb_search({"adults": 14, "checkin": "2027-04-20", "checkout": "2027-04-23", "location": "Berlin, Germany"})
+[  50.5s] food_agent             CALL wikivoyage_section({"page": "Berlin", "section": "Eat"})
+[  50.6s] culture_agent          CALL find_sights({"lat": 52.51739, "lon": 13.39513, "interests": ["history", "Berlin Wall"], "radius_km": 3, "limit": 15})
+[  53.3s] hotel_searcher         CALL search_google_hotels({"area": "Berlin", "checkin": "2027-04-20", "checkout": "2027-04-23", "adults": 14, "rooms": 7, "sort_by": "lowest_price", "min_rating": 3.5, "max_results": 15})
+[  53.5s] flight_searcher        CALL search-flight({"flyFrom": "Helsinki", "flyTo": "Berlin", "departureDate": "20/04/2027", "adults": 14, "currency": "EUR", "sort": "price"})
+[  58.4s] culture_agent          CALL wikivoyage_section({"page": "Berlin", "section": "See"})
+[  58.4s] food_agent             CALL wikivoyage_section({"page": "Berlin/Mitte", "section": "Eat"})
+[  58.4s] food_agent             CALL wikivoyage_section({"page": "Berlin/East Central", "section": "Eat"})
+[  58.4s] ground_searcher        CALL plan_public_transport({"from_lat": 60.16662, "from_lon": 24.94354, "to_lat": 52.51739, "to_lon": 13.39513, "depart_date": "2027-04-20", "depart_time": "07:00", "max_results": 3})
+[  73.6s] culture_agent          CALL wikivoyage_section({"page": "Berlin/Mitte", "section": "See"})
+[  76.6s] airbnb_searcher        CALL airbnb_search({"adults": 14, "checkin": "2027-04-20", "checkout": "2027-04-23", "location": "Mitte, Berlin, Germany"})
+[  77.4s] flight_searcher        CALL search-flight({"flyFrom": "Berlin", "flyTo": "Helsinki", "departureDate": "23/04/2027", "adults": 14, "currency": "EUR", "sort": "price"})
+[  78.4s] ground_searcher        CALL plan_public_transport({"depart_date": "2027-04-23", "depart_time": "07:00", "from_lat": 52.51739, "from_lon": 13.39513, "max_results": 3, "to_lat": 60.16662, "to_lon": 24.94354})
+[  78.7s] food_agent             CALL web_search({"query": "Berlin traditional food currywurst döner pretzel strudel potato pancake", "max_results": 3})
+[  78.9s] culture_agent          CALL find_sight_hours({"lat": 52.51739, "lon": 13.39513, "radius_km": 6, "limit": 60})
+[  78.9s] culture_agent          CALL wikivoyage_section({"page": "Berlin/East Central", "section": "See"})
+[ 103.7s] ground_searcher        CALL web_search({"query": "FlixBus Helsinki to Berlin bus ticket price one way"})
+[ 104.1s] food_agent             CALL local_dishes({"country": "Germany", "limit": 15})
+[ 107.0s] airbnb_searcher        CALL airbnb_search({"adults": 14, "checkin": "2027-04-20", "checkout": "2027-04-23", "location": "Kreuzberg, Berlin, Germany"})
+[ 116.4s] hotel_searcher         CALL search_hotel_rates({"lat": 52.51739, "lon": 13.39513, "checkin": "2027-04-20", "checkout": "2027-04-23", "adults": 14, "rooms": 7, "radius_km": 3, "max_results": 15})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "Reichstag building, Berlin"})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "Checkpoint Charlie"})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "East Side Gallery"})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "Topography of Terror, Berlin"})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "Tränenpalast"})
+[ 122.1s] culture_agent          CALL wiki_summary({"title": "Mauermuseum, Berlin"})
+[ 123.4s] ground_searcher        CALL web_search({"query": "FlixBus Berlin to Helsinki bus ticket price one way euro"})
+[ 124.4s] food_agent             CALL web_search({"query": "Berlin traditional dishes currywurst döner pretzel strudel potato pancake", "max_results": 3})
+[ 146.6s] culture_agent          CALL web_search({"query": "Berlin events April 2027 major festivals"})
+[ 146.8s] ground_searcher        CALL web_search({"query": "FlixBus group booking 14 people bus discount students"})
+[ 380.7s]   EVENT ERROR food_agent: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+!!! EXCEPTION
+Traceback (most recent call last):
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\stress-test-2026-11-19\driver.py", line 89, in send
+    await asyncio.wait_for(consume(), timeout=TURN_TIMEOUT)
+  File "C:\Users\canba\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\stress-test-2026-11-19\driver.py", line 63, in consume
+    async for ev in runner.run_async(user_id="u", session_id=session.id,
+    ...<23 lines>...
+                log(f"[{now:6.1f}s] <<< {ev.author.upper()}:\n{txt}\n")
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 1228, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 581, in _run_node_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 321, in run_node_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 300, in _run
+    await runner._cleanup_root_task(  # pylint: disable=protected-access
+        task, runner.agent.name
+    )
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\runners.py", line 873, in _cleanup_root_task
+    await task
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner_utils.py", line 276, in _drive_root_node
+    raise e.error
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 176, in run
+    await self._execute_node(ctx, node_input)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 423, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_node_runner.py", line 437, in _run_node_loop
+    async for event in agen:
+    ...<8 lines>...
+        break
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\workflow\_base_node.py", line 213, in run
+    item = await anext(agen, _sentinel)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 388, in _run_impl
+    async for event in agen:
+    ...<6 lines>...
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\sequential_agent.py", line 130, in _run_async_impl
+    async for event in agen:
+    ...<2 lines>...
+        pause_invocation = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\parallel_agent.py", line 227, in _run_async_impl
+    async for event in agen:
+    ...<4 lines>...
+        pause_invocation = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\parallel_agent.py", line 164, in _merge_agent_run
+    raise eg.exceptions[0] from None
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\parallel_agent.py", line 146, in _merge_agent_run
+    raise payload
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\parallel_agent.py", line 112, in process_an_agent
+    async for event in events_for_one_agent:
+    ...<3 lines>...
+      await resume_signal.wait()
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 374, in run_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 476, in _run_with_lifecycle
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\base_agent.py", line 439, in _run
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\agents\llm_agent.py", line 639, in _run_async_impl
+    async for event in agen:
+    ...<8 lines>...
+        should_pause = True
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 298, in run_async
+    async for event in agen:
+    ...<3 lines>...
+        break
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 380, in _run_one_step_async
+    async for llm_response in agen:
+    ...<22 lines>...
+          yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 563, in _call_llm_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_model_call.py", line 324, in call_llm_async
+    async for event in agen:
+      yield event
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 169, in stream_in_scope
+    item = await _drive(owned.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 157, in _drive
+    return await step
+           ^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_model_call.py", line 285, in _call_llm_with_tracing
+    async for llm_response in agen:
+    ...<20 lines>...
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\base_llm_flow.py", line 613, in _run_and_handle_error
+    async for response in agen:
+      yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 579, in run_and_handle_error
+    raise model_error
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 556, in run_and_handle_error
+    async for llm_response in agen:
+      has_unfinished_partial_stream = bool(llm_response.partial)
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\utils\_runner_utils.py", line 62, in _stream_in_caller_scope
+    item = await _InContext(ctx, agen.__anext__())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\utils\_runner_utils.py", line 91, in __await__
+    waiting_on = self._ctx.run(coro.throw, error)
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\flows\llm_flows\core\_finalizer.py", line 470, in _record_model_responses
+    async for llm_response in timed:
+      tel_ctx.record_llm_response(invocation_context, llm_response)
+      yield llm_response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\telemetry\_instrumentation.py", line 1085, in time_model_awaits
+    async for response in responses:
+      yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\travel_planner\llm_cache.py", line 107, in generate_content_async
+    async for response in super().generate_content_async(llm_request, stream=stream):
+        yield response
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\models\lite_llm.py", line 5390, in generate_content_async
+    response = await self.llm_client.acompletion(**completion_args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\google\adk\models\lite_llm.py", line 1250, in acompletion
+    return await acompletion(
+           ^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\chat_completions\dispatch.py", line 129, in acompletion
+    return await _ADISPATCH.arun(
+           ^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\rust_bridge\dispatch.py", line 108, in arun
+    return await python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\utils.py", line 2617, in wrapper_async
+    raise e
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\utils.py", line 2432, in wrapper_async
+    result = await original_function(*args, **call_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\main.py", line 981, in acompletion
+    raise exception_type(
+          ~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        extra_kwargs=kwargs,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 2915, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 2660, in exception_type
+    _map_openai_exception(
+    ~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        extra_information=extra_information,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\.venv\Lib\site-packages\litellm\litellm_core_utils\exception_mapping_utils.py", line 552, in _map_openai_exception
+    raise InternalServerError(
+    ...<6 lines>...
+    )
+litellm.exceptions.InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.
+
+(skip @APPROVE: plan_status=None)
+
+=== done in 380.8 s, 35 tool calls, errors=['food_agent: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.', 'EXCEPTION on turn "Yes, that\'s right, go ahead.": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.']

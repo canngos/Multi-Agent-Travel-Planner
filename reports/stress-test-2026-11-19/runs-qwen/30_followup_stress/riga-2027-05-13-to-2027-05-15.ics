@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Riga
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-1@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T081000
+DTEND:20270513T091000
+SUMMARY:Arrive in Riga
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/9ykk6kx8t2
+URL:https://kiwi.com/u/9ykk6kx8t2
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-2@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T103000
+DTEND:20270513T120000
+SUMMARY:Riga Central Market
+DESCRIPTION:Day 1. Europe's largest market\, five Zeppelin hangars (1924-19
+ 30) with 3\,000+ stands — the travellers' markets interest\; rain shelte
+ r in the halls. https://en.wikipedia.org/wiki/Riga_Central_Market
+GEO:56.943710;24.114904
+URL:https://en.wikipedia.org/wiki/Riga_Central_Market
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-3@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T120000
+DTEND:20270513T133000
+SUMMARY:St. Peter's Church
+DESCRIPTION:Day 1. Riga's oldest church (1209)\; take the elevator up the 1
+ 23.5 m tower for a panorama — open today (tower closed only on Mondays)\
+ , indoor refuge in the rain. https://en.wikipedia.org/wiki/St._Peter%27s_C
+ hurch\,_Riga
+GEO:56.947500;24.109444
+URL:https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-4@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T133000
+DTEND:20270513T143000
+SUMMARY:Folkklubs Ala
+DESCRIPTION:Day 1. Budget Old Town cellar with live folk music and generous
+  portions of traditional Latvian pork dishes with rye bread (entrées ~€
+ 3.50-5)\; no opening hours published\, so confirm it is open for a Thursda
+ y lunch. https://www.riga-trip.com/guides/riga-restaurants-where-locals-ea
+ t
+GEO:56.946370;24.107700
+URL:https://www.riga-trip.com/guides/riga-restaurants-where-locals-eat
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-5@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T150000
+DTEND:20270513T161000
+SUMMARY:Museum of Decorative Arts and Design
+DESCRIPTION:Day 1. Seven collections of decorative art in Riga's oldest sto
+ ne building (St. George's Church\, 1204)\; a full hour before the 17:00 cl
+ ose.
+GEO:56.948100;24.109400
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-6@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T161000
+DTEND:20270513T174000
+SUMMARY:House of the Blackheads
+DESCRIPTION:Day 1. Rebuilt medieval merchant building (1334)\; enter by 16:
+ 10 so the visit ends right at the 17:00 Thursday closing. https://en.wikip
+ edia.org/wiki/House_of_the_Blackheads_(Riga)
+GEO:56.947139;24.106917
+URL:https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-7@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270513T190000
+DTEND:20270513T200000
+SUMMARY:Lido Alus sēta
+DESCRIPTION:Day 1. Medieval cellar buffet of hearty Latvian food (kotletes 
+ in mushroom sauce\, pelmeņi\, cabbage\, rye bread) with house beer — lo
+ w-budget dinner\, open until 21:00 on Thursdays. https://www.lido.lv/en/co
+ ntacts/lido-alus-seta
+GEO:56.948241;24.106398
+URL:https://www.lido.lv/en/contacts/lido-alus-seta
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-8@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T090000
+DTEND:20270514T094500
+SUMMARY:Moltto Coffee
+DESCRIPTION:Day 2. Coffee and pastry from the independent roaster right as 
+ it opens (09:00) before the museum day. https://www.openstreetmap.org/node
+ /4795470033
+GEO:56.948991;24.102230
+URL:https://www.openstreetmap.org/node/4795470033
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-9@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T100000
+DTEND:20270514T113000
+SUMMARY:Riga Art Nouveau Centre
+DESCRIPTION:Day 2. Museum in one of Riga's finest Jugendstil houses\, cover
+ ing the city's ~1/3 of Art Nouveau buildings (1904-1914) — the core of t
+ he art nouveau interest. https://en.wikipedia.org/wiki/Art_Nouveau_archite
+ cture_in_Riga
+GEO:56.959610;24.108517
+URL:https://en.wikipedia.org/wiki/Art_Nouveau_architecture_in_Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-10@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T123000
+DTEND:20270514T133000
+SUMMARY:Key to Riga
+DESCRIPTION:Day 2. Regional-cuisine restaurant near the Centrs for a mid-ra
+ nge sit-down lunch (open 12:00-23:00 on Fridays). https://www.openstreetma
+ p.org/node/445460372
+GEO:56.950008;24.105671
+URL:https://www.openstreetmap.org/node/445460372
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-11@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T140000
+DTEND:20270514T153000
+SUMMARY:Latvian National Museum of Art
+DESCRIPTION:Day 2. Over 52\,000 works of Latvian art from the mid-18th cent
+ ury to today\, itself housed in an Art Nouveau building\; open until 20:00
+  on Fridays.
+GEO:56.955780;24.113070
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-12@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T164500
+DTEND:20270514T173000
+SUMMARY:Freedom Monument
+DESCRIPTION:Day 2. The 42 m copper-and-granite symbol of Latvian sovereignt
+ y (1935)\; walk up to the ornate facades around it while the light is stil
+ l good. https://en.wikipedia.org/wiki/Freedom_Monument
+GEO:56.951556;24.113222
+URL:https://en.wikipedia.org/wiki/Freedom_Monument
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-13@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T173000
+DTEND:20270514T190000
+SUMMARY:Alberta iela Art Nouveau buildings
+DESCRIPTION:Day 2. Free strolling through the densest Art Nouveau cluster i
+ n the world (Eisenstein's facades on Alberta and Elizabetes iela). https:/
+ /en.wikivoyage.org/wiki/Riga/Centrs
+GEO:56.951600;24.110500
+URL:https://en.wikivoyage.org/wiki/Riga/Centrs
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-14@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270514T193000
+DTEND:20270514T203000
+SUMMARY:Milda
+DESCRIPTION:Day 2. Small Old Town Latvian restaurant (Michelin Bib Gourmand
+ )\; order grey peas with bacon and pelmeņi — generous portions\, ~€15
+ -30 per person. https://skydive.lv/en/blogs/articles/best-restaurants-riga
+ -2026
+GEO:56.945860;24.109860
+URL:https://skydive.lv/en/blogs/articles/best-restaurants-riga-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-15@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T070000
+DTEND:20270515T074500
+SUMMARY:Lapsa
+DESCRIPTION:Day 3. Small low-budget Old Town café for coffee and a light b
+ reakfast snack\; no opening hours are published\, so if Lapsa is not yet o
+ pen at 07:00\, keep the fallback of breakfast at the Liberty Hotel and sta
+ rt the checkout/bag drop there. https://www.openstreetmap.org/node/4805302
+ 121
+GEO:56.948891;24.105904
+URL:https://www.openstreetmap.org/node/4805302121
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-16@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T103000
+DTEND:20270515T120000
+SUMMARY:KGB Building (Corner House)
+DESCRIPTION:Day 3. Branch of the Occupation Museum in the 1944-1991 KGB hea
+ dquarters\, free entry\; a quick general exhibition plus the interrogation
+ -cellar story before the airport. https://en.wikivoyage.org/wiki/Riga/Cent
+ rs
+GEO:56.958168;24.124212
+URL:https://en.wikivoyage.org/wiki/Riga/Centrs
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-17@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T120000
+DTEND:20270515T124500
+SUMMARY:Parunāsim
+DESCRIPTION:Day 3. Casual early lunch (sklandrausis or pīrāgi if availabl
+ e) at the Old Town café\, open from 11:00 on Saturdays. https://www.opens
+ treetmap.org/node/4530036495
+GEO:56.950645;24.104680
+URL:https://www.openstreetmap.org/node/4530036495
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-18@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T133000
+DTEND:20270515T150000
+SUMMARY:Museum of the Occupation of Latvia
+DESCRIPTION:Day 3. Austere black Old Town building documenting Latvia's 51 
+ years of occupation (1940-91)\; open until 18:00 on Saturdays\, a 90-min v
+ isit leaving a buffer for the airport. https://en.wikipedia.org/wiki/Museu
+ m_of_the_Occupation_of_Latvia
+GEO:56.947092;24.106364
+URL:https://en.wikipedia.org/wiki/Museum_of_the_Occupation_of_Latvia
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-19@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T150000
+DTEND:20270515T163000
+SUMMARY:Art Museum Riga Bourse
+DESCRIPTION:Day 3. Latvia's most extensive world-art collection in the 19th
+ -century former stock exchange\, filling the last afternoon hours inside (
+ open until 18:00 on Saturdays) with a 2-h buffer to the airport.
+GEO:56.950089;24.105103
+END:VEVENT
+BEGIN:VEVENT
+UID:riga-2027-05-13-to-2027-05-15-20@trip-planner
+DTSTAMP:20261203T182420Z
+DTSTART:20270515T194000
+DTEND:20270515T204000
+SUMMARY:Depart from Riga
+DESCRIPTION:Day 3. Flight with airBaltic\; see Getting there and back. http
+ s://kiwi.com/u/vrsugdvrdx
+URL:https://kiwi.com/u/vrsugdvrdx
+END:VEVENT
+END:VCALENDAR

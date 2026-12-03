@@ -1,0 +1,381 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70040659999998,
+     35.6958759
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel",
+    "url": "https://www.booking.com/searchresults.html?ss=HOTEL+GROOVE+SHINJUKU%2C+A+PARKROYAL+Hotel%2C+Tokyo&checkin=2027-04-05&checkout=2027-04-11&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70041,
+     35.69588
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Breakfast near Shinjuku (hotel area)",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.763222,
+     35.678411
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Mitsubishi Ichigokan Museum",
+    "url": "https://en.wikipedia.org/wiki/Mitsubishi%20Ichigokan%20Museum%2C%20Tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.773429,
+     35.681629
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "山本山 ふじヱ茶房 (Yamamotoyama Fujie Saboro)",
+    "url": "https://www.openstreetmap.org/node/3505153907"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.795459,
+     35.713236
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Dembō-in Temple & Garden (Sensō-ji complex)",
+    "url": "http://www.senso-ji.jp/guide/guide13.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79675,
+     35.714722
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Sensō-ji (incl. Kaminarimon, Hōzōmon, Kannondō, Gojūnotō)",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70041,
+     35.69588
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Breakfast near Shinjuku (hotel area)",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.74333,
+     35.69513
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Yōshūkan Memorial Museum (Yasukuni)",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.704814,
+     35.696384
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Torafugu-Tei",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.767778,
+     35.701944
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Kanda Myojin Shrine",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.773056,
+     35.698333
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Akihabara Electric Town",
+    "url": "https://en.wikipedia.org/wiki/Akihabara"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70041,
+     35.69588
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Breakfast near Shinjuku (hotel area)",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.76091,
+     35.676373
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Idemitsu Museum of Arts",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.762643,
+     35.667988
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Sushi Kanesaka",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Ginza"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.745444,
+     35.658575
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Tokyo Tower",
+    "url": "https://en.wikipedia.org/wiki/Tokyo_Tower"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.69963,
+     35.689434
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "17:30",
+    "kind": "restaurant",
+    "name": "Pasutakan",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.70041,
+     35.69588
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Breakfast near Shinjuku (hotel area)",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.789728,
+     35.64938
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "teamLab Planets TOKYO",
+    "url": "https://planets.teamlab.art/tokyo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.69171,
+     35.68951
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Tokyo Metropolitan Government Center (free observatories)",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.700963,
+     35.693918
+    ]
+   },
+   "properties": {
+    "order": 19,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "15:30",
+    "kind": "restaurant",
+    "name": "Suzuya",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Shinjuku"
+   }
+  }
+ ]
+}

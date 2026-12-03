@@ -1,0 +1,197 @@
+{
+ "id": "n1_amsterdam_family",
+ "title": "Family with kids aged 8 and 11, Amsterdam 4 days",
+ "turns": [
+  {
+   "user": "A family trip to Amsterdam: two adults and two kids aged 8 and 11, flying from Helsinki, 14-17 July 2027. Mid budget, about 2200 euros in total. Kid-friendly museums and cycling.",
+   "seconds": 134.0,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the plan summary:\n\n- **Destination:** Amsterdam, Netherlands\n- **Dates:** 14 Jul – 17 Jul 2027 (4 days, 3 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults + 2 children (ages 8 and 11)\n- **Budget:** Mid, about 2,200 EUR total\n- **Interests:** Kid-friendly museums and cycling\n\nDoes this look right? Just confirm and I'll kick off the planning."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 2291.0,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Amsterdam (2027-07-14 to 2027-07-17)**\n\n- **Outbound:** KLM Royal Dutch Airlines flight 2027-07-14 07:00-08:30, 302 EUR\n- **Return:** Finnair flight 2027-07-17 19:25-22:45, 685 EUR\n- **Stay:** Corendon Amsterdam Schiphol Airport, a Tribute Portfolio Hotel (Schiphol Airport), 386 EUR in total\n\n- **Day 1 (Wed 2027-07-14):** 08:30 Arrive in Amsterdam · 12:30 The Pancake Bakery · 13:45 NEMO Science Museum · 15:30 Rembrandt House Museum (Het Rembrandthuis) · 18:00 Café Luxembourg\n- **Day 2 (Thu 2027-07-15):** 10:00 Museum Het Grachtenhuis (Museum of the Canals) · 11:15 Westerkerk · 12:30 Pancakes! Amsterdam · 14:00 Anne Frank House · 15:15 Nieuwe Kerk (New Church) · 19:00 Kinnaree\n- **Day 3 (Fri 2027-07-16):** 09:30 Van Gogh Museum · 12:30 Holtkamp · 13:30 Rijksmuseum · 18:30 De Blauwe Hollander\n- **Day 4 (Sat 2027-07-17):** 09:30 Cycling in Amsterdam (city bike rental) · 11:00 Vondelpark · 13:00 Burgermeester · 19:25 Depart from Amsterdam\n\nEstimated total: 2060 EUR (budget 2200 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 361.5,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: amsterdam-2027-07-14-to-2027-07-17.md (and amsterdam-2027-07-14-to-2027-07-17.html, best opened in a browser), the calendar amsterdam-2027-07-14-to-2027-07-17.ics, the map amsterdam-2027-07-14-to-2027-07-17.geojson in the output folder.\nTransport: out KLM Royal Dutch Airlines flight 14 Jul 07:00; back Finnair flight 17 Jul 19:25.\nStay: Corendon Amsterdam Schiphol Airport, a Tribute Portfolio Hotel (€386 in total).\nEstimated total: €2060, within your €2200 budget.\nThe guide ends with a few points to check before booking.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "What can we do if it rains?",
+   "seconds": 11.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Based on the guide, here are your indoor/rainy-day options already planned into the trip:\n\n**Museums (all indoor):**\n- **Day 1:** NEMO Science Museum (hands-on experiments, great for kids) and Rembrandt House Museum\n- **Day 2:** Museum Het Grachtenhuis (interactive canal-building museum), Anne Frank House, Nieuwe Kerk tower climb\n- **Day 3:** Van Gogh Museum and Rijksmuseum (both full afternoons of indoor sightseeing)\n\n**Cafés/restaurants (sheltered stops):**\n- The Pancake Bakery, Pancakes! Amsterdam, Café Luxembourg, Holtkamp, Kinnaree, De Blauwe Hollander, Burgermeester\n\n**Hotel perks:**\n- The Corendon Schiphol Airport hotel has an **indoor pool** the kids can use if a day is particularly wet.\n\nThe guide's typical weather for your dates shows 18–28 °C with a chance of light drizzle, so full rain is unlikely — but if it does happen, you've got plenty of museum time built in, especially on Days 1, 2, and 3."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 14 Jul - 17 Jul 2027, 4 days and 3 nights. Include the hard requirements (avoid_modes, req"
+ ],
+ "tool_calls": 63,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 23.21613780001644,
+   "last": 2797.8374747000635
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 179.5229718000628,
+   "last": 2424.962596000056
+  },
+  "food_agent": {
+   "events": 19,
+   "tool_calls": 9,
+   "first": 206.41846820001956,
+   "last": 621.4095355999889
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 219.19955270003993,
+   "last": 573.3532378000673
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 219.77556740003638,
+   "last": 520.5491235000081
+  },
+  "culture_agent": {
+   "events": 18,
+   "tool_calls": 15,
+   "first": 221.7824629000388,
+   "last": 689.4283916000277
+  },
+  "hotel_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 222.52487129997462,
+   "last": 600.2579807000002
+  },
+  "ground_searcher": {
+   "events": 8,
+   "tool_calls": 3,
+   "first": 224.60080789995845,
+   "last": 571.2420299999649
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 571.2448810000205,
+   "last": 571.2448810000205
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 600.2703207000159,
+   "last": 600.2703207000159
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 689.4289329999592,
+   "last": 689.4289329999592
+  },
+  "itinerary_writer": {
+   "events": 34,
+   "tool_calls": 11,
+   "first": 689.4291214999976,
+   "last": 2396.873561699991
+  },
+  "plan_critic": {
+   "events": 30,
+   "tool_calls": 9,
+   "first": 1234.1444021000061,
+   "last": 2424.9611413000384
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2768.54911500006,
+   "last": 2786.446160200052
+  }
+ },
+ "seconds": 2797.9,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Amsterdam",
+  "start_date": "2027-07-14",
+  "end_date": "2027-07-17",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 2200.0,
+  "interests": [
+   "kid-friendly museums",
+   "cycling"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 52.37308,
+  "destination_lon": 4.89245,
+  "destination_country": "Netherlands",
+  "requirements": [
+   "travelling with children aged 8 and 11"
+  ],
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 2060.0,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 16305
+ }
+}

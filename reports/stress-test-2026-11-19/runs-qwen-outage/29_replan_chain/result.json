@@ -1,0 +1,196 @@
+{
+ "id": "29_replan_chain",
+ "title": "Plan, then a cheaper hotel, then remove a sight, then new dates",
+ "turns": [
+  {
+   "user": "3 days in Krakow, 2 adults from Helsinki, 17-19 May 2027, mid budget 900 euros. History and pierogi.",
+   "seconds": 34.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip brief:\n\n- **Destination:** Krakow, Poland\n- **Dates:** 17 May – 19 May 2027 (3 days, 2 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** mid tier, 900 EUR total for the group\n- **Interests:** history, pierogi\n\nDoes this look good? I'll start planning as soon as you confirm."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 3278.2,
+   "replies": []
+  },
+  {
+   "user": "Change it: we want a cheaper hotel and we definitely don't want to visit Auschwitz.",
+   "seconds": 1544.6,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Krakow (2027-05-17 to 2027-05-19)**\n\n- **Outbound:** Finnair flight 2027-05-17 07:05-08:05, 216 EUR\n- **Return:** Finnair flight 2027-05-19 18:55-21:50, 161 EUR\n- **Stay:** K12 Apartments (Stare Podgórze), 92 EUR in total\n\n- **Day 1 (Mon 2027-05-17):** 08:05 Arrive in Krakow · 10:45 Rynek Underground · 11:30 Town Hall Tower · 13:00 St. Mary's Basilica · 15:00 Pierogarnia Krakowiacy · 15:45 Judah Food Market · 17:00 Walk around the Cloth Hall and the Main Market Square · 19:30 Czarna kaczka\n- **Day 2 (Tue 2027-05-18):** 09:30 Poranki - breakfast, coffee & cake · 10:00 Old Synagogue (Stara Synagoga) · 11:30 Remuh Synagogue & Jewish Cemetery · 13:00 St. Michael's Church (Skałka) · 14:15 Kuchnia u Doroty · 15:45 Oskar Schindler's Enamel Factory · 18:30 Marchewka z Groszkiem\n- **Day 3 (Wed 2027-05-19):** 09:30 Wawel Royal Castle · 11:30 Wawel Cathedral · 13:00 Pod Baranem · 14:30 Wawel Dragon's Cave (Smocza Jama) · 18:55 Depart from Krakow\n\nEstimated total: 876 EUR (budget 900 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  }
+ ],
+ "errors": [
+  "itinerary_writer: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn \"Yes, that's right, go ahead.\": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 17 May - 19 May 2027, 3 days and 2 nights.",
+  "hotel_searcher: search_hotel_rates -> error Tool budget used up (6 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 91,
+ "agents": {
+  "concierge": {
+   "events": 11,
+   "tool_calls": 6,
+   "first": 6.782063800026663,
+   "last": 3412.9967146000126
+  },
+  "planning_pipeline": {
+   "events": 3,
+   "tool_calls": 0,
+   "first": 39.581037399941124,
+   "last": 4857.722963199951
+  },
+  "food_agent": {
+   "events": 11,
+   "tool_calls": 4,
+   "first": 44.00712750002276,
+   "last": 3413.0184727000305
+  },
+  "airbnb_searcher": {
+   "events": 13,
+   "tool_calls": 5,
+   "first": 46.83381460001692,
+   "last": 3708.7953365999274
+  },
+  "culture_agent": {
+   "events": 48,
+   "tool_calls": 26,
+   "first": 47.149323599995114,
+   "last": 3805.0909943999723
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 47.27148729993496,
+   "last": 344.68002600001637
+  },
+  "hotel_searcher": {
+   "events": 20,
+   "tool_calls": 9,
+   "first": 48.97639650001656,
+   "last": 3711.3485572999343
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 50.831616599927656,
+   "last": 295.6727134999819
+  },
+  "transport_team": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 344.7340862000128,
+   "last": 3413.009063299978
+  },
+  "stay_team": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 438.86631620000117,
+   "last": 3711.354249499971
+  },
+  "review_loop": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 525.30655749992,
+   "last": 3805.1841117999284
+  },
+  "itinerary_writer": {
+   "events": 63,
+   "tool_calls": 23,
+   "first": 525.3067878999282,
+   "last": 4775.10108990001
+  },
+  "plan_critic": {
+   "events": 39,
+   "tool_calls": 12,
+   "first": 1254.0683065999765,
+   "last": 4857.7212928999215
+  }
+ },
+ "seconds": 4857.8,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Krakow",
+  "start_date": "2027-05-17",
+  "end_date": "2027-05-19",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 900.0,
+  "interests": [
+   "history",
+   "pierogi"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 50.04694,
+  "destination_lon": 19.99715,
+  "destination_country": "Poland",
+  "nights": 2,
+  "days": 3
+ },
+ "plan_status": "awaiting_approval",
+ "cost_total": 875.54,
+ "n_days": 3,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [
+  {
+   "day": 1,
+   "issue": "double_meal",
+   "detail": "'Pierogarnia Krakowiacy' at 15:00 and 'Judah Food Market' at 15:45 are two meals 45 min apart: keep one, and use the other slot for one of the listed alternatives or drop it.",
+   "alternatives": [
+    {
+     "name": "Cloth Hall (Sukiennice)",
+     "kind": "sight",
+     "km": 0.0,
+     "hours": "Gallery Tue-Fri 09:00-17:00, Sat 10:00-18:00, Sun 10:00-16:00",
+     "ticket_eur": null,
+     "budget_tier": null
+    },
+    {
+     "name": "Princes Czartoryski Museum",
+     "kind": "sight",
+     "km": 0.4,
+     "hours": "Tue-Fri 09:00-19:00, Sat 10:00-20:00, Sun 10:00-18:00",
+     "ticket_eur": 7.91,
+     "budget_tier": null
+    }
+   ],
+   "obvious": "two meals less than 2 hours apart"
+  }
+ ],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": []
+ }
+}

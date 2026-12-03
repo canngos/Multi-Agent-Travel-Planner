@@ -1,0 +1,214 @@
+{
+ "id": "n2_seville_vegetarian_solo",
+ "title": "Solo vegetarian, Seville 5 days from Stockholm",
+ "turns": [
+  {
+   "user": "5 days in Seville for me alone, 6-10 October 2027, from Stockholm. I'm vegetarian. Budget about 1200 euros. Flamenco, architecture and tapas.",
+   "seconds": 30.6,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip at a glance:\n\n- **Destination:** Seville, Spain\n- **Dates:** 06 Oct – 10 Oct 2027 (5 days, 4 nights)\n- **From:** Stockholm\n- **Travellers:** 1\n- **Budget:** ~1,200 € total\n- **Interests:** flamenco, architecture, tapas\n- **Requirements:** vegetarian\n\nShall I go ahead with these details?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1866.2,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Seville (2027-10-06 to 2027-10-10)**\n\n- **Outbound:** KLM Royal Dutch Airlines flight 2027-10-06 11:35-19:55, 122 EUR\n- **Return:** Air Europa, SAS flight 2027-10-10 10:10-16:40, 182 EUR\n- **Stay:** Single Room 1 (house) - Old Town. (Macarena), 280 EUR in total\n\n- **Day 1 (Wed 2027-10-06):** 19:55 Arrive in Seville · 20:45 Tablao Flamenco Los Gallos · 22:00 Bodega Paco Góngora\n- **Day 2 (Thu 2027-10-07):** 09:30 Seville Cathedral and Giralda · 11:30 Torre del Oro · 13:30 La Moneda · 15:30 Archivo General de Indias · 20:30 Bodeguita Romero\n- **Day 3 (Fri 2027-10-08):** 09:30 Real Alcázar de Sevilla · 12:30 Hospital de los Venerables · 14:00 Habanita · 16:30 Plaza de España · 20:30 Cafe-Bar Las Teresas\n- **Day 4 (Sat 2027-10-09):** 09:00 Casa de Pilatos · 11:30 Museo Palacio de la Condesa de Lebrija · 13:45 El Rinconcillo · 16:30 Metropol Parasol (Las Setas) · 19:00 Los Coloniales\n- **Day 5 (Sun 2027-10-10):** 10:10 Depart from Seville\n\nEstimated total: 982 EUR (budget 1200 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 258.7,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: seville-2027-10-06-to-2027-10-10.md (and seville-2027-10-06-to-2027-10-10.html, best opened in a browser), the calendar seville-2027-10-06-to-2027-10-10.ics, the map seville-2027-10-06-to-2027-10-10.geojson in the output folder.\nTransport: out KLM Royal Dutch Airlines flight 6 Oct 11:35; back Air Europa, SAS flight 10 Oct 10:10.\nStay: Single Room 1 (house) - Old Town. (€280 in total).\nEstimated total: €982, within your €1200 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Which restaurants in the plan are vegetarian-friendly?",
+   "seconds": 36.2,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Every restaurant in the guide is vegetarian-friendly. The guide says menus weren't checked in advance, but each one lists naturally vegetarian tapas options:\n\n- **Bodega Paco Góngora** (Day 1) – tortilla, patatas bravas, espinacas con garbanzos\n- **La Moneda** (Day 2) – espinacas con garbanzos, salmorejo (order \"sin jamón\"), tortilla\n- **Bodeguita Romero** (Day 2) – tortilla, patatas bravas, espinacas con garbanzos\n- **Habanita** (Day 3) – the trip's strongest vegetarian/vegan sit-down menu; called the dedicated veg/vegan lunch\n- **Cafe-Bar Las Teresas** (Day 3) – go for tortilla and patatas bravas rather than the ham\n- **El Rinconcillo** (Day 4) – espinacas con garbanzos and salmorejo (order \"sin jamón\")\n- **Los Coloniales** (Day 4) – vegetarian plates and homemade desserts\n\nThe guide reminds you to double-check each menu when you're there."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 06 Oct - 10 Oct 2027, 5 days and 4 nights. Include the hard requirements (avoid_modes, req"
+ ],
+ "tool_calls": 47,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 13.086036800057627,
+   "last": 2191.6560141000664
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 47.783352700062096,
+   "last": 1896.7628944000462
+  },
+  "food_agent": {
+   "events": 16,
+   "tool_calls": 7,
+   "first": 59.46947720006574,
+   "last": 915.7072176000802
+  },
+  "flight_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 62.850373600027524,
+   "last": 857.8018033000408
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 68.04507180000655,
+   "last": 449.8446100000292
+  },
+  "culture_agent": {
+   "events": 23,
+   "tool_calls": 11,
+   "first": 68.04565910005476,
+   "last": 914.9394894000143
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 79.42715020000469,
+   "last": 428.24112580006476
+  },
+  "ground_searcher": {
+   "events": 8,
+   "tool_calls": 4,
+   "first": 80.71669440006372,
+   "last": 554.1490843000356
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 449.84950160002336,
+   "last": 449.84950160002336
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 857.8806386999786,
+   "last": 857.8806386999786
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 915.7075697000837,
+   "last": 915.7075697000837
+  },
+  "itinerary_writer": {
+   "events": 14,
+   "tool_calls": 4,
+   "first": 915.7077123000054,
+   "last": 1809.9649459000211
+  },
+  "plan_critic": {
+   "events": 16,
+   "tool_calls": 5,
+   "first": 1436.389740500017,
+   "last": 1896.7623949000845
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2132.1439021000406,
+   "last": 2155.469223299995
+  }
+ },
+ "seconds": 2191.7,
+ "brief": {
+  "origin": "Stockholm",
+  "destination": "Seville",
+  "start_date": "2027-10-06",
+  "end_date": "2027-10-10",
+  "travellers": 1,
+  "budget_tier": "mid",
+  "total_budget_eur": 1200.0,
+  "interests": [
+   "flamenco",
+   "architecture",
+   "tapas"
+  ],
+  "origin_lat": 59.32512,
+  "origin_lon": 18.07109,
+  "destination_lat": 37.38863,
+  "destination_lon": -5.99534,
+  "destination_country": "Spain",
+  "requirements": [
+   "vegetarian"
+  ],
+  "nights": 4,
+  "days": 5
+ },
+ "plan_status": "approved",
+ "cost_total": 982.5,
+ "n_days": 5,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 2,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:30-20:30.",
+   "alternatives": [
+    {
+     "name": "Museo de Bellas Artes de Sevilla",
+     "kind": "sight",
+     "km": 1.0,
+     "hours": "1 Sep-31 Jul: Tue-Sat 09:00-21:00, Sun and holidays 09:00-15:00",
+     "ticket_eur": 1.5,
+     "budget_tier": null
+    },
+    {
+     "name": "Palacio de las Dueñas",
+     "kind": "sight",
+     "km": 1.2,
+     "hours": "Oct-Mar: Mon-Sat 10:00-18:00",
+     "ticket_eur": 14.0,
+     "budget_tier": null
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 14895
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.087699,
+     59.30278
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Motel L Hammarby Sjöstad",
+    "url": "https://www.booking.com/searchresults.html?ss=Motel+L+Hammarby+Sj%C3%B6stad%2C+Stockholm&checkin=2027-05-07&checkout=2027-05-09&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.07039,
+     59.32576
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Stockholm Cathedral (Storkyrkan)",
+    "url": "https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.071506,
+     59.325869
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "10:15",
+    "kind": "sight",
+    "name": "Stortorget and Slottsbacken",
+    "url": "https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.06461,
+     59.32465
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Riddarholmen Church",
+    "url": "https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.04365,
+     59.3265
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Kungsholmen",
+    "url": "https://en.wikivoyage.org/wiki/Stockholm/Kungsholmen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.084654,
+     59.325814
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Swedish Centre for Architecture and Design (ArkDes)",
+    "url": "https://arkdes.se/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.09137,
+     59.328084
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Vasa Museum",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.070131,
+     59.32467
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-08",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Kryp In",
+    "url": "https://www.openstreetmap.org/node/1778676726"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.359722,
+     59.403056
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 3,
+    "date": "2027-05-09",
+    "time": "09:30",
+    "kind": "free",
+    "name": "Drive the car to Vaxholm (~40 km via the Vaxholm Bridge)",
+    "url": "https://www.stockholmtourism.org/archipelago-day-trip"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.359722,
+     59.403056
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-05-09",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Vaxholm Fortress (Vaxholms fästning)",
+    "url": "https://en.wikipedia.org/wiki/Vaxholm_Fortress"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.359722,
+     59.403056
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-05-09",
+    "time": "14:00",
+    "kind": "free",
+    "name": "Lunch near Vaxholm",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.087699,
+     59.30278
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-05-09",
+    "time": "15:30",
+    "kind": "free",
+    "name": "Drive back to the hotel and pick up the car",
+    "url": null
+   }
+  }
+ ]
+}

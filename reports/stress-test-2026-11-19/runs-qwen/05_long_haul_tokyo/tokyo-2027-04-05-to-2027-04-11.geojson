@@ -1,0 +1,324 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.739063,
+     35.672582
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Via Inn Prime Akasaka",
+    "url": "https://www.booking.com/searchresults.html?ss=Via+Inn+Prime+Akasaka%2C+Tokyo&checkin=2027-04-05&checkout=2027-04-11&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.770573,
+     35.715244
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Ueno Park",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Ueno"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.79675,
+     35.714722
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Sensō-ji (Kaminarimon & Kannon-dō)",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Asakusa"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.776333,
+     35.718997
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Tokyo National Museum",
+    "url": "http://www.tnm.jp"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.695534,
+     35.657475
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 3,
+    "date": "2027-04-07",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Gonpachi",
+    "url": "https://gonpachi.jp/shibuya/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.773056,
+     35.698333
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Akihabara (Electric Town)",
+    "url": "https://en.wikipedia.org/wiki/Akihabara"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.766735,
+     35.670067
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Nataraj",
+    "url": "https://nataraj.co.jp/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.767778,
+     35.701944
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Kanda Shrine",
+    "url": "http://www.kandamyoujin.or.jp"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7702882,
+     35.6648699
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 4,
+    "date": "2027-04-08",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Sushisay Main Store",
+    "url": "http://www.tsukijisushisay.co.jp/store/honten.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.743418,
+     35.662002
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "teamLab Borderless (Azabudai Hills)",
+    "url": "https://www.teamlab.art/e/tokyo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.762643,
+     35.667988
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "12:00",
+    "kind": "restaurant",
+    "name": "Sushi Kanesaka",
+    "url": "http://www.sushi-kanesaka.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.745444,
+     35.658575
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Tokyo Tower",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7802912,
+     35.662699
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 5,
+    "date": "2027-04-09",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Oshio Honten",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Chuo"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.699167,
+     35.676111
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Meiji Shrine",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Harajuku"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7705718,
+     35.6659208
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Sushizanmai",
+    "url": "http://www.kiyomura.co.jp/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.7521,
+     35.6825
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Imperial Palace (Chiyoda)",
+    "url": "https://en.wikivoyage.org/wiki/Tokyo/Chiyoda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.693348,
+     35.681875
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 6,
+    "date": "2027-04-10",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Restaurant Kinoshita",
+    "url": "http://www.restaurant-kinoshita.com"
+   }
+  }
+ ]
+}

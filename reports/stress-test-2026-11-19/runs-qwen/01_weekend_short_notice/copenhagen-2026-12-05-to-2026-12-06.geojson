@@ -1,0 +1,210 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5622473,
+     55.6722501
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "MEININGER Hotel Copenhagen",
+    "url": "https://www.booking.com/searchresults.html?ss=MEININGER+Hotel+Copenhagen%2C+Copenhagen&checkin=2026-12-05&checkout=2026-12-06&group_adults=1&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.577778,
+     55.685556
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Rosenborg Castle",
+    "url": "https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/opening-hours"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.593333,
+     55.684028
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "12:00",
+    "kind": "sight",
+    "name": "Amalienborg Palace",
+    "url": "https://denkongeligesamling.dk/en/amalienborg-museum"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.59295,
+     55.68731
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Café Petersborg",
+    "url": "https://en.wikivoyage.org/wiki/Copenhagen/Indre_By"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.589444,
+     55.685
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Marmorkirken (Marble Church)",
+    "url": "https://marmorkirken.dk/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.590659,
+     55.679687
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Nyhavn",
+    "url": "https://en.wikipedia.org/wiki/Nyhavn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.57594,
+     55.67955
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 1,
+    "date": "2026-12-05",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Bøf og Ost",
+    "url": "https://en.wikivoyage.org/wiki/Copenhagen/Indre_By"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.578889,
+     55.675833
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2026-12-06",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Christiansborg Palace",
+    "url": "https://en.wikipedia.org/wiki/Christiansborg_Palace"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.57426,
+     55.680162
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2026-12-06",
+    "time": "12:15",
+    "kind": "restaurant",
+    "name": "Riz Raz",
+    "url": "https://www.rizraz.dk/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.57827,
+     55.67669
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2026-12-06",
+    "time": "13:30",
+    "kind": "sight",
+    "name": "Thorvaldsen Museum",
+    "url": "http://www.thorvaldsensmuseum.dk/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.594261,
+     55.672915
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2026-12-06",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Church of Our Saviour (Vor Frelsers Kirke)",
+    "url": "https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen"
+   }
+  }
+ ]
+}

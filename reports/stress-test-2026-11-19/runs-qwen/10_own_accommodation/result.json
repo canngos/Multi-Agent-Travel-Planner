@@ -1,0 +1,202 @@
+{
+ "id": "10_own_accommodation",
+ "title": "Staying with friends in Amsterdam (no stay search)",
+ "turns": [
+  {
+   "user": "4 days in Amsterdam, 2-5 June 2027, from Oulu, 1 person. I stay with friends so I don't need accommodation. Budget 700 euros. Art and cycling.",
+   "seconds": 19.1,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the plan to confirm:\n\n- **Destination:** Amsterdam, Netherlands\n- **Dates:** 02 Jun – 05 Jun 2027 (4 days and 3 nights)\n- **From:** Oulu\n- **Travellers:** 1\n- **Accommodation:** none needed (staying with friends)\n- **Budget:** 700 € total (mid tier)\n- **Interests:** art, cycling\n\nLooks good?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 2655.0,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Amsterdam (2027-06-02 to 2027-06-05)**\n\n- **Outbound:** Finnair flight 2027-06-02 05:40-09:45, 174 EUR\n- **Return:** KLM Royal Dutch Airlines, Finnair flight 2027-06-05 21:00-06:45 (+1 day, 8 h 45 min), 221 EUR\n- **Stay:** your own place (no accommodation needed)\n\n- **Day 1 (Wed 2027-06-02):** 09:45 Arrive in Amsterdam · 13:45 New King · 16:00 Prinsengracht / canal walk · 19:00 Long Pura\n- **Day 2 (Thu 2027-06-03):** 09:30 Van Gogh Museum · 12:15 Burgermeester · 14:00 Rijksmuseum · 17:15 Vondelpark · 18:45 Kantjil & de Tijger\n- **Day 3 (Fri 2027-06-04):** 10:00 Rembrandt House · 12:30 Haring & Zo · 13:15 Royal Palace (exterior) · 14:00 Begijnhof · 15:00 Canal Ring cycle loop (UNESCO World Heritage) · 16:45 Van der Linde · 19:30 Greetje\n- **Day 4 (Sat 2027-06-05):** 13:45 Café Luxembourg · 15:00 Dam Square photos · 21:00 Depart from Amsterdam\n\nEstimated total: 702 EUR (budget 700 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 266.6,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: amsterdam-2027-06-02-to-2027-06-05.md (and amsterdam-2027-06-02-to-2027-06-05.html, best opened in a browser), the calendar amsterdam-2027-06-02-to-2027-06-05.ics, the map amsterdam-2027-06-02-to-2027-06-05.geojson in the output folder.\nTransport: out Finnair flight 2 Jun 05:40; back KLM Royal Dutch Airlines, Finnair flight 5 Jun 21:00.\nEstimated total: €702, €2 over your €700 budget.\nThe guide ends with a few points to check before booking.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Where am I staying according to the guide?",
+   "seconds": 6.6,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "According to the guide, you're staying in your own place — you're with friends, so no accommodation was searched and the stay cost is listed as €0."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 02 Jun - 05 Jun 2027, 4 days and 3 nights.",
+  "plan_critic: calculate_trip_cost -> error Tool budget used up (5 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 66,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 6.39948469994124,
+   "last": 2947.334188399953
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 26.291482299915515,
+   "last": 2674.1580425999127
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 26.31662920000963,
+   "last": 26.31662920000963
+  },
+  "food_agent": {
+   "events": 11,
+   "tool_calls": 5,
+   "first": 35.348298999946564,
+   "last": 510.9291110999184
+  },
+  "flight_searcher": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 38.668085699900985,
+   "last": 445.41817089996766
+  },
+  "culture_agent": {
+   "events": 19,
+   "tool_calls": 13,
+   "first": 38.72096509998664,
+   "last": 617.1109741999535
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 44.20649599994067,
+   "last": 484.7864076999249
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 484.7877067999216,
+   "last": 484.7877067999216
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 617.143970199977,
+   "last": 617.143970199977
+  },
+  "itinerary_writer": {
+   "events": 52,
+   "tool_calls": 20,
+   "first": 617.1441768999211,
+   "last": 2607.3685831999173
+  },
+  "plan_critic": {
+   "events": 36,
+   "tool_calls": 12,
+   "first": 890.4694378999993,
+   "last": 2674.156575999921
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2909.573111400008,
+   "last": 2940.7248342999956
+  }
+ },
+ "seconds": 2947.3,
+ "brief": {
+  "origin": "Oulu",
+  "destination": "Amsterdam",
+  "start_date": "2027-06-02",
+  "end_date": "2027-06-05",
+  "travellers": 1,
+  "budget_tier": "mid",
+  "total_budget_eur": 700.0,
+  "interests": [
+   "art",
+   "cycling"
+  ],
+  "origin_lat": 65.01179,
+  "origin_lon": 25.4702,
+  "destination_lat": 52.37308,
+  "destination_lon": 4.89245,
+  "destination_country": "Netherlands",
+  "own_accommodation": true,
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 702.0,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [
+  {
+   "day": null,
+   "issue": "over_budget",
+   "detail": "Total €702 is €2 over the €700 budget. Food and local transport are fixed typical costs, not options. Options: return: the cheapest option (FlixBus-eu 2027-06-05T09:49, €150, saves €71); remove paid sights from the plan (tickets total €75; ticket prices themselves never change)."
+  }
+ ],
+ "final_should_fix": [
+  {
+   "day": 4,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 09:30-13:45."
+  },
+  {
+   "day": null,
+   "issue": "interest_not_found",
+   "detail": "The research found nothing for the interest 'cycling', so the plan has nothing for it."
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 14196
+ }
+}

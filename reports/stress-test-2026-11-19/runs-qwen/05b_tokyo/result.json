@@ -1,0 +1,361 @@
+{
+ "id": "05b_tokyo",
+ "title": "Tokyo 7 days (answering the province question)",
+ "turns": [
+  {
+   "user": "Tokyo for a week, 2 adults, from Helsinki, 5-11 April 2027 (cherry blossom!). High budget, around 8000 euros. Anime, sushi, temples.",
+   "seconds": 34.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the plan I'm about to lock in:\n\n- **Destination:** Tokyo, Japan\n- **Dates:** 05 Apr – 11 Apr 2027 (7 days and 6 nights) — cherry blossom season\n- **From:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** ~8,000 EUR total for the group (high tier)\n- **Interests:** anime, sushi, temples\n\nSound good? Confirm and I'll send it off to the planning team."
+    }
+   ]
+  },
+  {
+   "user": "Central Tokyo, the 23 wards, we'd like to be based around Shinjuku.",
+   "seconds": 1804.5,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Tokyo (2027-04-05 to 2027-04-11)**\n\n- **Outbound:** Finnair, China Eastern Airlines flight 2027-04-05 20:25-20:55 (+1 day, 18 h 30 min), 1160 EUR\n- **Return:** Peach Aviation, China Southern Airlines flight 2027-04-11 02:10-18:35, 1008 EUR\n- **Stay:** HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (Kabukichō 1), 2040 EUR in total\n\n- **Day 1 (Mon 2027-04-05):** 20:25 Depart from Helsinki\n- **Day 2 (Tue 2027-04-06):** 20:55 Arrive in Tokyo\n- **Day 3 (Wed 2027-04-07):** 09:30 Breakfast near Shinjuku (hotel area) · 10:30 Mitsubishi Ichigokan Museum · 12:30 山本山 ふじヱ茶房 (Yamamotoyama Fujie Saboro) · 14:30 Dembō-in Temple & Garden (Sensō-ji complex) · 16:00 Sensō-ji (incl. Kaminarimon, Hōzōmon, Kannondō, Gojūnotō) · 18:00 Lunch near Asakusa\n- **Day 4 (Thu 2027-04-08):** 09:30 Breakfast near Shinjuku (hotel area) · 10:30 Yōshūkan Memorial Museum (Yasukuni) · 12:30 Torafugu-Tei · 15:30 Kanda Myojin Shrine · 16:30 Akihabara Electric Town · 19:30 Dinner near Akihabara (street stalls / themed café)\n- **Day 5 (Fri 2027-04-09):** 09:30 Breakfast near Shinjuku (hotel area) · 10:30 Idemitsu Museum of Arts · 12:30 Sushi Kanesaka · 15:00 Tokyo Tower · 17:30 Pasutakan\n- **Day 6 (Sat 2027-04-10):** 09:30 Breakfast near Shinjuku (hotel area) · 10:30 teamLab Planets TOKYO · 14:00 Tokyo Metropolitan Government Center (free observatories) · 15:30 Suzuya\n- **Day 7 (Sun 2027-04-11):** 02:10 Depart from Tokyo\n\nEstimated total: 5424 EUR (budget 8000 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 230.5,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: tokyo-2027-04-05-to-2027-04-11.md (and tokyo-2027-04-05-to-2027-04-11.html, best opened in a browser), the calendar tokyo-2027-04-05-to-2027-04-11.ics, the map tokyo-2027-04-05-to-2027-04-11.geojson in the output folder.\nTransport: out Finnair, China Eastern Airlines flight 5 Apr 20:25; back Peach Aviation, China Southern Airlines flight 11 Apr 02:10.\nStay: HOTEL GROOVE SHINJUKU, A PARKROYAL Hotel (€2040 in total).\nEstimated total: €5424, within your €8000 budget.\nThe guide ends with a few points to check before booking.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "How much is the flight and which airline?",
+   "seconds": 6.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "From the guide:\n\n**Outbound:** Finnair + China Eastern Airlines — HEL → ARN → PVG → NRT, dep 2027-04-05 20:25, arr 2027-04-06 20:55 — **1,160 EUR** for both travellers (the fastest option). A cheaper option is the same route departing 15:55 for **1,075 EUR**.\n\n**Return:** Peach Aviation + China Southern Airlines — HND → ICN → PKX → HEL, dep 2027-04-11 02:10, arr 18:35 — **1,008 EUR** for both travellers (fastest). A cheaper option is Scoot + Air Serbia (8:20 dep, next-day arrival) for **832 EUR**.\n\nTwo cautions from the guide: both chosen legs are multi-airline self-transfers on separate tickets (missed-connection risk is on you), and the outbound includes only personal items — no cabin or checked bags, so bag fees are extra."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 05 Apr - 11 Apr 2027, 7 days and 6 nights.",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: cluster_by_distance -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: cluster_by_distance -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: cluster_by_distance -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 71,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 21.31636180006899,
+   "last": 2075.986803600099
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 46.05744590004906,
+   "last": 1839.0058598000323
+  },
+  "food_agent": {
+   "events": 19,
+   "tool_calls": 9,
+   "first": 50.58619719999842,
+   "last": 228.65953400009312
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 59.291100900038145,
+   "last": 197.1619728000369
+  },
+  "culture_agent": {
+   "events": 28,
+   "tool_calls": 16,
+   "first": 60.05017330008559,
+   "last": 334.79153250006493
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 60.11396460002288,
+   "last": 204.60657160007395
+  },
+  "ground_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 67.75747120007873,
+   "last": 142.22840740007814
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 70.05487980006728,
+   "last": 208.44798610010184
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 204.65685480006505,
+   "last": 204.65685480006505
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 208.45386590005364,
+   "last": 208.45386590005364
+  },
+  "review_loop": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 334.7919611000689,
+   "last": 1839.0050081000663
+  },
+  "itinerary_writer": {
+   "events": 54,
+   "tool_calls": 21,
+   "first": 334.7921150000766,
+   "last": 1803.9033387000673
+  },
+  "plan_critic": {
+   "events": 26,
+   "tool_calls": 7,
+   "first": 613.3850935000228,
+   "last": 1839.0018841000274
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2052.9640882000094,
+   "last": 2069.524642100092
+  }
+ },
+ "seconds": 2076.0,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Tokyo",
+  "start_date": "2027-04-05",
+  "end_date": "2027-04-11",
+  "travellers": 2,
+  "budget_tier": "high",
+  "total_budget_eur": 8000.0,
+  "interests": [
+   "anime",
+   "sushi",
+   "temples"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 35.67686,
+  "destination_lon": 139.76389,
+  "destination_country": "Japan",
+  "requirements": [
+   "stay based around Shinjuku",
+   "sights in central Tokyo (the 23 special wards)"
+  ],
+  "nights": 6,
+  "days": 7
+ },
+ "plan_status": "approved",
+ "cost_total": 5424.0,
+ "n_days": 7,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": [
+    {
+     "name": "Kurukuru Wanko",
+     "kind": "restaurant",
+     "km": 0.1,
+     "hours": "Daily 11:00-18:30 (last entry), closes 19:30",
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "Onegiya Shinjuku ten",
+     "kind": "restaurant",
+     "km": 0.7,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": [
+    {
+     "name": "Kurukuru Wanko",
+     "kind": "restaurant",
+     "km": 0.1,
+     "hours": "Daily 11:00-18:30 (last entry), closes 19:30",
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "Onegiya Shinjuku ten",
+     "kind": "restaurant",
+     "km": 0.7,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "issue": "long_walk",
+   "detail": "11.2 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 3,
+   "issue": "far_meal",
+   "detail": "'山本山 ふじヱ茶房 (Yamamotoyama Fujie Saboro)' is 2.5 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 4,
+   "issue": "long_walk",
+   "detail": "13.7 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 4,
+   "issue": "far_meal",
+   "detail": "'Torafugu-Tei' is 5.1 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 5,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 17:30-22:00.",
+   "alternatives": [
+    {
+     "name": "Hie Shrine (Torii tunnel)",
+     "kind": "sight",
+     "km": 1.5,
+     "hours": "grounds open dawn to dusk (haiden 09:00-17:00 per shrine practice — not confirmed by tools)",
+     "ticket_eur": 0,
+     "budget_tier": null
+    },
+    {
+     "name": "Imperial Palace East Garden",
+     "kind": "sight",
+     "km": 2.2,
+     "hours": "Open daily except Mondays and Fridays (09:00-16:30)",
+     "ticket_eur": 0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  },
+  {
+   "day": 5,
+   "issue": "long_walk",
+   "detail": "14.1 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 5,
+   "issue": "far_meal",
+   "detail": "'Pasutakan' is 5.4 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:30-22:00.",
+   "alternatives": [
+    {
+     "name": "Hie Shrine (Torii tunnel)",
+     "kind": "sight",
+     "km": 0.6,
+     "hours": "grounds open dawn to dusk (haiden 09:00-17:00 per shrine practice — not confirmed by tools)",
+     "ticket_eur": 0,
+     "budget_tier": null
+    },
+    {
+     "name": "Suga Shrine (Your Name filming spot)",
+     "kind": "sight",
+     "km": 2.4,
+     "hours": "10:00-17:00",
+     "ticket_eur": 0,
+     "budget_tier": null
+    },
+    {
+     "name": "Imperial Palace East Garden",
+     "kind": "sight",
+     "km": 2.5,
+     "hours": "Open daily except Mondays and Fridays (09:00-16:30)",
+     "ticket_eur": 0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "long_walk",
+   "detail": "20.5 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 6,
+   "issue": "far_meal",
+   "detail": "'Suzuya' is 4.5 km from the day's sights.",
+   "alternatives": []
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 17361
+ }
+}

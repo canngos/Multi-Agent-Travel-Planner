@@ -1,0 +1,305 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3754,
+     48.8677
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Courtyard apartment Paris 11",
+    "url": "https://www.airbnb.com/rooms/1125519874824008538?check_in=2027-04-03&check_out=2027-04-06&adults=2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.33575,
+     48.861089
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-04-03",
+    "time": "12:30",
+    "kind": "sight",
+    "name": "The Louvre",
+    "url": "https://en.wikipedia.org/wiki/Louvre"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.341798,
+     48.8642
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-04-03",
+    "time": "14:30",
+    "kind": "restaurant",
+    "name": "À la Cloche des Halles",
+    "url": "https://en.wikivoyage.org/wiki/Paris/1st_arrondissement"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.326389,
+     48.86
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-04-03",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Musée d'Orsay",
+    "url": "https://museeorsay.paris/en/opening-hours"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3465,
+     48.8629
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-04-03",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Stohrer (historic pâtisserie)",
+    "url": "https://midlifeglobetrotter.com/best-paris-croissants"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.344001,
+     48.861521
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-04-03",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Chez Denise",
+    "url": "https://en.wikivoyage.org/wiki/Paris/1st_arrondissement"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.345028,
+     48.855369
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Sainte-Chapelle",
+    "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3498,
+     48.853
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "11:30",
+    "kind": "sight",
+    "name": "Notre Dame Cathedral",
+    "url": "https://en.wikipedia.org/wiki/Notre-Dame%20de%20Paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.344692,
+     48.852806
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Crêperie Génia",
+    "url": "https://www.openstreetmap.org/node/2545292611"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.342,
+     48.849
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Maison d'Isabelle (boulangerie)",
+    "url": "https://www.merveil-paris.com/en/blog/boulangerie-bakery-paris"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.346072,
+     48.846189
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Panthéon",
+    "url": "https://www.paris-pantheon.fr/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.344692,
+     48.852806
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2027-04-04",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Crêperie Génia",
+    "url": "https://www.openstreetmap.org/node/2545292611"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.2945,
+     48.85822
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-04-05",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Eiffel Tower",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.32225,
+     48.863833
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-04-05",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Musée de l'Orangerie",
+    "url": "https://www.musee-orangerie.fr/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.345878,
+     48.858616
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-04-05",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "La Robe et le Palais",
+    "url": "https://en.wikivoyage.org/wiki/Paris/1st_arrondissement"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.343,
+     48.886694
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-04-06",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Sacré-Cœur",
+    "url": "https://en.wikivoyage.org/wiki/Paris"
+   }
+  }
+ ]
+}

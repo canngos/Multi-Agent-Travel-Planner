@@ -1,0 +1,118 @@
+{
+ "id": "06_big_group",
+ "title": "School group of 14 to Berlin, low budget",
+ "turns": [
+  {
+   "user": "Class trip: 12 students (16-17 years old) and 2 teachers, 4 days in Berlin, 20-23 April 2027, from Helsinki. Low budget, about 6000 euros total. History, Berlin Wall, no nightlife.",
+   "seconds": 18.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip brief:\n\n- **Destination:** Berlin, Germany\n- **Dates:** 20 Apr – 23 Apr 2027 (4 days and 3 nights)\n- **Origin:** Helsinki\n- **Travellers:** 14 (12 students, 16–17 years old, and 2 teachers)\n- **Budget:** Low, ~6,000 EUR total for the group\n- **Interests:** History, Berlin Wall\n- **Requirements:** Class trip with 2 teachers supervising; no nightlife activities\n\nNote: since the group is over 9 people, flights will be handled through the airline's group desk, so flight prices will be estimates (per-person fare × group size).\n\nDoes this look right? If so, I'll hand over to the planning team."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 362.3,
+   "replies": []
+  }
+ ],
+ "errors": [
+  "food_agent: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn \"Yes, that's right, go ahead.\": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 20 Apr - 23 Apr 2027, 4 days and 3 nights. A group of 14: flights for more than 9 people a"
+ ],
+ "tool_calls": 35,
+ "agents": {
+  "concierge": {
+   "events": 7,
+   "tool_calls": 4,
+   "first": 8.839234100072645,
+   "last": 40.67193950002547
+  },
+  "planning_pipeline": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 40.67432940006256,
+   "last": 40.67432940006256
+  },
+  "food_agent": {
+   "events": 14,
+   "tool_calls": 7,
+   "first": 45.41256399999838,
+   "last": 380.7351352000842
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 48.30600600002799,
+   "last": 281.869853900047
+  },
+  "culture_agent": {
+   "events": 12,
+   "tool_calls": 12,
+   "first": 50.589015800040215,
+   "last": 149.56252500007395
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 53.28168180002831,
+   "last": 313.9692432000302
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 53.45031910005491,
+   "last": 310.554766700021
+  },
+  "ground_searcher": {
+   "events": 12,
+   "tool_calls": 5,
+   "first": 58.43211500009056,
+   "last": 325.26133370003663
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 313.9799790000543,
+   "last": 313.9799790000543
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 325.26292140001897,
+   "last": 325.26292140001897
+  }
+ },
+ "seconds": 380.8,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Berlin",
+  "start_date": "2027-04-20",
+  "end_date": "2027-04-23",
+  "travellers": 14,
+  "budget_tier": "low",
+  "total_budget_eur": 6000.0,
+  "interests": [
+   "history",
+   "Berlin Wall"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 52.51739,
+  "destination_lon": 13.39513,
+  "destination_country": "Germany",
+  "requirements": [
+   "class trip with 12 students aged 16-17 and 2 teachers",
+   "no nightlife activities"
+  ],
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": null,
+ "checks": {}
+}

@@ -1,0 +1,81 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T17:36:01.227Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T17:36:01.228Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T17:36:01.228Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T17:36:01.235Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 1,
+    "checkin": "2027-04-01",
+    "checkout": "2027-04-21",
+    "location": "Ribeira, Porto",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T17:36:01.235Z] [INFO] Geocoding location via Photon: {
+  "location": "Ribeira, Porto"
+}
+[2026-12-03T17:36:02.367Z] [INFO] Photon selected feature: {
+  "location": "Ribeira, Porto",
+  "type": "city",
+  "name": "Porto de Ribeira da Barca",
+  "country": "Cabo Verde",
+  "hasExtent": false
+}
+[2026-12-03T17:36:02.367Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Ribeira, Porto"
+}
+[2026-12-03T17:36:02.589Z] [INFO] Nominatim fallback succeeded: {
+  "location": "Ribeira, Porto",
+  "extent": [
+    -8.6161372,
+    41.1415451,
+    -8.6096995,
+    41.1399553
+  ]
+}
+[2026-12-03T17:36:02.589Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Ribeira, Porto",
+  "coords": {
+    "sw_lat": "41.0399553",
+    "ne_lat": "41.2415451",
+    "sw_lng": "-8.7161372",
+    "ne_lng": "-8.5096995",
+    "displayName": "Ribeira"
+  }
+}
+[2026-12-03T17:36:02.590Z] [INFO] Performing Airbnb search: {
+  "location": "Ribeira, Porto",
+  "checkin": "2027-04-01",
+  "checkout": "2027-04-21",
+  "adults": 1,
+  "children": 0
+}
+[2026-12-03T17:36:04.143Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T17:36:04.143Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "2908ms",
+  "success": true
+}
+tool find_restaurants failed: Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout
+
+This Overpass API server is currently at capacity. All query workers are busy
+and the request queue is full.
+
+## What to do
+
+Retry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:). Use Wikivoyage 'Eat' listings instead.

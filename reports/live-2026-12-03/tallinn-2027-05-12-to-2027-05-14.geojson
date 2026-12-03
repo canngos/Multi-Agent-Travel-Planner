@@ -1,0 +1,210 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7487231,
+     59.4380542
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Old Town Munkenhof Guesthouse",
+    "url": "https://www.booking.com/searchresults.html?ss=Old+Town+Munkenhof+Guesthouse%2C+Tallinn&checkin=2027-05-12&checkout=2027-05-14&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74553,
+     59.43738
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Town Hall Square (Raekoja plats)",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.73743,
+     59.43561
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Toompea Castle",
+    "url": "https://en.wikipedia.org/wiki/Toompea_Castle"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741266,
+     59.434701
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Kiek in de Kök",
+    "url": "https://linnamuuseum.ee/kiek-de-kok/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74014,
+     59.43711
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "18:10",
+    "kind": "sight",
+    "name": "Estonian Knighthood House",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74285,
+     59.4372
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Aed",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74564,
+     59.43829
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Estonian History Museum (Great Guild Hall)",
+    "url": "https://ajaloomuuseum.ee/suurgildi-hoone"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749805,
+     59.437472
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "11:30",
+    "kind": "sight",
+    "name": "City Wall and Helleman Tower",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.75587,
+     59.43497
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "13:00",
+    "kind": "cafe",
+    "name": "Kohvik Energia",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74269,
+     59.43591
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "St. Nicholas Church (Niguliste)",
+    "url": "https://nigulistemuuseum.ekm.ee/en/st-nicholas-church/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7478,
+     59.4451
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "18:00",
+    "kind": "restaurant",
+    "name": "Kohvik Moon",
+    "url": "https://en.wikivoyage.org/wiki/Tallinn"
+   }
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+App "run_trip" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+
+>>> YOU: Plan 5 days in Lisbon for two, mid budget, we love history and street food.
+[   0.1s] CONCIERGE:
+Great pick! I just need a couple of details: what dates would you like to go, and where are you departing from?
+
+>>> YOU: We fly from Helsinki, 10-14 May. Total budget about 2500 euros.
+[   0.1s] concierge            calls geocode_place({"name": "Lisbon"})
+[   0.1s] concierge            calls geocode_place({"name": "Helsinki"})
+[   0.1s] concierge            calls save_trip_brief({"destination": "Lisbon", "destination_country": "Portugal", "destination_lat": 38.72509, "destinati)
+[   0.1s] concierge              -> save_trip_brief: needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they con
+[   0.1s] CONCIERGE:
+Here's your trip in a nutshell:
+
+**Lisbon, Portugal** 🇵🇹
+- **10 May – 14 May 2027** (5 days and 4 nights)
+- **From:** Helsinki ✈️
+- **Travellers:** 2
+- **Budget:** mid, about 2500 EUR total
+- **Interests:** history, street food
+
+Does that all look good?
+
+>>> YOU: Yes, that's right, go ahead.
+[   0.1s] concierge            calls save_trip_brief({"destination": "Lisbon", "destination_country": "Portugal", "destination_lat": 38.72509, "destinati)
+[   0.1s] culture_agent        calls find_sights({"lat": 38.72509, "lon": -9.1498, "interests": ["history", "street food"], "radius_km": 3, "limit": )
+[   0.1s] food_agent           calls local_dishes({"country": "Portugal", "limit": 15})
+[   0.1s] flight_searcher      calls search-flight({"flyFrom": "Helsinki", "flyTo": "Lisbon", "departureDate": "10/05/2027", "adults": 2, "currency": ")
+[   0.1s] airbnb_searcher      calls airbnb_search({"location": "Lisbon, Portugal", "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "pr)
+[   0.1s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-10", "depart_time": "07:00", "from_lat": 60.16952, "from_lon": 24.93545, "m)
+[   0.1s] hotel_searcher       calls search_google_hotels({"area": "Lisbon", "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "sort_by": "lowes)
+[   0.1s] culture_agent        calls wikivoyage_section({"page": "Lisbon", "section": "See"})
+[   0.1s] food_agent           calls wikivoyage_section({"page": "Lisbon", "section": "Eat"})
+[   0.1s] flight_searcher      calls search-flight({"adults": 2, "currency": "EUR", "departureDate": "14/05/2027", "flyFrom": "Lisbon", "flyTo": "Helsi)
+[   0.1s] airbnb_searcher      calls airbnb_search({"location": "Alfama, Lisbon", "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "prop)
+[   0.1s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-14", "depart_time": "07:00", "from_lat": 38.72509, "from_lon": -9.1498, "ma)
+[   0.1s] culture_agent        calls wikivoyage_section({"page": "Lisbon/Belém", "section": "See"})
+[   0.1s] hotel_searcher       calls search_hotel_rates({"lat": 38.72509, "lon": -9.1498, "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "r)
+[   0.1s] food_agent           calls wikivoyage_section({"page": "Lisbon/Bairro Alto", "section": "Eat"})
+[   0.1s] food_agent           calls wikivoyage_section({"page": "Lisbon/Alfama", "section": "Eat"})
+[   0.2s] flight_searcher      calls search-flight({"adults": 2, "currency": "EUR", "departureDate": "10/05/2027", "flyFrom": "Helsinki", "flyTo": "Lis)
+[   0.2s] culture_agent        calls wikivoyage_section({"page": "Lisbon/Alfama", "section": "See"})
+[   0.2s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-10", "checkout": "2027-05-14", "location": "Baixa, Lisbon", "prope)
+[   0.2s] food_agent           calls find_restaurants({"lat": 38.72509, "lon": -9.1498, "cuisine": "portuguese", "radius_m": 800, "limit": 20})
+[   0.2s] ground_searcher      calls web_search({"max_results": 3, "query": "FlixBus Helsinki to Lisbon one-way ticket price"})
+[   0.2s] culture_agent        calls wikivoyage_section({"page": "Lisbon/Baixa", "section": "See"})
+[   0.2s] food_agent           calls wikivoyage_section({"page": "Lisbon/Baixa", "section": "Eat"})
+[   0.3s] ground_searcher      calls web_search({"max_results": 3, "query": "FlixBus Lisbon to Helsinki one-way ticket price"})
+[   0.3s] culture_agent        calls find_sight_hours({"lat": 38.72509, "lon": -9.1498, "radius_km": 6, "limit": 60})
+[   0.3s] ground_searcher      calls web_search({"max_results": 1, "query": "FlixBus bus Helsinki to Lisbon price"})
+[   0.3s] culture_agent        calls find_sight_hours({"lat": 38.69832, "lon": -9.20665, "radius_km": 1, "limit": 30})
+[   0.3s] culture_agent        calls wiki_summary({"title": "Torre de Belém, Lisbon"})
+[   0.3s] culture_agent        calls wiki_summary({"title": "Belém Tower"})
+[   0.3s] culture_agent        calls wiki_summary({"title": "Jerónimos Monastery"})
+[   0.3s] culture_agent        calls wiki_summary({"title": "Castelo de São Jorge"})
+[   0.3s] culture_agent        calls wiki_summary({"title": "Lisbon Cathedral"})
+[   0.3s] culture_agent        calls wiki_summary({"title": "São Bento Palace, Lisbon"})
+[   0.3s] culture_agent        calls web_search({"query": "Lisbon events May 2027 festival", "max_results": 5})
+[   0.3s] culture_agent        calls web_search({"max_results": 5, "query": "Castelo de São Jorge Lisboa Cathedral Panteão Nacional ticket price ope)
+[   0.3s] culture_agent        calls wiki_summary({"title": "National Pantheon, Lisbon"})
+tool wiki_summary failed: 'National Pantheon, Lisbon' is ambiguous on Wikipedia; add the destination city, e.g. 'National Pantheon, Lisbon, <city>'
+[   0.3s] culture_agent          -> wiki_summary: error 'National Pantheon, Lisbon' is ambiguous on Wikipedia; add the destination city, e.g. 'National Pant
+[   0.4s] culture_agent        calls wiki_summary({"title": "Panteão Nacional, Lisboa", "lang": "en"})
+[   0.4s] itinerary_writer     calls get_forecast({"lat": 38.72509, "lon": -9.1498, "start_date": "2027-05-10", "end_date": "2027-05-14"})
+[   0.4s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "São Jorge Castle", "lat": 38.71388889, "lon": -9.13361111}, {"name": "Panteão )
+[   0.4s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 356, "activities_total_eur": 73, "days": 5, "travelle)
+[   0.4s] itinerary_writer     calls get_forecast({"lat": 38.72509, "lon": -9.1498, "start_date": "2027-05-10", "end_date": "2027-05-14"})
+[   0.4s] plan_critic          calls check_itinerary({})
+[   0.5s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 99, "budget_tier": "mid", "days": 5, "stay_total_eur": 356, "total_budget_e)
+[   0.5s] plan_critic          calls check_itinerary({})
+[   0.5s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 356, "activities_total_eur": 99, "days": 5, "travelle)
+[   0.5s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "National Coach Museum", "lat": 38.697035, "lon": -9.198693}, {"name": "Jerónim)
+[   0.5s] itinerary_writer     calls cluster_by_distance({"n_days": 1, "places": [{"lat": 38.710571, "lon": -9.143483, "name": "Camões Monument"}, {"lat": 38)
+[   0.5s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 356, "activities_total_eur": 105, "days": 5, "travell)
+[   0.5s] plan_critic          calls check_itinerary({})
+
+>>> YOU: Looks good, please write the guide.
+[   0.5s] concierge            calls approve_plan({})
+[   0.5s] guide_writer         calls save_guide({"filename_slug": "lisbon-2027-05-10-to-2027-05-14", "markdown_text": "# Lisbon trip guide: 2027-05-)
+[   0.6s] guide_writer         calls export_calendar({})
+[   0.6s] guide_writer         calls export_map_stops({})
+[   0.6s] GUIDE_WRITER:
+Your trip guide is ready: lisbon-2027-05-10-to-2027-05-14.md (and lisbon-2027-05-10-to-2027-05-14.html, best opened in a browser), the calendar lisbon-2027-05-10-to-2027-05-14.ics, the map lisbon-2027-05-10-to-2027-05-14.geojson in the output folder.
+Transport: out SAS flight 10 May 11:15; back Finnair flight 14 May 16:35.
+Stay: Marta's House (€356 in total).
+Estimated total: €1756, within your €2500 budget.
+
+Days in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. "we wake up early, start at 07:00", "we stay out late" or "a more relaxed pace, please"), tell me: I will keep the research and only plan the days again, which is quicker.
+
+>>> YOU: Thanks! Which day do we visit Belém, and what does the tower cost?
+[   0.6s] CONCIERGE:
+You visit Belém on **Day 2 – Tuesday, 11 May 2027**. The Belém Tower (Torre de Belém) ticket is **€6**, and it's planned for around 17:00 (last entry 30 minutes before closing at 18:30 in May).
+
+>>> YOU: Could we take it a bit slower, with a relaxed pace, and stay somewhere cheaper?
+[   0.6s] concierge            calls request_replan({"change_note": "A relaxed pace (1-3 sights a day, longer breaks) and a cheaper stay", "reason": "Pa)
+[   0.6s] concierge            calls save_trip_brief({"destination": "Lisbon", "destination_country": "Portugal", "destination_lat": 38.72509, "destinati)
+[   0.6s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-10", "checkout": "2027-05-14", "location": "Lisbon, Portugal", "pr)
+[   0.6s] hotel_searcher       calls search_google_hotels({"area": "Lisbon", "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "sort_by": "lowes)
+[   0.6s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-10", "checkout": "2027-05-14", "location": "Alfama, Lisbon", "prop)
+[   0.6s] hotel_searcher       calls search_hotel_rates({"lat": 38.72509, "lon": -9.1498, "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2, "r)
+[   0.6s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-10", "checkout": "2027-05-14", "location": "Baixa, Lisbon", "prope)
+[   0.6s] airbnb_searcher      calls airbnb_listing_details({"id": "9152658", "checkin": "2027-05-10", "checkout": "2027-05-14", "adults": 2})
+[   0.6s] itinerary_writer     calls get_forecast({"lat": 38.72509, "lon": -9.1498, "start_date": "2027-05-10", "end_date": "2027-05-14"})
+[   0.6s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "Belém Tower (Torre de Belém)", "lat": 38.69166667, "lon": -9.21611111}, {"name)
+[   0.6s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 356, "activities_total_eur": 104, "days": 5, "travell)
+[   0.7s] plan_critic          calls check_itinerary({})
+[   0.7s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 279, "activities_total_eur": 121, "days": 5, "travell)
+[   0.7s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 97, "budget_tier": "mid", "days": 5, "stay_total_eur": 279, "total_budget_e)
+[   0.7s] plan_critic          calls check_itinerary({})
+[   0.7s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 715, "stay_total_eur": 279, "activities_total_eur": 113, "days": 5, "travell)
+
+>>> YOU: Looks good, please write the guide.
+[  69.9s] concierge            calls approve_plan({})
+[  69.9s] guide_writer         calls save_guide({"filename_slug": "lisbon-2027-05-10-to-2027-05-14", "markdown_text": "# Lisbon trip guide: 2027-05-)
+[  69.9s] guide_writer         calls export_calendar({})
+[  69.9s] guide_writer         calls export_map_stops({})
+[  69.9s] GUIDE_WRITER:
+Your trip guide is ready: lisbon-2027-05-10-to-2027-05-14.md (and lisbon-2027-05-10-to-2027-05-14.html, best opened in a browser), the calendar lisbon-2027-05-10-to-2027-05-14.ics, the map lisbon-2027-05-10-to-2027-05-14.geojson in the output folder.
+Transport: out SAS flight 10 May 11:15; back Finnair flight 14 May 16:35.
+Stay: Alfama - Lisbon Lounge Suites (Alojamento Local) (€279 in total).
+Estimated total: €1687, within your €2500 budget.
+
+Days in this plan start around 09:30 and end by 22:00, at a relaxed pace. If you would like a different rhythm (e.g. "we wake up early, start at 07:00", "we stay out late" or "a more relaxed pace, please"), tell me: I will keep the research and only plan the days again, which is quicker.
+
+--- 70 s, 76 tool calls. Agent timeline (first -> last event):
+   concierge                0.1s ->    69.9s
+   planning_pipeline        0.1s ->     0.7s
+   culture_agent            0.1s ->     0.6s
+   food_agent               0.1s ->     0.6s
+   flight_searcher          0.1s ->     0.2s
+   airbnb_searcher          0.1s ->     0.6s
+   ground_searcher          0.1s ->     0.3s
+   hotel_searcher           0.1s ->     0.6s
+   stay_team                0.3s ->     0.6s
+   transport_team           0.3s ->     0.6s
+   review_loop              0.4s ->     0.6s
+   itinerary_writer         0.4s ->     0.7s
+   plan_critic              0.4s ->     0.7s
+   guide_writer             0.5s ->    69.9s
+LLM cache misses: 0
+
+itinerary: 5 days, cost total 1687.0 EUR; review rounds: [(1, 'REVISE'), (2, 'APPROVED')]
+guide: C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\output\lisbon-2027-05-10-to-2027-05-14.md
+PASS  itinerary is valid JSON in the shared schema
+PASS  itinerary has 5 days
+PASS  every itinerary link came from research or tool results
+PASS  guide saved as .md and .html
+PASS  every guide link came from research or tool results
+PASS  review loop ran (approved, or stopped after 4 rounds)
+PASS  final plan has no must-fix problems (code check)
+PASS  the concierge answered the follow-up question
+PASS  the user approved the reviewed plan before the guide was written
+PASS  the change re-planned with the concierge's scope (research reused)
+PASS  no LLM cache misses (the recorded demo replayed exactly)
+
+PASS

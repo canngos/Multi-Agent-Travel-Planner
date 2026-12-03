@@ -1,0 +1,195 @@
+{
+ "id": "11_dietary_istanbul",
+ "title": "Vegan + no alcohol in Istanbul",
+ "turns": [
+  {
+   "user": "Istanbul, 5 days, 12-16 May 2027, from Helsinki, two adults. We are strictly vegan and don't drink alcohol. Mid budget 1800 euros. Bazaars, mosques, hammam.",
+   "seconds": 19.8,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the trip brief for your confirmation:\n\n**Istanbul, Turkey** — 12 May – 16 May 2027, 5 days and 4 nights\n- **From:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** mid tier, 1,800 EUR total\n- **Interests:** bazaars, mosques, hammam\n- **Requirements:** strictly vegan, alcohol-free\n\nDoes this all look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1952.5,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Istanbul (2027-05-12 to 2027-05-16)**\n\n- **Outbound:** airBaltic flight 2027-05-12 09:15-14:50, 294 EUR\n- **Return:** airBaltic flight 2027-05-16 15:35-20:40, 293 EUR\n- **Stay:** Ada Hotel Istanbul (Binbirdirek Mahallesi), 197 EUR in total\n\n- **Day 1 (Wed 2027-05-12):** 14:50 Arrive in Istanbul · 17:00 Basilica Cistern · 19:00 Lunch/dinner near Sultanahmet\n- **Day 2 (Thu 2027-05-13):** 09:30 Turkish and Islamic Arts Museum · 12:00 Lunch near Sultanahmet · 13:30 Sultanahmet (Blue) Mosque · 15:30 Little Hagia Sophia (Church of Saints Sergius and Bacchus) · 19:00 Dinner near Sultanahmet\n- **Day 3 (Fri 2027-05-14):** 09:30 Grand Bazaar (Kapalıçarşı) · 13:00 Lunch near Grand Bazaar · 15:00 Çemberlitaş Hammam · 16:30 Rüstem Pasha Mosque · 19:30 Dinner near Sultanahmet\n- **Day 4 (Sat 2027-05-15):** 09:30 Topkapı Palace · 12:00 Lunch near Topkapı · 14:00 Hagia Sophia Grand Mosque · 16:00 Süleymaniye Mosque · 19:00 Dinner near Süleymaniye\n- **Day 5 (Sun 2027-05-16):** 10:00 Zeyrek Çinili Hamam · 15:35 Depart from Istanbul\n\nEstimated total: 1778 EUR (budget 1800 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 321.2,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: istanbul-2027-05-12-to-2027-05-16.md (and istanbul-2027-05-12-to-2027-05-16.html, best opened in a browser), the calendar istanbul-2027-05-12-to-2027-05-16.ics, the map istanbul-2027-05-12-to-2027-05-16.geojson in the output folder.\nTransport: out airBaltic flight 12 May 09:15; back airBaltic flight 16 May 15:35.\nStay: Ada Hotel Istanbul (€197 in total).\nEstimated total: €1778, within your €1800 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Which restaurants in the plan are vegan?",
+   "seconds": 24.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Based on the guide, no specific restaurants are named as confirmed vegan. Instead, the plan gives guidance for each meal:\n\n- **Day 1 (19:00):** Eat vegan meze (sarma, dolma, mercimek çorbası) at an esnaf lokanta that can serve a plant-based menu — the guide notes that no vegan-confirmed restaurant sits in Sultanahmet.\n- **Day 2 (12:00 / 19:00):** Vegetable-forward vegan lunch (mercimek çorbası, dolma) and dinner at a vegan lokanta or **Vegan Community Kitchen** (central, quick and cheap) — but it says to verify opening first.\n- **Day 3 (13:00 / 19:30):** Kuru fasulye and sarma from a halal esnaf lokanta, and a vegan Turkish dinner near the hotel.\n- **Day 4 (12:00 / 19:00):** Vegan lunch in the Süleymaniye quarter (mercimek çorbası, vegetable dolma) and vegan dinner before Eid — book ahead as some restaurants may close early on the Bayram eve.\n\nThe \"Good to know\" section warns that the restaurant search didn't return verified venues, so the only named option is **Vegan Community Kitchen** (verify it's still open), and you should confirm each venue's vegan menu before going."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 12 May - 16 May 2027, 5 days and 4 nights. Include the hard requirements (avoid_modes, req",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <?xml version=\"1.0\" enco",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day"
+ ],
+ "tool_calls": 52,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 8.139217199990526,
+   "last": 2317.8685962000163
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 53.60924040002283,
+   "last": 1972.287993200007
+  },
+  "food_agent": {
+   "events": 15,
+   "tool_calls": 7,
+   "first": 63.40024670003913,
+   "last": 497.54906390002
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 76.61564610002097,
+   "last": 413.0974624999799
+  },
+  "airbnb_searcher": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 82.45176239998545,
+   "last": 509.27250439999625
+  },
+  "culture_agent": {
+   "events": 28,
+   "tool_calls": 13,
+   "first": 82.45221200003289,
+   "last": 756.1926061999984
+  },
+  "ground_searcher": {
+   "events": 12,
+   "tool_calls": 5,
+   "first": 89.68009350006469,
+   "last": 388.0666705999756
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 90.99967629997991,
+   "last": 420.3864828000078
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 413.1944553999929,
+   "last": 413.1944553999929
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 509.2813668999588,
+   "last": 509.2813668999588
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 756.1931333000539,
+   "last": 756.1931333000539
+  },
+  "itinerary_writer": {
+   "events": 20,
+   "tool_calls": 9,
+   "first": 756.193317300058,
+   "last": 1880.3440229999833
+  },
+  "plan_critic": {
+   "events": 10,
+   "tool_calls": 2,
+   "first": 1126.7769829999888,
+   "last": 1972.2874810000649
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2278.8412251999835,
+   "last": 2293.4978210000554
+  }
+ },
+ "seconds": 2317.9,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Istanbul",
+  "start_date": "2027-05-12",
+  "end_date": "2027-05-16",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 1800.0,
+  "interests": [
+   "bazaars",
+   "mosques",
+   "hammam"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 41.00638,
+  "destination_lon": 28.97587,
+  "destination_country": "Turkey",
+  "requirements": [
+   "strictly vegan",
+   "alcohol-free"
+  ],
+  "nights": 4,
+  "days": 5
+ },
+ "plan_status": "approved",
+ "cost_total": 1777.99,
+ "n_days": 5,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 17440
+ }
+}

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Kyiv
+BEGIN:VEVENT
+UID:kyiv-2027-06-10-to-2027-06-12-1@trip-planner
+DTSTAMP:20261203T165245Z
+DTSTART:20270610T100600
+DTEND:20270610T110600
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Bus with UAB Kautra\; see Getting there and back. https:
+ //www.autobusubilietai.lt
+URL:https://www.autobusubilietai.lt
+END:VEVENT
+BEGIN:VEVENT
+UID:kyiv-2027-06-10-to-2027-06-12-2@trip-planner
+DTSTAMP:20261203T165245Z
+DTSTART:20270611T231900
+DTEND:20270612T001900
+SUMMARY:Arrive in Kyiv
+DESCRIPTION:Day 2. Bus with UAB Kautra\; see Getting there and back. https:
+ //www.autobusubilietai.lt
+URL:https://www.autobusubilietai.lt
+END:VEVENT
+BEGIN:VEVENT
+UID:kyiv-2027-06-10-to-2027-06-12-3@trip-planner
+DTSTAMP:20261203T165245Z
+DTSTART:20270612T090000
+DTEND:20270612T103000
+SUMMARY:Golden Gate
+DESCRIPTION:Day 3. Indoor museum in the 11th-century rebuilt gate\, open to
+  18:00 on Saturdays\; the best early\, walkable\, rainy-morning option nea
+ r the bus route. https://st-sophia.org.ua/en/museums-en/golden-gate-en/gol
+ den-gate/
+GEO:50.448333;30.513056
+URL:https://st-sophia.org.ua/en/museums-en/golden-gate-en/golden-gate/
+END:VEVENT
+BEGIN:VEVENT
+UID:kyiv-2027-06-10-to-2027-06-12-4@trip-planner
+DTSTAMP:20261203T165245Z
+DTSTART:20270612T112700
+DTEND:20270612T122700
+SUMMARY:Depart from Kyiv
+DESCRIPTION:Day 3. Bus with FlixBus-eu\; see Getting there and back. https:
+ //global.flixbus.com
+URL:https://global.flixbus.com
+END:VEVENT
+END:VCALENDAR

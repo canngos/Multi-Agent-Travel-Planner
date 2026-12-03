@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tallinn
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-1@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T124500
+DTEND:20270515T133000
+SUMMARY:Arrive in Tallinn
+DESCRIPTION:Day 1. Ferry with Tallink Grupp AS\; see Getting there and back
+ . https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+URL:https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-2@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T133000
+DTEND:20270515T141500
+SUMMARY:Town Hall (Tallinna raekoda)
+DESCRIPTION:Day 1. Oldest town hall in the Nordics\, right on Town Hall Squ
+ are — the classic Old Town starting point\; note Tallinn Day (15 May) ev
+ ents with possible crowds. http://raekoda.tallinn.ee/town-hall
+GEO:59.436990;24.745320
+URL:http://raekoda.tallinn.ee/town-hall
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-3@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T141500
+DTEND:20270515T151500
+SUMMARY:Aed (Von Krahli Aed)
+DESCRIPTION:Day 1. Romantic mid-tier 'nice lunch' a block away — try veri
+ vorst with lingonberry jam and mulgikapsad\, or the weekday-style dish of 
+ the day\; open Sat until midnight. http://www.vonkrahl.ee/en/von-krahli-ae
+ d/
+GEO:59.437200;24.742850
+URL:http://www.vonkrahl.ee/en/von-krahli-aed/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-4@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T153000
+DTEND:20270515T164500
+SUMMARY:St. Olaf's Church (Oleviste kirik)
+DESCRIPTION:Day 1. Estonia's tallest church (124 m)\; climb the tower for t
+ he 360° Old Town view — last tower entry 17:30\, so go straight after l
+ unch. https://www.tallinn-trip.com/guides/st-olaf-church-tower
+GEO:59.441360;24.747860
+URL:https://www.tallinn-trip.com/guides/st-olaf-church-tower
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-5@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T164500
+DTEND:20270515T181500
+SUMMARY:St. Nicholas Church
+DESCRIPTION:Day 1. 14th-century Gothic church\, now an art museum — see B
+ ernt Notke's 1633 Danse Macabre\; closes 18:00\, leaving time to walk back
+  to the port. https://nigulistemuuseum.ekm.ee/en/st-nicholas-church/
+GEO:59.435910;24.742690
+URL:https://nigulistemuuseum.ekm.ee/en/st-nicholas-church/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-6@trip-planner
+DTSTAMP:20261203T172013Z
+DTSTART:20270515T191400
+DTEND:20270515T201400
+SUMMARY:Depart from Tallinn
+DESCRIPTION:Day 1. Ferry with Tallink Grupp AS\; see Getting there and back
+ . https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+URL:https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+END:VEVENT
+END:VCALENDAR

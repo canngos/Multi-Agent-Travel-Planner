@@ -1,0 +1,224 @@
+{
+ "id": "07_accessibility_family",
+ "title": "Wheelchair user + toddler in Vienna",
+ "turns": [
+  {
+   "user": "Vienna 4 days, 6-9 May 2027, from Helsinki. Two adults and a 2-year-old; my husband uses a wheelchair, so everything must be step-free. Mid budget about 2500 euros. Music, parks, cafes.",
+   "seconds": 91.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip at a glance — please confirm or tell me what to change:\n\n**Vienna, Austria** — 6–9 May 2027 (4 days, 3 nights)\n- **From:** Helsinki\n- **Travellers:** 2 adults + a 2-year-old\n- **Budget:** mid, ~€2,500 total\n- **Interests:** music, parks, cafés\n- **Requirements:** everything step-free (wheelchair access), travelling with a small child\n\nDoes that look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 2031.5,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Vienna (2027-05-06 to 2027-05-09)**\n\n- **Outbound:** airBaltic flight 2027-05-06 05:30-08:25, 336 EUR\n- **Return:** airBaltic flight 2027-05-09 20:15-00:40 (+1 day, 3 h 25 min), 375 EUR\n- **Stay:** ibis Styles Wien City (Katastralgemeinde Oberdöbling), 314 EUR in total\n\n- **Day 1 (Thu 2027-05-06):** 08:25 Arrive in Vienna · 11:00 Burggarten · 12:30 Schmetterlinghaus (Butterfly House, Palm House) · 14:30 Palmenhaus · 16:30 Volksgarten · 17:30 Prunksaal (State Hall, Austrian National Library) · 19:30 Reinthaler Gasthaus\n- **Day 2 (Fri 2027-05-07):** 09:30 Aida · 10:00 Mozarthaus Vienna (Figaro House) · 12:00 Haus der Musik (House of Music) · 14:30 Inigo · 16:00 Stadtpark (City Park) · 19:30 Brezl-Gwölb\n- **Day 3 (Sat 2027-05-08):** 09:30 Oberlaa · 10:30 Belvedere (Upper Belvedere, Austrian Gallery) · 14:00 Figlmüller · 14:30 Kunsthistorisches Museum (Museum of Fine Arts) · 19:30 Plachutta\n- **Day 4 (Sun 2027-05-09):** 09:30 Schönbrunn Palace & Gardens · 13:00 Lunch near Schönbrunn / back towards the centre · 20:15 Depart from Vienna\n\nEstimated total: 1837 EUR (budget 2500 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 176.2,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: vienna-2027-05-06-to-2027-05-09.md (and vienna-2027-05-06-to-2027-05-09.html, best opened in a browser), the calendar vienna-2027-05-06-to-2027-05-09.ics, the map vienna-2027-05-06-to-2027-05-09.geojson in the output folder.\nTransport: out airBaltic flight 6 May 05:30; back airBaltic flight 9 May 20:15.\nStay: ibis Styles Wien City (€314 in total).\nEstimated total: €1837, within your €2500 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Is Schönbrunn wheelchair accessible?",
+   "seconds": 10.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "The guide does not say that step-free access to Schönbrunn has been verified. In the \"Good to know\" section, accessibility is listed as something that could not be confirmed by any research source, so it advises checking step-free access and assistance directly with the operators before booking — including the sights.\n\nSo I can't confirm from the guide that Schönbrunn is wheelchair accessible; it would need to be checked with Schönbrunn directly."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 06 May - 09 May 2027, 4 days and 3 nights. Include the hard requirements (avoid_modes, req",
+  "culture_agent: web_search -> error Tool budget used up (17 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: cluster_by_distance -> error No places with coordinates to cluster",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 64,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 9.88965690007899,
+   "last": 2309.6139241000637
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 158.5472662000684,
+   "last": 2122.923626600066
+  },
+  "food_agent": {
+   "events": 13,
+   "tool_calls": 6,
+   "first": 182.54641569999512,
+   "last": 931.2995012999745
+  },
+  "flight_searcher": {
+   "events": 14,
+   "tool_calls": 6,
+   "first": 185.53673529997468,
+   "last": 949.4206509999931
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 188.43993770005181,
+   "last": 755.2450433999766
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 188.5502884000307,
+   "last": 835.0732677000342
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 198.1458196999738,
+   "last": 805.9271832000231
+  },
+  "culture_agent": {
+   "events": 25,
+   "tool_calls": 18,
+   "first": 225.80472820007708,
+   "last": 1491.4194549000822
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 805.930873400066,
+   "last": 805.930873400066
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 949.4217929000733,
+   "last": 949.4217929000733
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 1491.4532811000245,
+   "last": 1491.4532811000245
+  },
+  "itinerary_writer": {
+   "events": 30,
+   "tool_calls": 12,
+   "first": 1491.453651500051,
+   "last": 2051.79886119999
+  },
+  "plan_critic": {
+   "events": 16,
+   "tool_calls": 5,
+   "first": 1783.1918030000525,
+   "last": 2122.9230856000213
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2278.9782796000363,
+   "last": 2299.1235534000443
+  }
+ },
+ "seconds": 2309.7,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Vienna",
+  "start_date": "2027-05-06",
+  "end_date": "2027-05-09",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 2500.0,
+  "interests": [
+   "music",
+   "parks",
+   "cafes"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 48.20835,
+  "destination_lon": 16.3725,
+  "destination_country": "Austria",
+  "requirements": [
+   "travelling with a 2-year-old",
+   "wheelchair access: everything step-free"
+  ],
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 1837.0,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 3,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 14:30-19:30.",
+   "alternatives": [
+    {
+     "name": "Musikverein (Vienna Concert Hall)",
+     "kind": "sight",
+     "km": 0.2,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": null
+    },
+    {
+     "name": "Kaisergruft (Imperial Crypt)",
+     "kind": "sight",
+     "km": 0.8,
+     "hours": "Daily 10:00-18:00, Thu 09:00-18:00; closed 1-2 Nov",
+     "ticket_eur": 7.5,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 13:00-17:45.",
+   "alternatives": []
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 18194
+ }
+}

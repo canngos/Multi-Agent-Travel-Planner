@@ -1,0 +1,249 @@
+{
+ "id": "15_tiny_island_ferry",
+ "title": "Mariehamn (Åland) from Helsinki, ferry-only island",
+ "turns": [
+  {
+   "user": "3 days in Mariehamn on Åland, 4-6 June 2027, 2 adults from Helsinki, low budget 500 euros. Cycling and nature.",
+   "seconds": 18.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the trip brief:\n\n- **Destination:** Mariehamn, Åland (Finland)\n- **Dates:** 04 Jun – 06 Jun 2027 (3 days, 2 nights)\n- **From:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** low, 500 € total for the group\n- **Interests:** cycling, nature\n\nLooks good? Just confirm and I'll start planning."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1343.7,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Mariehamn (2027-06-04 to 2027-06-06)**\n\n- **Outbound:** Finnair flight 2027-06-04 15:05-16:00, 166 EUR\n- **Return:** Finnair flight 2027-06-06 09:50-10:40, 171 EUR\n- **Stay:** Övernäsgården Ab (Storgärdan), 50 EUR in total\n\n- **Day 1 (Fri 2027-06-04):** 16:00 Arrive in Mariehamn · 17:30 Tullarns äng · 18:45 Järsö cycling route · 20:00 Pizza Diablo\n- **Day 2 (Sat 2027-06-05):** 10:00 Pommern · 13:00 Café Julius · 14:15 Åland Museum and Åland Art Museum · 17:30 Hesburger Mariehamn\n- **Day 3 (Sun 2027-06-06):** 09:50 Depart from Mariehamn\n\nEstimated total: 676 EUR (budget 500 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 480.5,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: mariehamn-2027-06-04-to-2027-06-06.md (and mariehamn-2027-06-04-to-2027-06-06.html, best opened in a browser), the calendar mariehamn-2027-06-04-to-2027-06-06.ics, the map mariehamn-2027-06-04-to-2027-06-06.geojson in the output folder.\nTransport: out Finnair flight 4 Jun 15:05; back Finnair flight 6 Jun 09:50.\nStay: Övernäsgården Ab (€50 in total).\nEstimated total: €676, €176 over your €500 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 04 Jun - 06 Jun 2027, 3 days and 2 nights.",
+  "culture_agent: find_sights -> error No well-known sights found; try a larger radius or other interests"
+ ],
+ "tool_calls": 48,
+ "agents": {
+  "concierge": {
+   "events": 9,
+   "tool_calls": 5,
+   "first": 6.876920099952258,
+   "last": 1363.766047699959
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 30.561128100031056,
+   "last": 1362.2698432999896
+  },
+  "food_agent": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 34.968346799956635,
+   "last": 250.91398009995464
+  },
+  "airbnb_searcher": {
+   "events": 6,
+   "tool_calls": 2,
+   "first": 43.81001220003236,
+   "last": 226.04281030001584
+  },
+  "culture_agent": {
+   "events": 20,
+   "tool_calls": 9,
+   "first": 44.054939799942076,
+   "last": 281.894938500016
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 46.25343729997985,
+   "last": 238.12298049998935
+  },
+  "hotel_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 46.31449519994203,
+   "last": 237.37956230004784
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 46.612822699942626,
+   "last": 210.018813499948
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 237.38334499998018,
+   "last": 237.38334499998018
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 238.18546319997404,
+   "last": 238.18546319997404
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 281.89533259999007,
+   "last": 281.89533259999007
+  },
+  "itinerary_writer": {
+   "events": 25,
+   "tool_calls": 8,
+   "first": 281.895486399997,
+   "last": 1299.027500999975
+  },
+  "plan_critic": {
+   "events": 23,
+   "tool_calls": 7,
+   "first": 584.7535217000404,
+   "last": 1362.269394599949
+  },
+  "guide_writer": {
+   "events": 7,
+   "tool_calls": 4,
+   "first": 1584.775909799966,
+   "last": 1842.8207038999535
+  }
+ },
+ "seconds": 1842.9,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Mariehamn",
+  "start_date": "2027-06-04",
+  "end_date": "2027-06-06",
+  "travellers": 2,
+  "budget_tier": "low",
+  "total_budget_eur": 500.0,
+  "interests": [
+   "cycling",
+   "nature"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 60.10242,
+  "destination_lon": 19.94126,
+  "destination_country": "Finland",
+  "nights": 2,
+  "days": 3
+ },
+ "plan_status": "approved",
+ "cost_total": 676.0,
+ "n_days": 3,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 2,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 17:30-22:00.",
+   "alternatives": [
+    {
+     "name": "St. George's Church, Mariehamn",
+     "kind": "sight",
+     "km": 0.0,
+     "hours": "Service Sun 11:00",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    },
+    {
+     "name": "Mariehamn Museum",
+     "kind": "sight",
+     "km": 0.3,
+     "hours": "Mo-Su 12:00-16:00 (OSM); per Wikivoyage mid-June to mid-Aug: Tue–Sun 12:00–15:00, otherwise by request for groups only",
+     "ticket_eur": 0.0,
+     "budget_tier": null
+    },
+    {
+     "name": "Åland Maritime Museum",
+     "kind": "sight",
+     "km": 0.5,
+     "hours": "Jun-Aug PH,Mo-Su 10:00-17:00; Sep-May PH,Mo-Su 11:00-16:00",
+     "ticket_eur": 16.5,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": [
+    {
+     "name": "Restaurant Pommern",
+     "kind": "restaurant",
+     "km": 0.3,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "Restaurang Sittkoffska Gården",
+     "kind": "restaurant",
+     "km": 0.4,
+     "hours": "Mon–Fri 10:00–20:00 (food from 11:00), closed Sun",
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "Bagarstugan Café & Vin",
+     "kind": "cafe",
+     "km": 0.5,
+     "hours": "Mon–Fri 10:00–17:00, Sat 11:00–16:00",
+     "ticket_eur": null,
+     "budget_tier": "low"
+    }
+   ]
+  },
+  {
+   "day": null,
+   "issue": "over_budget",
+   "detail": "Total €676 is €176 over the €500 budget. Food and local transport are fixed typical costs, not options. The budget cannot be met: all cheaper options together save at most €49. Keep the plan and say so in notes."
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 14769
+ }
+}

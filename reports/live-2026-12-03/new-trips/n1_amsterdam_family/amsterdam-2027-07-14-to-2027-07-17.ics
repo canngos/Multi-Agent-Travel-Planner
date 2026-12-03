@@ -1,0 +1,228 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Amsterdam
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-1@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270714T083000
+DTEND:20270714T093000
+SUMMARY:Arrive in Amsterdam
+DESCRIPTION:Day 1. Flight with KLM Royal Dutch Airlines\; see Getting there
+  and back. https://kiwi.com/u/ssk6ztbgbq
+URL:https://kiwi.com/u/ssk6ztbgbq
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-2@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270714T123000
+DTEND:20270714T133000
+SUMMARY:The Pancake Bakery
+DESCRIPTION:Day 1. Large selection of sweet and savoury pancakes and poffer
+ tjes — an easy low-budget Dutch lunch the kids can pick from. http://www
+ .pancake.nl/en/
+GEO:52.377570;4.886160
+URL:http://www.pancake.nl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-3@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270714T134500
+DTEND:20270714T151500
+SUMMARY:NEMO Science Museum
+DESCRIPTION:Day 1. Hands-on experiments and the roof-terrace city view — 
+ the best kid-friendly start\; open until 17:30. https://www.nemosciencemus
+ eum.nl
+GEO:52.373853;4.912111
+URL:https://www.nemosciencemuseum.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-4@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270714T153000
+DTEND:20270714T170000
+SUMMARY:Rembrandt House Museum (Het Rembrandthuis)
+DESCRIPTION:Day 1. His reconstructed 17th-century home and studio\, a short
+ er lighter visit after NEMO (in by 15:30\, done before the 17:00 close). h
+ ttps://www.rembrandthuis.nl
+GEO:52.369369;4.901250
+URL:https://www.rembrandthuis.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-5@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270714T180000
+DTEND:20270714T190000
+SUMMARY:Café Luxembourg
+DESCRIPTION:Day 1. Mid-tier canal-view cafe on the Prinsengracht (opens 09:
+ 00)\, a relaxed early dinner with the kids after the day's museums\; it wa
+ s the former Day 3 evening slot. https://www.luxembourg.nl
+GEO:52.368661;4.888703
+URL:https://www.luxembourg.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-6@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T100000
+DTEND:20270715T111500
+SUMMARY:Museum Het Grachtenhuis (Museum of the Canals)
+DESCRIPTION:Day 2. Interactive story of how the canals were built\, with a 
+ 45 m-deep shaft into the foundations — a favourite with kids. http://www
+ .hetgrachtenhuis.nl
+GEO:52.367882;4.886241
+URL:http://www.hetgrachtenhuis.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-7@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T111500
+DTEND:20270715T123000
+SUMMARY:Westerkerk
+DESCRIPTION:Day 2. Tallest church in Amsterdam\, linked to Rembrandt\; open
+  from 11:00 (the free Friday organ concert is on day 3's day of the week\,
+  not today). http://www.westerkerk.nl/
+GEO:52.374542;4.883934
+URL:http://www.westerkerk.nl/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-8@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T123000
+DTEND:20270715T133000
+SUMMARY:Pancakes! Amsterdam
+DESCRIPTION:Day 2. Dutch pancakes and poffertjes with street-side tables at
+  Westermarkt — a fun child-friendly lunch. http://www.pancakesamsterdam.
+ com/
+GEO:52.370500;4.883180
+URL:http://www.pancakesamsterdam.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-9@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T140000
+DTEND:20270715T151500
+SUMMARY:Anne Frank House
+DESCRIPTION:Day 2. The Secret Annex on the Prinsengracht\; a serious but we
+ ll-suited site for the 11-year-old (book online weeks ahead). http://www.a
+ nnefrank.org/
+GEO:52.375147;4.884040
+URL:http://www.annefrank.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-10@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T151500
+DTEND:20270715T164500
+SUMMARY:Nieuwe Kerk (New Church)
+DESCRIPTION:Day 2. 15th-century Gothic church next to Westerkerk (0.5 km)\;
+  the 'roof of Amsterdam' tower climb (216 steps\, kids up to 11 pay a redu
+ ced price) is a fun fit after the morning's church. https://www.nieuwekerk
+ .nl/en/exhibitions/the-roof-of-amsterdam
+GEO:52.373923;4.891692
+URL:https://www.nieuwekerk.nl/en/exhibitions/the-roof-of-amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-11@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270715T190000
+DTEND:20270715T200000
+SUMMARY:Kinnaree
+DESCRIPTION:Day 2. Well-reviewed Thai dinner in the Jordaan\, a solid relax
+ ed evening meal. http://www.restaurantkinnaree.nl
+GEO:52.378022;4.883282
+URL:http://www.restaurantkinnaree.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-12@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270716T093000
+DTEND:20270716T110000
+SUMMARY:Van Gogh Museum
+DESCRIPTION:Day 3. Sunflowers and the Potato Eaters\; under-18s enter free 
+ with a reserved slot (book early\, online-only). https://www.vangoghmuseum
+ .nl/
+GEO:52.358333;4.881111
+URL:https://www.vangoghmuseum.nl/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-13@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270716T123000
+DTEND:20270716T133000
+SUMMARY:Holtkamp
+DESCRIPTION:Day 3. Pastry cafe stop — try the filled 'Holtkamp' or a slic
+ e of Sachertorte as a sweet lunch. https://en.wikivoyage.org/wiki/Amsterda
+ m/Canal_District
+GEO:52.361690;4.891830
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Canal_District
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-14@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270716T133000
+DTEND:20270716T150000
+SUMMARY:Rijksmuseum
+DESCRIPTION:Day 3. The Night Watch and Dutch Golden Age masters\; free for 
+ the two children\, timed ticket for the adults. https://www.rijksmuseum.nl
+ /
+GEO:52.359969;4.885325
+URL:https://www.rijksmuseum.nl/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-15@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270716T183000
+DTEND:20270716T193000
+SUMMARY:De Blauwe Hollander
+DESCRIPTION:Day 3. Hearty Dutch dinner (herring\, pea soup\, hutspot) on a 
+ canal just 0.5 km away\, open until 22:00 — a mid-tier evening meal afte
+ r the double-museum day. http://www.deblauwehollander.nl
+GEO:52.363540;4.884730
+URL:http://www.deblauwehollander.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-16@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270717T093000
+DTEND:20270717T110000
+SUMMARY:Cycling in Amsterdam (city bike rental)
+DESCRIPTION:Day 4. Rent family city bikes (~€12-18/day) and ride the car-
+ free 4 km Vondelpark loop — the recommended first ride for kids. https:/
+ /www.yellowbike.nl/en/cycling-routes-amsterdam
+GEO:52.366944;4.866389
+URL:https://www.yellowbike.nl/en/cycling-routes-amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-17@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270717T110000
+DTEND:20270717T123000
+SUMMARY:Vondelpark
+DESCRIPTION:Day 4. Pedal the loop\, then picnic-style stop on the lawns and
+  at the playgrounds. https://en.wikipedia.org/wiki/Vondelpark
+GEO:52.356944;4.866389
+URL:https://en.wikipedia.org/wiki/Vondelpark
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-18@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270717T130000
+DTEND:20270717T140000
+SUMMARY:Burgermeester
+DESCRIPTION:Day 4. Order the 'mini trio' so each child can taste three smal
+ l burgers — quick\, cheap and kid-approved. http://www.burgermeester.eu/
+GEO:52.369300;4.878800
+URL:http://www.burgermeester.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-07-14-to-2027-07-17-19@trip-planner
+DTSTAMP:20261203T155950Z
+DTSTART:20270717T192500
+DTEND:20270717T202500
+SUMMARY:Depart from Amsterdam
+DESCRIPTION:Day 4. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/vh4v7d9jwr
+URL:https://kiwi.com/u/vh4v7d9jwr
+END:VEVENT
+END:VCALENDAR

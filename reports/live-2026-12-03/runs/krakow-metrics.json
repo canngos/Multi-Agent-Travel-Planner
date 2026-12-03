@@ -1,0 +1,199 @@
+{
+ "agents": {
+  "concierge": {
+   "tool_calls": 5,
+   "prompt_tokens": 44075,
+   "output_tokens": 1057,
+   "llm_calls": 7,
+   "first_s": 10.1,
+   "last_s": 1990.0
+  },
+  "planning_pipeline": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 61.6,
+   "last_s": 1819.8
+  },
+  "ground_searcher": {
+   "tool_calls": 5,
+   "prompt_tokens": 29833,
+   "output_tokens": 2156,
+   "llm_calls": 5,
+   "first_s": 107.1,
+   "last_s": 447.4
+  },
+  "flight_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 27868,
+   "output_tokens": 2894,
+   "llm_calls": 3,
+   "first_s": 109.7,
+   "last_s": 541.2
+  },
+  "culture_agent": {
+   "tool_calls": 17,
+   "prompt_tokens": 425114,
+   "output_tokens": 5090,
+   "llm_calls": 17,
+   "first_s": 109.7,
+   "last_s": 816.9
+  },
+  "food_agent": {
+   "tool_calls": 4,
+   "prompt_tokens": 26538,
+   "output_tokens": 2536,
+   "llm_calls": 3,
+   "first_s": 113.8,
+   "last_s": 516.8
+  },
+  "hotel_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 17376,
+   "output_tokens": 2387,
+   "llm_calls": 3,
+   "first_s": 113.8,
+   "last_s": 432.9
+  },
+  "airbnb_searcher": {
+   "tool_calls": 3,
+   "prompt_tokens": 23467,
+   "output_tokens": 2559,
+   "llm_calls": 4,
+   "first_s": 114.0,
+   "last_s": 529.3
+  },
+  "stay_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 529.3,
+   "last_s": 529.3
+  },
+  "transport_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 541.2,
+   "last_s": 541.2
+  },
+  "review_loop": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 816.9,
+   "last_s": 816.9
+  },
+  "itinerary_writer": {
+   "tool_calls": 14,
+   "prompt_tokens": 482850,
+   "output_tokens": 23297,
+   "llm_calls": 18,
+   "first_s": 816.9,
+   "last_s": 1780.1
+  },
+  "plan_critic": {
+   "tool_calls": 10,
+   "prompt_tokens": 314802,
+   "output_tokens": 4960,
+   "llm_calls": 14,
+   "first_s": 1052.7,
+   "last_s": 1819.8
+  },
+  "guide_writer": {
+   "tool_calls": 3,
+   "prompt_tokens": 81727,
+   "output_tokens": 6193,
+   "llm_calls": 3,
+   "first_s": 1956.4,
+   "last_s": 1977.7
+  }
+ },
+ "turns": [
+  {
+   "turn": 0,
+   "message": "3 days in Kraków for two, mid budget, history and pierogi.",
+   "seconds": 10.2,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 1,
+   "message": "We leave from Tampere, 17-19 May 2027, about 900 euros in total.",
+   "seconds": 22.9,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 2,
+   "message": "Yes, that's right.",
+   "seconds": 1786.6,
+   "agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "flight_searcher",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic",
+    "planning_pipeline",
+    "review_loop",
+    "stay_team",
+    "transport_team"
+   ],
+   "llm_agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "flight_searcher",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic"
+   ]
+  },
+  {
+   "turn": 3,
+   "message": "Looks good, please write the guide.",
+   "seconds": 157.9,
+   "agents": [
+    "concierge",
+    "guide_writer"
+   ],
+   "llm_agents": [
+    "concierge",
+    "guide_writer"
+   ]
+  },
+  {
+   "turn": 4,
+   "message": "What local dishes should we try?",
+   "seconds": 12.3,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  }
+ ],
+ "seconds": 1990.0,
+ "tool_calls": 65,
+ "demo": false,
+ "llm_cache_misses": 0
+}

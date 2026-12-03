@@ -1,0 +1,266 @@
+App "run_trip" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+
+>>> YOU: We'd like a cheap 3-day trip to Tallinn for two, we like old towns and simple local food.
+[  10.1s] CONCIERGE:
+I can help with that! Just need a couple of details:
+- What are your travel dates?
+
+>>> YOU: From Helsinki, 12-14 May 2027, we'd take the ferry. Total budget about 450 euros.
+[  15.3s] concierge            calls geocode_place({"name": "Tallinn, Estonia"})
+[  15.3s] concierge            calls geocode_place({"name": "Helsinki, Finland"})
+[  26.0s] concierge            calls save_trip_brief({"destination": "Tallinn", "start_date": "2027-05-12", "end_date": "2027-05-14", "origin": "Helsinki)
+[  26.0s] concierge              -> save_trip_brief: needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they con
+[  33.1s] CONCIERGE:
+Here's your trip brief:
+- **Destination:** Tallinn, Estonia
+- **Dates:** 12 May – 14 May 2027 (3 days, 2 nights)
+- **Origin:** Helsinki
+- **Travellers:** 2
+- **Budget:** low, total €450
+- **Interests:** old town, local food
+- **Transport:** ferry preferred (no flights)
+
+Does this look right?
+
+>>> YOU: Yes, please go ahead.
+[  69.7s] concierge            calls save_trip_brief({"destination": "Tallinn", "start_date": "2027-05-12", "end_date": "2027-05-14", "origin": "Helsinki)
+[  90.4s] food_agent           calls local_dishes({"country": "Estonia", "limit": 15})
+[ 103.1s] airbnb_searcher      calls airbnb_search({"location": "Tallinn, Estonia", "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2})
+[ 105.8s] food_agent           calls wikivoyage_section({"page": "Tallinn", "section": "Eat"})
+[ 116.3s] hotel_searcher       calls search_google_hotels({"area": "Tallinn", "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2, "sort_by": "lowe)
+[ 127.6s] culture_agent        calls find_sights({"lat": 59.43724, "lon": 24.75727, "interests": ["old town", "local food"], "radius_km": 3, "limit":)
+[ 127.6s] culture_agent        calls wikivoyage_section({"page": "Tallinn", "section": "See"})
+[ 127.6s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-12", "depart_time": "07:00", "from_lat": 60.16662, "from_lon": 24.94354, "m)
+[ 155.2s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-12", "checkout": "2027-05-14", "location": "Toompea, Tallinn"})
+[ 155.2s] food_agent           calls find_restaurants({"lat": 59.43724, "lon": 24.75727, "cuisine": "estonian", "radius_m": 800, "limit": 15})
+[2026-12-03T13:56:29.233Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T13:56:29.234Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T13:56:29.234Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T13:56:29.241Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-14",
+    "location": "Toompea, Tallinn"
+  }
+}
+[2026-12-03T13:56:29.241Z] [INFO] Geocoding location via Photon: {
+  "location": "Toompea, Tallinn"
+}
+[2026-12-03T13:56:29.515Z] [INFO] Photon selected feature: {
+  "location": "Toompea, Tallinn",
+  "type": "locality",
+  "name": "Toompea",
+  "country": "Eesti",
+  "hasExtent": true
+}
+[2026-12-03T13:56:29.516Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Toompea, Tallinn",
+  "coords": {
+    "sw_lat": "59.3348545",
+    "ne_lat": "59.5385995",
+    "sw_lng": "24.6365676",
+    "ne_lng": "24.8423599",
+    "displayName": "Toompea"
+  }
+}
+[2026-12-03T13:56:29.516Z] [INFO] Performing Airbnb search: {
+  "location": "Toompea, Tallinn",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-14",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T13:56:30.555Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T13:56:30.556Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1315ms",
+  "success": true
+}
+[ 168.6s] hotel_searcher       calls search_hotel_rates({"lat": 59.43724, "lon": 24.75727, "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2, ")
+[ 184.9s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-14", "depart_time": "07:00", "from_lat": 59.43724, "from_lon": 24.75727, "m)
+[ 186.2s] culture_agent        calls find_sight_hours({"lat": 59.43724, "lon": 24.75727, "radius_km": 6, "limit": 60})
+[ 186.2s] culture_agent        calls wiki_summary({"title": "Toompea Castle, Tallinn"})
+[ 203.0s] food_agent           calls local_dishes({"country": "Estonia", "limit": 3})
+[ 217.6s] ground_searcher      calls web_search({"max_results": 4, "query": "Tallink Helsinki Tallinn ferry ticket price one way 2026"})
+[ 229.5s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-12", "checkout": "2027-05-14", "location": "Vanalinn, Tallinn"})
+[2026-12-03T13:57:38.379Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-14",
+    "location": "Vanalinn, Tallinn"
+  }
+}
+[2026-12-03T13:57:38.379Z] [INFO] Geocoding location via Photon: {
+  "location": "Vanalinn, Tallinn"
+}
+[2026-12-03T13:57:38.732Z] [INFO] Photon selected feature: {
+  "location": "Vanalinn, Tallinn",
+  "type": "locality",
+  "name": "Vanalinn",
+  "country": "Eesti",
+  "hasExtent": true
+}
+[2026-12-03T13:57:38.732Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Vanalinn, Tallinn",
+  "coords": {
+    "sw_lat": "59.3310030",
+    "ne_lat": "59.5441405",
+    "sw_lng": "24.6324422",
+    "ne_lng": "24.8542403",
+    "displayName": "Vanalinn"
+  }
+}
+[2026-12-03T13:57:38.732Z] [INFO] Performing Airbnb search: {
+  "location": "Vanalinn, Tallinn",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-14",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T13:57:39.845Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T13:57:39.846Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1467ms",
+  "success": true
+}
+[ 239.7s] culture_agent        calls wiki_summary({"title": "Town Hall of Tallinn"})
+[ 239.7s] culture_agent        calls wiki_summary({"title": "St. Olaf's Church, Tallinn"})
+[ 239.7s] culture_agent        calls wiki_summary({"title": "Kadriorg Palace"})
+[ 257.8s] ground_searcher      calls web_search({"max_results": 4, "query": "Viking Line Tallinn Helsinki ferry ticket price one-way fare"})
+[ 264.6s] food_agent           calls local_dishes({"country": "Estonia", "limit": 2})
+[ 287.1s] culture_agent        calls web_search({"query": "Tallinn events May 2027 festival", "max_results": 5})
+[ 287.1s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-12", "checkout": "2027-05-14", "location": "Kalamaja, Tallinn"})
+[2026-12-03T13:58:35.915Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-14",
+    "location": "Kalamaja, Tallinn"
+  }
+}
+[2026-12-03T13:58:35.915Z] [INFO] Geocoding location via Photon: {
+  "location": "Kalamaja, Tallinn"
+}
+[2026-12-03T13:58:36.300Z] [INFO] Photon selected feature: {
+  "location": "Kalamaja, Tallinn",
+  "type": "locality",
+  "name": "Kalamaja",
+  "country": "Eesti",
+  "hasExtent": true
+}
+[2026-12-03T13:58:36.300Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Kalamaja, Tallinn",
+  "coords": {
+    "sw_lat": "59.3369712",
+    "ne_lat": "59.5570749",
+    "sw_lng": "24.6165953",
+    "ne_lng": "24.8552468",
+    "displayName": "Kalamaja"
+  }
+}
+[2026-12-03T13:58:36.300Z] [INFO] Performing Airbnb search: {
+  "location": "Kalamaja, Tallinn",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-14",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T13:58:37.212Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T13:58:37.212Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1297ms",
+  "success": true
+}
+[ 310.8s] food_agent           calls local_dishes({"country": "Estonia", "limit": 1})
+[ 335.7s] culture_agent        calls wiki_summary({"title": "St. Mary's Cathedral, Tallinn"})
+[ 414.3s] culture_agent        calls wiki_summary({"title": "Paks Margareta, Tallinn"})
+tool wiki_summary failed: No Wikipedia article found for 'Paks Margareta, Tallinn'
+[ 416.1s] culture_agent          -> wiki_summary: error No Wikipedia article found for 'Paks Margareta, Tallinn'
+[ 464.5s] culture_agent        calls web_search({"max_results": 3, "query": "Kadriorg Palace Kumu Estonian History Museum Kiek in de Kok entry price)
+[ 685.5s] itinerary_writer     calls get_forecast({"lat": 59.43724, "lon": 24.75727, "start_date": "2027-05-12", "end_date": "2027-05-14"})
+[ 724.3s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "Toompea Castle", "lat": 59.43561, "lon": 24.73743}, {"name": "Alexander Nevsky)
+[ 730.2s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 72, "stay_total_eur": 40, "activities_total_eur": 85.5, "days": 3, "travelle)
+[ 743.4s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 114, "budget_tier": "low", "days": 3, "stay_total_eur": 62, "transport_tota)
+[ 756.6s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 57, "budget_tier": "low", "days": 3, "stay_total_eur": 62, "transport_total)
+[ 763.1s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 60.5, "budget_tier": "low", "days": 3, "stay_total_eur": 62, "transport_tot)
+[ 962.6s] plan_critic          calls check_itinerary({})
+[ 973.4s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 72, "stay_total_eur": 62, "activities_total_eur": 101.5, "days": 3, "travell)
+[1017.1s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 76.5, "budget_tier": "low", "days": 3, "stay_total_eur": 62, "transport_tot)
+[1271.3s] plan_critic          calls check_itinerary({})
+[1276.7s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 72, "stay_total_eur": 62, "activities_total_eur": 86, "days": 3, "travellers)
+[1504.2s] plan_critic          calls check_itinerary({})
+
+>>> YOU: Looks good, please write the guide.
+[1515.8s] concierge            calls approve_plan({})
+[1610.9s] guide_writer         calls save_guide({"filename_slug": "tallinn-2027-05-12-to-2027-05-14", "markdown_text": "# Tallinn trip guide: 12 May)
+[1615.5s] guide_writer         calls export_calendar({})
+[1615.5s] guide_writer         calls export_map_stops({})
+[1623.2s] GUIDE_WRITER:
+Your trip guide is ready: tallinn-2027-05-12-to-2027-05-14.md (and tallinn-2027-05-12-to-2027-05-14.html, best opened in a browser), the calendar tallinn-2027-05-12-to-2027-05-14.ics, the map tallinn-2027-05-12-to-2027-05-14.geojson in the output folder.
+Transport: out Tallink Grupp AS ferry 12 May 10:05; back Viking Line ferry 14 May 10:28.
+Stay: Old Town Munkenhof Guesthouse (€62 in total).
+Estimated total: €430, within your €450 budget.
+
+Days in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. "we wake up early, start at 07:00", "we stay out late" or "a more relaxed pace, please"), tell me: I will keep the research and only plan the days again, which is quicker.
+
+>>> YOU: Which ferry do we take and how much does it cost?
+[1627.5s] CONCIERGE:
+Based on the guide:
+
+- **Outbound (Wed 12 May):** Tallink Grupp AS ferry, Helsinki Länsiterminaali → Tallinn Linnahall, **10:05 → 12:45**, **€34 for 2** (web estimate).
+- **Return (Fri 14 May):** Viking Line ferry, Tallinn Linnahall → Helsinki, **10:28 → 13:37**, **€38 for 2** (web estimate).
+
+Total ferry cost: **€72**.
+
+Note: These are web estimates since the trip dates are beyond the published timetable, so check the real times and prices before booking.
+
+--- 1628 s, 47 tool calls. Agent timeline (first -> last event):
+   concierge               10.1s ->  1627.5s
+   planning_pipeline       69.7s ->  1514.4s
+   flight_searcher         69.7s ->    69.7s
+   food_agent              90.4s ->   609.2s
+   airbnb_searcher        103.1s ->   546.7s
+   hotel_searcher         116.3s ->   641.4s
+   culture_agent          127.6s ->   679.8s
+   ground_searcher        127.6s ->   398.2s
+   transport_team         398.2s ->   398.2s
+   stay_team              641.4s ->   641.4s
+   review_loop            679.9s ->   679.9s
+   itinerary_writer       679.9s ->  1499.9s
+   plan_critic            959.2s ->  1514.4s
+   guide_writer          1610.9s ->  1623.2s
+LLM cache misses: 0
+
+itinerary: 3 days, cost total 430.0 EUR; review rounds: [(1, 'REVISE'), (2, 'REVISE'), (3, 'APPROVED')]
+guide: C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\live-2026-12-03\tallinn-2027-05-12-to-2027-05-14.md
+PASS  itinerary is valid JSON in the shared schema
+PASS  itinerary has 3 days
+PASS  every itinerary link came from research or tool results
+PASS  guide saved as .md and .html
+PASS  every guide link came from research or tool results
+PASS  review loop ran (approved, or stopped after 4 rounds)
+PASS  final plan has no must-fix problems (code check)
+PASS  the concierge answered the follow-up question
+PASS  the user approved the reviewed plan before the guide was written
+
+PASS

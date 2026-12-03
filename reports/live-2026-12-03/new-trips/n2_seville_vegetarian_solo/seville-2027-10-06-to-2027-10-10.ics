@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Seville
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-1@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271006T195500
+DTEND:20271006T204500
+SUMMARY:Arrive in Seville
+DESCRIPTION:Day 1. Flight with KLM Royal Dutch Airlines\; see Getting there
+  and back. https://kiwi.com/u/b3yuszsfmk
+URL:https://kiwi.com/u/b3yuszsfmk
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-2@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271006T204500
+DTEND:20271006T220000
+SUMMARY:Tablao Flamenco Los Gallos
+DESCRIPTION:Day 1. Archetypal Santa Cruz flamenco night (8 artists) with a 
+ small drink included - the trip's flamenco highlight\; the 20:45-22:00 sho
+ w is the only slot feasible after a 19:55 landing\, so take the tram/bus s
+ traight from SVQ and arrive a few minutes early. https://sevillethingstodo
+ .com/flamenco-shows-seville
+GEO:37.386000;-5.995000
+URL:https://sevillethingstodo.com/flamenco-shows-seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-3@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271006T220000
+DTEND:20271006T230000
+SUMMARY:Bodega Paco Góngora
+DESCRIPTION:Day 1. Traditional bodega right by the cathedral for a late veg
+ etarian tapas dinner: tortilla\, patatas bravas\, espinacas con garbanzos.
+  https://www.openstreetmap.org/node/4557159757
+GEO:37.387337;-5.996096
+URL:https://www.openstreetmap.org/node/4557159757
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-4@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271007T093000
+DTEND:20271007T110000
+SUMMARY:Seville Cathedral and Giralda
+DESCRIPTION:Day 2. Largest Gothic cathedral in the world\, built on the old
+  mosque\; climb the Giralda's 34 ramps and see Columbus's tomb - perfect i
+ ndoor start to a drizzly morning (September-June Thu hours 11:00-17:00\; i
+ f the door opens later\, wait at the entrance or swap with the Archivo nex
+ t door). https://en.wikipedia.org/wiki/Seville_Cathedral
+GEO:37.385920;-5.993110
+URL:https://en.wikipedia.org/wiki/Seville_Cathedral
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-5@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271007T113000
+DTEND:20271007T130000
+SUMMARY:Torre del Oro
+DESCRIPTION:Day 2. The Almohad river watchtower\, properly visited this mor
+ ning inside its 09:30-18:45 hours (the arrival evening was too late)\; fre
+ e dusk view of it from the Puente de San Telmo on the evening walk back. h
+ ttps://en.wikipedia.org/wiki/Torre_del_Oro
+GEO:37.382450;-5.996310
+URL:https://en.wikipedia.org/wiki/Torre_del_Oro
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-6@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271007T133000
+DTEND:20271007T143000
+SUMMARY:La Moneda
+DESCRIPTION:Day 2. Established tapas bar by the cathedral\; order the class
+ ic vegetarian spread - espinacas con garbanzos\, salmorejo (sin jamón) an
+ d tortilla. https://www.openstreetmap.org/node/4413925590
+GEO:37.385269;-5.994600
+URL:https://www.openstreetmap.org/node/4413925590
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-7@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271007T153000
+DTEND:20271007T170000
+SUMMARY:Archivo General de Indias
+DESCRIPTION:Day 2. Free UNESCO-listed Renaissance archive holding Columbus'
+ s diaries - a calm indoor afternoon stop (opens 09:30 Thu\, last entry 16:
+ 30). https://www.openstreetmap.org/way/18536017
+GEO:37.384711;-5.993040
+URL:https://www.openstreetmap.org/way/18536017
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-8@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271007T203000
+DTEND:20271007T213000
+SUMMARY:Bodeguita Romero
+DESCRIPTION:Day 2. Local favourite bodega for dinner - tortilla\, patatas b
+ ravas and espinacas con garbanzos (open to 24:00 Thu). https://en.wikivoya
+ ge.org/wiki/Seville
+GEO:37.387180;-5.995660
+URL:https://en.wikivoyage.org/wiki/Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-9@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271008T093000
+DTEND:20271008T110000
+SUMMARY:Real Alcázar de Sevilla
+DESCRIPTION:Day 3. UNESCO Mudéjar royal palace of Pedro I - the trip's arc
+ hitectural centrepiece\; be inside at opening to beat the queues\, allow 2
+ .5 h for halls and gardens. https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_
+ Seville
+GEO:37.384470;-5.992140
+URL:https://en.wikipedia.org/wiki/Alc%C3%A1zar_of_Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-10@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271008T123000
+DTEND:20271008T140000
+SUMMARY:Hospital de los Venerables
+DESCRIPTION:Day 3. 17th-century Baroque hospital-chapel across the river - 
+ resplendent interior and Velázquez's 'Santa Rufina' (open from 10:00). ht
+ tps://hospitalvenerables.es
+GEO:37.385110;-5.989860
+URL:https://hospitalvenerables.es
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-11@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271008T140000
+DTEND:20271008T150000
+SUMMARY:Habanita
+DESCRIPTION:Day 3. Quiet open-air city-centre restaurant with the strongest
+  vegetarian/vegan menu of the trip - ideal sit-down lunch after the river 
+ walk back. https://en.wikivoyage.org/wiki/Seville
+GEO:37.390748;-5.991459
+URL:https://en.wikivoyage.org/wiki/Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-12@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271008T163000
+DTEND:20271008T180000
+SUMMARY:Plaza de España
+DESCRIPTION:Day 3. Sweeping 1929 Ibero-American Exposition plaza in Neo-Mud
+ éjar Regionalist style\; its arcade carries ceramic maps of every Spanish
+  region - best seen in the clear evening light. https://en.wikipedia.org/w
+ iki/Plaza_de_Espa%C3%B1a\,_Seville
+GEO:37.377120;-5.986950
+URL:https://en.wikipedia.org/wiki/Plaza_de_Espa%C3%B1a,_Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-13@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271008T203000
+DTEND:20271008T213000
+SUMMARY:Cafe-Bar Las Teresas
+DESCRIPTION:Day 3. Lively old-town bar for dinner tapas - go for the tortil
+ la and patatas bravas rather than the ham (vegetarian spread). http://www.
+ lasteresas.es/
+GEO:37.385993;-5.989299
+URL:http://www.lasteresas.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-14@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271009T090000
+DTEND:20271009T103000
+SUMMARY:Casa de Pilatos
+DESCRIPTION:Day 4. Prototype Andalusian Renaissance-Mudéjar palace with on
+ e of the world's largest 16th-century azulejo tile collections\; open from
+  09:00 in October - the first stop of the day. https://en.wikipedia.org/wi
+ ki/Casa_de_Pilatos
+GEO:37.390300;-5.987000
+URL:https://en.wikipedia.org/wiki/Casa_de_Pilatos
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-15@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271009T113000
+DTEND:20271009T130000
+SUMMARY:Museo Palacio de la Condesa de Lebrija
+DESCRIPTION:Day 4. 16th-century house-palace whose ground floor is almost e
+ ntirely paved with Roman opus-sectile mosaics plus European paintings (Sat
+  10:00-19:00). http://www.palaciodelebrija.com
+GEO:37.392151;-5.993701
+URL:http://www.palaciodelebrija.com
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-16@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271009T134500
+DTEND:20271009T144500
+SUMMARY:El Rinconcillo
+DESCRIPTION:Day 4. Seville's oldest tavern (1670)\; lunch on espinacas con 
+ garbanzos and salmorejo (order 'sin jamón') at the lively bar. https://en
+ .wikivoyage.org/wiki/Seville
+GEO:37.393369;-5.988245
+URL:https://en.wikivoyage.org/wiki/Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-17@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271009T163000
+DTEND:20271009T180000
+SUMMARY:Metropol Parasol (Las Setas)
+DESCRIPTION:Day 4. Mushroom-shaped wooden canopy over the Central Market\; 
+ climb to the top deck for the best panoramic view of the old city - the fr
+ ee top-deck ticket (viewpoint pass) is the last entry of the trip\; also a
+  chance to see the museum that had to be dropped from the impossible final
+  morning. https://www.andalucia.org/en/sevilla-cultural-tourism-metropol-p
+ arasol
+GEO:37.393420;-5.991800
+URL:https://www.andalucia.org/en/sevilla-cultural-tourism-metropol-parasol
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-18@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271009T190000
+DTEND:20271009T200000
+SUMMARY:Los Coloniales
+DESCRIPTION:Day 4. Cosy tapas place with a small menu - arrive early to get
+  a name on the board\; vegetarian plates and nice homemade desserts. https
+ ://en.wikivoyage.org/wiki/Seville
+GEO:37.391526;-5.989517
+URL:https://en.wikivoyage.org/wiki/Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:seville-2027-10-06-to-2027-10-10-19@trip-planner
+DTSTAMP:20261203T150750Z
+DTSTART:20271010T101000
+DTEND:20271010T111000
+SUMMARY:Depart from Seville
+DESCRIPTION:Day 5. Flight with Air Europa\, SAS\; see Getting there and bac
+ k. https://kiwi.com/u/qs57pq29bc
+URL:https://kiwi.com/u/qs57pq29bc
+END:VEVENT
+END:VCALENDAR

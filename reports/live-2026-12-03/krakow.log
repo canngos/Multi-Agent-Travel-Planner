@@ -1,0 +1,245 @@
+App "run_trip" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+
+>>> YOU: 3 days in Kraków for two, mid budget, history and pierogi.
+[  10.1s] CONCIERGE:
+Sounds lovely! Just to make sure I get the brief right, do you have exact dates in mind (or is it "about a week from now")? Origin city? And any other details like specific food interests or pace?
+
+>>> YOU: We leave from Tampere, 17-19 May 2027, about 900 euros in total.
+[  16.5s] concierge            calls geocode_place({"name": "Kraków"})
+[  16.5s] concierge            calls geocode_place({"name": "Tampere"})
+[  24.3s] concierge            calls save_trip_brief({"destination": "Kraków", "destination_country": "Poland", "destination_lat": 50.06195, "destination)
+[  24.3s] concierge              -> save_trip_brief: needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they con
+[  33.1s] CONCIERGE:
+Here's the plan in a nutshell:
+
+**Kraków, Poland** 🇵🇱
+- **Dates:** 17 May – 19 May 2027 (3 days, 2 nights)
+- **Origin:** Tampere, Finland
+- **Travellers:** 2 adults
+- **Budget:** ~900 € total, mid tier
+- **Interests:** history & pierogi 🥟
+
+Shall I go ahead and have the planning team take over?
+
+>>> YOU: Yes, that's right.
+[  61.6s] concierge            calls save_trip_brief({"budget_tier": "mid", "destination": "Kraków", "destination_country": "Poland", "destination_lat": )
+[ 107.1s] ground_searcher      calls plan_public_transport({"from_lat": 61.4978, "from_lon": 23.76163, "to_lat": 50.06195, "to_lon": 19.93686, "depart_date": ")
+[ 109.7s] flight_searcher      calls search-flight({"flyFrom": "Tampere", "flyTo": "Kraków", "departureDate": "17/05/2027", "adults": 2, "currency": "E)
+[ 109.7s] culture_agent        calls find_sights({"lat": 50.06195, "lon": 19.93686, "interests": ["history", "architecture"], "radius_km": 3, "limit")
+[ 113.8s] food_agent           calls local_dishes({"country": "Poland", "limit": 20})
+[ 113.8s] food_agent           calls wikivoyage_section({"page": "Kraków", "section": "Eat"})
+[ 113.8s] food_agent           calls find_restaurants({"lat": 50.06195, "lon": 19.93686, "radius_m": 800, "limit": 30})
+[ 113.8s] hotel_searcher       calls search_google_hotels({"area": "Kraków", "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "sort_by": "lowes)
+[ 114.0s] airbnb_searcher      calls airbnb_search({"location": "Kraków, Poland", "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, "prop)
+[ 155.2s] food_agent           calls wikivoyage_section({"page": "Kraków/Kazimierz", "section": "Eat"})
+[ 159.5s] culture_agent        calls wikivoyage_section({"page": "Kraków", "section": "See"})
+[ 163.3s] flight_searcher      calls search-flight({"adults": 2, "currency": "EUR", "departureDate": "19/05/2027", "flyFrom": "Kraków", "flyTo": "Tampe)
+[ 166.0s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-19", "depart_time": "07:00", "from_lat": 50.06195, "from_lon": 19.93686, "m)
+[ 166.0s] hotel_searcher       calls search_hotel_rates({"lat": 50.06195, "lon": 19.93686, "checkin": "2027-05-17", "checkout": "2027-05-19", "adults": 2, ")
+[ 177.0s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "location": "Stare Miasto, Kraków",)
+[2026-12-03T13:56:48.106Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T13:56:48.107Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T13:56:48.108Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T13:56:48.114Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-17",
+    "checkout": "2027-05-19",
+    "location": "Stare Miasto, Kraków",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T13:56:48.115Z] [INFO] Geocoding location via Photon: {
+  "location": "Stare Miasto, Kraków"
+}
+[2026-12-03T13:56:48.401Z] [INFO] Photon selected feature: {
+  "location": "Stare Miasto, Kraków",
+  "type": "district",
+  "name": "Stare Miasto",
+  "country": "Polska",
+  "hasExtent": true
+}
+[2026-12-03T13:56:48.401Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Stare Miasto, Kraków",
+  "coords": {
+    "sw_lat": "49.9448324",
+    "ne_lat": "50.1809769",
+    "sw_lng": "19.8237653",
+    "ne_lng": "20.0601668",
+    "displayName": "Stare Miasto"
+  }
+}
+[2026-12-03T13:56:48.401Z] [INFO] Performing Airbnb search: {
+  "location": "Stare Miasto, Kraków",
+  "checkin": "2027-05-17",
+  "checkout": "2027-05-19",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T13:56:49.328Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T13:56:49.328Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1214ms",
+  "success": true
+}
+[ 195.7s] culture_agent        calls wikivoyage_section({"page": "Kraków/Old Town", "section": "See"})
+[ 203.0s] ground_searcher      calls web_search({"query": "FlixBus Helsinki to Warsaw to Krakow night bus ticket price one way"})
+[ 203.0s] ground_searcher      calls web_search({"query": "FlixBus Warsaw Helsinki bus ticket price one way"})
+[ 241.1s] ground_searcher      calls web_search({"query": "FlixBus Helsinki to Krakow bus price €81 83 route page"})
+[ 248.1s] airbnb_searcher      calls airbnb_search({"adults": 2, "checkin": "2027-05-17", "checkout": "2027-05-19", "location": "Wesoła, Kraków", "prop)
+[2026-12-03T13:57:56.909Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-17",
+    "checkout": "2027-05-19",
+    "location": "Wesoła, Kraków",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T13:57:56.910Z] [INFO] Geocoding location via Photon: {
+  "location": "Wesoła, Kraków"
+}
+[2026-12-03T13:57:57.133Z] [INFO] Photon selected feature: {
+  "location": "Wesoła, Kraków",
+  "type": "city",
+  "name": "Wesoła",
+  "country": "Polska",
+  "hasExtent": true
+}
+[2026-12-03T13:57:57.133Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Wesoła, Kraków",
+  "coords": {
+    "sw_lat": "50.1201496",
+    "ne_lat": "50.3304791",
+    "sw_lng": "19.9336051",
+    "ne_lng": "20.1609909",
+    "displayName": "Wesoła"
+  }
+}
+[2026-12-03T13:57:57.134Z] [INFO] Performing Airbnb search: {
+  "location": "Wesoła, Kraków",
+  "checkin": "2027-05-17",
+  "checkout": "2027-05-19",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T13:57:57.963Z] [INFO] Search completed successfully: {
+  "resultCount": 3
+}
+[2026-12-03T13:57:57.964Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1055ms",
+  "success": true
+}
+[ 249.5s] culture_agent        calls wikivoyage_section({"page": "Kraków/Kazimierz", "section": "See"})
+[ 295.9s] culture_agent        calls wikivoyage_section({"page": "Kraków/West", "section": "See"})
+[ 354.0s] culture_agent        calls find_sight_hours({"lat": 50.06195, "lon": 19.93686, "radius_km": 6, "limit": 60})
+[ 453.3s] culture_agent        calls wiki_summary({"title": "Royal Castle in Kraków"})
+[ 479.7s] culture_agent        calls wiki_summary({"title": "Cloth Hall, Kraków"})
+[ 497.2s] culture_agent        calls wiki_summary({"title": "St Mary's Basilica, Kraków"})
+[ 522.6s] culture_agent        calls wiki_summary({"title": "Princes Czartoryski Museum"})
+[ 529.7s] culture_agent        calls web_search({"query": "Kraków events May 2027 festival", "max_results": 5})
+[ 545.5s] culture_agent        calls wiki_summary({"title": "Old Synagogue, Kraków"})
+[ 545.5s] culture_agent        calls wiki_summary({"title": "Oskar Schindler's Enamel Factory"})
+[ 552.8s] culture_agent        calls wiki_summary({"title": "Wawel Cathedral"})
+[ 567.4s] culture_agent        calls web_search({"query": "Kraków Barbican ticket price zł Wawel Cathedral ticket price", "max_results": 4})
+[ 591.2s] culture_agent        calls web_search({"max_results": 1, "query": "Kraków May 19 2027 public holiday"})
+[ 604.3s] culture_agent        calls web_search({"max_results": 1, "query": "Kraków 1 May 3 May 2027 public holiday Constitution Day"})
+[ 822.6s] itinerary_writer     calls get_forecast({"lat": 50.06195, "lon": 19.93686, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[ 873.8s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "Royal Castle (Wawel Castle)", "lat": 50.05401, "lon": 19.93514}, {"name": "Waw)
+[ 885.4s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 553, "stay_total_eur": 81, "activities_total_eur": 60.5, "days": 3, "travell)
+[ 892.0s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 536, "stay_total_eur": 81, "activities_total_eur": 60.5, "days": 3, "travell)
+[1056.4s] plan_critic          calls check_itinerary({})
+[1062.0s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 81, "activities_total_eur": 80.5, "days": 3, "travell)
+[1071.4s] plan_critic          calls calculate_trip_cost({"activities_total_eur": 40, "budget_tier": "mid", "days": 3, "stay_total_eur": 72, "transport_total)
+[1143.1s] itinerary_writer     calls get_forecast({"lat": 50.06195, "lon": 19.93686, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[1153.1s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 40, "days": 3, "traveller)
+[1171.4s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 39, "days": 3, "traveller)
+[1186.0s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 33, "days": 3, "traveller)
+[1200.8s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "MDA Bus Station", "lat": 50.0236, "lon": 19.9696}, {"name": "Staropolska", "la)
+[1217.3s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "Kuchnia u Doroty", "lat": 50.0521, "lon": 19.9428}, {"name": "Marchewka z Gros)
+[1234.0s] itinerary_writer     calls get_forecast({"lat": 50.06195, "lon": 19.93686, "start_date": "2027-05-17", "end_date": "2027-05-19"})
+[1247.1s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 33, "days": 3, "traveller)
+[1247.1s] itinerary_writer       -> calculate_trip_cost: error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you 
+[1400.6s] plan_critic          calls check_itinerary({})
+[1406.5s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 33, "days": 3, "traveller)
+[1416.9s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 24, "days": 3, "traveller)
+[1468.7s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 18.19, "budget_tier": "mid", "days": 3, "stay_total_eur": 72, "transport_to)
+[1588.1s] plan_critic          calls check_itinerary({})
+[1594.0s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 72, "activities_total_eur": 17.19, "days": 3, "travel)
+[1643.5s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 17.19, "budget_tier": "mid", "days": 3, "stay_total_eur": 72, "total_budget)
+[1784.4s] plan_critic          calls check_itinerary({})
+[1792.2s] plan_critic          calls calculate_trip_cost({"transport_total_eur": 444, "stay_total_eur": 92, "activities_total_eur": 17.19, "days": 3, "travel)
+
+>>> YOU: Looks good, please write the guide.
+[1821.2s] concierge            calls approve_plan({})
+[1956.4s] guide_writer         calls save_guide({"filename_slug": "krakow-2027-05-17-to-2027-05-19", "markdown_text": "# Kraków trip guide: 2027-05-)
+[1962.2s] guide_writer         calls export_calendar({})
+[1962.2s] guide_writer         calls export_map_stops({})
+[1977.7s] GUIDE_WRITER:
+Your trip guide is ready: krakow-2027-05-17-to-2027-05-19.md (and krakow-2027-05-17-to-2027-05-19.html, best opened in a browser), the calendar krakow-2027-05-17-to-2027-05-19.ics, the map krakow-2027-05-17-to-2027-05-19.geojson in the output folder.
+Transport: out Finnair flight 17 May 05:45; back FlixBus-eu (with VR rail segment) bus 19 May 13:50.
+Stay: Ośrodek SCSK Optima (€72 in total).
+Estimated total: €933, €33 over your €900 budget.
+The guide ends with a few points to check before booking.
+
+Days in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. "we wake up early, start at 07:00", "we stay out late" or "a more relaxed pace, please"), tell me: I will keep the research and only plan the days again, which is quicker.
+
+>>> YOU: What local dishes should we try?
+[1990.0s] CONCIERGE:
+From the guide, here's what to try in Kraków:
+
+- **Pierogi** – the signature Polish dumplings (cottage cheese & onion, meat, or wild forest fruits) – already woven into most meals in the plan.
+- **Barszcz czerwony (borscht)** – slightly sour red beet soup, often over dumplings (uszki/pierogi).
+- **Bigos** – thick "hunter's stew" of meats, vegetables and pickled cabbage.
+- **Gołąbki** – cabbage rolls with a grain-and-meat filling (order these at Marchewka z Groszkiem on day 2).
+- **Kotlet schabowy** – breaded pork chop, the classic Polish schnitzel.
+- **Żurek** – sour-rye soup with sausage and a hard-boiled egg (a good rainy-day lunch, e.g. Noworolski day 1).
+- **Obwarzanek** – the Kraków speciality, a doughy ring between a bagel and a pretzel, ~3 zł, sold everywhere on the square.
+- **Zapiekanka** – toasted baguette-half sandwich (mushrooms, cheese, sauces) – a Kazimierz street-food staple.
+
+Note the plan already covers pierogi, żurek, bigos and gołąbki at the booked restaurants; borscht, kotlet schabowy, obwarzanek and zapiekanka you can pick up as snacks/alternatives while exploring.
+
+--- 1990 s, 65 tool calls. Agent timeline (first -> last event):
+   concierge               10.1s ->  1990.0s
+   planning_pipeline       61.6s ->  1819.8s
+   ground_searcher        107.1s ->   447.4s
+   flight_searcher        109.7s ->   541.2s
+   culture_agent          109.7s ->   816.9s
+   food_agent             113.8s ->   516.8s
+   hotel_searcher         113.8s ->   432.9s
+   airbnb_searcher        114.0s ->   529.3s
+   stay_team              529.3s ->   529.3s
+   transport_team         541.2s ->   541.2s
+   review_loop            816.9s ->   816.9s
+   itinerary_writer       816.9s ->  1780.1s
+   plan_critic           1052.7s ->  1819.8s
+   guide_writer          1956.4s ->  1977.7s
+LLM cache misses: 0
+
+itinerary: 3 days, cost total 932.72 EUR; review rounds: [(1, 'REVISE'), (2, 'REVISE'), (3, 'REVISE'), (4, 'REVISE')]
+guide: C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\live-2026-12-03\krakow-2027-05-17-to-2027-05-19.md
+PASS  itinerary is valid JSON in the shared schema
+PASS  itinerary has 3 days
+PASS  every itinerary link came from research or tool results
+PASS  guide saved as .md and .html
+PASS  every guide link came from research or tool results
+PASS  review loop ran (approved, or stopped after 4 rounds)
+FAIL  final plan has no must-fix problems (code check)
+PASS  the concierge answered the follow-up question
+PASS  the user approved the reviewed plan before the guide was written
+
+FAIL

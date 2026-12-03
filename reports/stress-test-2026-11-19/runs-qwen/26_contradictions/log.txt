@@ -1,0 +1,14 @@
+
+>>> USER: 7 days in Dubai, 5-star luxury only, but total budget 300 euros, 0 adults, from Helsinki, 10-16 Feb 2027.
+[  32.9s] <<< CONCIERGE:
+A 7-day, 5-star luxury Dubai trip for a total budget of 300 EUR won't work — that's about 43 EUR for the whole trip, and it also can't cover long-haul flights from Helsinki, let alone 5-star stays.
+
+To move forward, could you tell me:
+
+1. **Number of travellers** — "0 adults" isn't valid; who's coming?
+2. **A realistic total budget** for the whole group (or a "high" budget tier if you'd rather I plan for luxury and show you the likely cost).
+
+Everything else (Dubai, 10–16 Feb 2027, from Helsinki) is set.
+
+
+=== done in 32.9 s, 0 tool calls, errors=[]

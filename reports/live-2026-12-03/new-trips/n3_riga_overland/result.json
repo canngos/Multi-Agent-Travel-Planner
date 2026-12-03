@@ -1,0 +1,193 @@
+{
+ "id": "n3_riga_overland",
+ "title": "Two friends, Riga 3 days by bus from Tallinn, no flights",
+ "turns": [
+  {
+   "user": "3 days in Riga for two friends, 21-23 May 2027, from Tallinn. We go by bus, no flights. 500 euros in total. Art nouveau, markets and nightlife.",
+   "seconds": 42.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the trip brief to confirm:\n\n- **Destination:** Riga, Latvia\n- **Dates:** 21 May – 23 May 2027 (3 days, 2 nights)\n- **Origin:** Tallinn, Estonia\n- **Travellers:** 2 friends\n- **Budget:** 500 EUR total (low tier)\n- **Transport:** by bus only — no flights\n- **Interests:** art nouveau, markets, nightlife\n\nDoes this look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1623.9,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Riga (2027-05-21 to 2027-05-23)**\n\n- **Outbound:** FlixBus-eu bus 2027-05-21 10:07-15:15, 25 EUR\n- **Return:** FlixBus-eu bus 2027-05-23 10:30-15:53, 24 EUR\n- **Stay:** Liberty Hotel (Old Riga), 64 EUR in total\n\n- **Day 1 (Fri 2027-05-21):** 15:15 Arrive in Riga · 15:30 House of the Blackheads · 18:00 Lido Alus sēta · 20:30 Old Town (Vecrīga) nightlife streets · 22:00 O'Paps Pub\n- **Day 2 (Sat 2027-05-22):** 10:00 Riga Art Nouveau Centre (Alberta iela 12) · 12:00 Alberta iela Art Nouveau streets · 13:00 Key to Riga · 15:00 Museum of the Occupation of Latvia · 17:30 Art Museum Riga Bourse · 18:30 Neiburgs · 20:30 Victory Pub\n- **Day 3 (Sun 2027-05-23):** 08:30 Riga Central Market · 10:30 Depart from Riga\n\nEstimated total: 431 EUR (budget 500 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 242.8,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: riga-2027-05-21-to-2027-05-23.md (and riga-2027-05-21-to-2027-05-23.html, best opened in a browser), the calendar riga-2027-05-21-to-2027-05-23.ics, the map riga-2027-05-21-to-2027-05-23.geojson in the output folder.\nTransport: out FlixBus-eu bus 21 May 10:07; back FlixBus-eu bus 23 May 10:30.\nStay: Liberty Hotel (€64 in total).\nEstimated total: €431, within your €500 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "How long is the bus ride and how much does it cost?",
+   "seconds": 19.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "According to the guide, the bus details are:\n\n**Outbound (Fri 21 May):** Tallinn Harbour 10:07 → Riga Bus Station 15:15, duration **5h 08m**, €24.96 for both of you (web estimate).\n\n**Return (Sun 23 May):** Riga Bus Station 10:30 → Tallinn Harbour 15:53, duration **5h 23m**, €23.96 for both of you (web estimate).\n\nBoth are direct FlixBus coaches with no stops. The guide notes these fares are web estimates, so it's worth confirming real times and prices on [FlixBus](https://global.flixbus.com) before booking.\n\n(And nothing is booked — the service only plans and compares.)"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 21 May - 23 May 2027, 3 days and 2 nights. Include the hard requirements (avoid_modes, req"
+ ],
+ "tool_calls": 41,
+ "agents": {
+  "concierge": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 17.43157070002053,
+   "last": 1929.110596899991
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 100.67491129995324,
+   "last": 1666.8216036000522
+  },
+  "flight_searcher": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 100.71544119995087,
+   "last": 100.71544119995087
+  },
+  "food_agent": {
+   "events": 13,
+   "tool_calls": 6,
+   "first": 109.8285461999476,
+   "last": 876.3433320999611
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 129.38061420002487,
+   "last": 579.2020397000015
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 134.79965119995177,
+   "last": 446.6392207000172
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 146.6323074999964,
+   "last": 719.1771789999912
+  },
+  "culture_agent": {
+   "events": 18,
+   "tool_calls": 12,
+   "first": 154.64087760006078,
+   "last": 915.9832976000616
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 579.2083469999488,
+   "last": 579.2083469999488
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 719.1777662000386,
+   "last": 719.1777662000386
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 915.9838780000573,
+   "last": 915.9838780000573
+  },
+  "itinerary_writer": {
+   "events": 12,
+   "tool_calls": 3,
+   "first": 915.984110499965,
+   "last": 1627.999433399993
+  },
+  "plan_critic": {
+   "events": 12,
+   "tool_calls": 3,
+   "first": 1282.8848649000283,
+   "last": 1666.821165899979
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 1878.6913856000174,
+   "last": 1909.6362384000095
+  }
+ },
+ "seconds": 1929.2,
+ "brief": {
+  "origin": "Tallinn",
+  "destination": "Riga",
+  "start_date": "2027-05-21",
+  "end_date": "2027-05-23",
+  "travellers": 2,
+  "budget_tier": "low",
+  "total_budget_eur": 500.0,
+  "interests": [
+   "art nouveau",
+   "markets",
+   "nightlife"
+  ],
+  "origin_lat": 59.43724,
+  "origin_lon": 24.75727,
+  "destination_lat": 56.9494,
+  "destination_lon": 24.10518,
+  "destination_country": "Latvia",
+  "avoid_modes": [
+   "flight"
+  ],
+  "requirements": [
+   "go by bus"
+  ],
+  "nights": 2,
+  "days": 3
+ },
+ "plan_status": "approved",
+ "cost_total": 430.92,
+ "n_days": 3,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 12695
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6336552,
+     78.2220657
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Mary-Ann's Polarrigg",
+    "url": "https://www.booking.com/searchresults.html?ss=Mary-Ann%27s+Polarrigg%2C+Longyearbyen&checkin=2027-01-14&checkout=2027-01-17&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6406,
+     78.218756
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Stationen",
+    "url": "https://en.wikivoyage.org/wiki/Longyearbyen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.641569,
+     78.220756
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "WildPhoto Travel (Arctic photo gallery)",
+    "url": "https://wildphoto.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6297,
+     78.2223
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "24-Hour Sundial",
+    "url": "https://en.wikivoyage.org/wiki/Longyearbyen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.599052,
+     78.217087
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "17:15",
+    "kind": "sight",
+    "name": "Gruve 1A (Amerikagruva) Historic Mine",
+    "url": "https://opentripmap.com/en/card/W686576331"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6484,
+     78.220839
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "19:00",
+    "kind": "bar",
+    "name": "Barentz Pub & Spiseri",
+    "url": "https://hurtigrutensvalbard.com/no/restauranter/barentz-gastropub"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.49,
+     78.235
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-01-15",
+    "time": "21:00",
+    "kind": "sight",
+    "name": "Adventdalen Northern Lights Tour (Chasing the Dancing Aurora)",
+    "url": "https://www.visitnorway.com/listings/chasing-the-dancing-aurora-(northern-lights)-longyearbyen-guiding/268018"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.653519,
+     78.223319
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 3,
+    "date": "2027-01-16",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "North Pole Expedition Museum (Spitsbergen Airship Museum)",
+    "url": "https://en.wikipedia.org/wiki/Spitsbergen%20Airship%20Museum"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.652313,
+     78.222378
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 3,
+    "date": "2027-01-16",
+    "time": "11:15",
+    "kind": "sight",
+    "name": "Svalbard Museum",
+    "url": "https://en.wikipedia.org/wiki/Svalbard%20Museum"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6406,
+     78.218756
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-01-16",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Fruene AS",
+    "url": "https://en.wikivoyage.org/wiki/Longyearbyen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.59,
+     78.22
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-01-16",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Arctic Husky Travellers – Mountain Dog Sledding (Bolterdalen/Breinosa)",
+    "url": "https://huskytravellers.com/winter-trips/mountain-dog-sledding"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.633351,
+     78.222067
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-01-16",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Vinterhagen Restaurant & Peisen Bar",
+    "url": "https://en.wikivoyage.org/wiki/Longyearbyen"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.618279,
+     78.21983
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 4,
+    "date": "2027-01-17",
+    "time": "08:30",
+    "kind": "sight",
+    "name": "Svalbard Church",
+    "url": "https://en.wikipedia.org/wiki/Svalbard_Church"
+   }
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "08_no_fly_berlin",
+ "title": "No flying, Helsinki to Berlin overland/ferry",
+ "turns": [
+  {
+   "user": "We don't fly at all (climate). 5 days in Berlin, 2 adults, from Helsinki, 10-14 June 2027, mid budget 2000 euros. Museums and techno.",
+   "seconds": 39.1,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip brief:\n\n- **Destination:** Berlin, Germany\n- **Dates:** 10 Jun – 14 Jun 2027 (5 days, 4 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** mid tier, €2000 total for the group\n- **Interests:** museums, techno\n- **No flights** – transport searched by train/bus/ferry instead\n\nDoes that look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 2292.6,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Berlin (2027-06-10 to 2027-06-14)**\n\n- **Outbound:** UAB Kautra bus 2027-06-10 10:06-14:02 (+1 day, 28 h 56 min), 38 EUR\n- **Return:** FlixBus-eu bus 2027-06-14 09:42-12:54 (+1 day, 26 h 12 min), 38 EUR\n- **Stay:** Leonardo Royal Hotel Berlin Alexanderplatz (Andreasviertel), 519 EUR in total\n\n- **Day 1 (Thu 2027-06-10):** 10:06 Depart from Helsinki\n- **Day 2 (Fri 2027-06-11):** 14:02 Arrive in Berlin · 16:00 Chay Viet · 17:30 Tränenpalast (Palace of Tears) · 20:00 Witty's Currywurst · 21:30 Berghain / Panorama Bar\n- **Day 3 (Sat 2027-06-12):** 10:30 Neues Museum · 12:45 Altes Museum · 14:00 Die Berliner Republik · 15:30 Humboldt Forum (Berlin Palace) · 19:00 Ständige Vertretung\n- **Day 4 (Sun 2027-06-13):** 10:00 German Historical Museum (Zeughaus) · 12:00 Fernsehturm (TV Tower) · 13:30 Kopps · 15:30 Memorial to the Murdered Jews of Europe · 17:30 Tresor · 21:30 Curry Wolf am Brandenburger Tor\n- **Day 5 (Mon 2027-06-14):** 09:42 Depart from Berlin\n\nEstimated total: 1245 EUR (budget 2000 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 281.1,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: berlin-2027-06-10-to-2027-06-14.md (and berlin-2027-06-10-to-2027-06-14.html, best opened in a browser), the calendar berlin-2027-06-10-to-2027-06-14.ics, the map berlin-2027-06-10-to-2027-06-14.geojson in the output folder.\nTransport: out UAB Kautra bus 10 Jun 10:06; back FlixBus-eu bus 14 Jun 09:42.\nStay: Leonardo Royal Hotel Berlin Alexanderplatz (€519 in total).\nEstimated total: €1245, within your €2000 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 10 Jun - 14 Jun 2027, 5 days and 4 nights. Include the hard requirements (avoid_modes, req",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504"
+ ],
+ "tool_calls": 53,
+ "agents": {
+  "concierge": {
+   "events": 9,
+   "tool_calls": 5,
+   "first": 25.75536920002196,
+   "last": 2337.0161623000167
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 48.03546899999492,
+   "last": 2331.6953062000684
+  },
+  "flight_searcher": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 48.07554870005697,
+   "last": 48.07554870005697
+  },
+  "food_agent": {
+   "events": 14,
+   "tool_calls": 6,
+   "first": 56.087884600041434,
+   "last": 437.26215610001236
+  },
+  "culture_agent": {
+   "events": 21,
+   "tool_calls": 10,
+   "first": 61.546205700025894,
+   "last": 618.907547699986
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 61.54643380001653,
+   "last": 434.32800149999093
+  },
+  "hotel_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 66.79473540000618,
+   "last": 462.35168139997404
+  },
+  "ground_searcher": {
+   "events": 14,
+   "tool_calls": 6,
+   "first": 66.79599840007722,
+   "last": 497.62631030008197
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 462.3600404000608,
+   "last": 462.3600404000608
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 497.62802699999884,
+   "last": 497.62802699999884
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 618.9388166000135,
+   "last": 618.9388166000135
+  },
+  "itinerary_writer": {
+   "events": 30,
+   "tool_calls": 9,
+   "first": 618.9390160000185,
+   "last": 2282.519993800088
+  },
+  "plan_critic": {
+   "events": 28,
+   "tool_calls": 8,
+   "first": 898.2823317000875,
+   "last": 2331.6939388000173
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2572.734525399981,
+   "last": 2612.8409853000194
+  }
+ },
+ "seconds": 2612.9,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Berlin",
+  "start_date": "2027-06-10",
+  "end_date": "2027-06-14",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 2000.0,
+  "interests": [
+   "museums",
+   "techno"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 52.51739,
+  "destination_lon": 13.39513,
+  "destination_country": "Germany",
+  "avoid_modes": [
+   "flight"
+  ],
+  "nights": 4,
+  "days": 5
+ },
+ "plan_status": "approved",
+ "cost_total": 1244.89,
+ "n_days": 5,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": []
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  },
+  {
+   "day": 2,
+   "issue": "far_meal",
+   "detail": "'Chay Viet' is 2.5 km from the day's sights.",
+   "alternatives": [
+    {
+     "name": "Ma",
+     "kind": "restaurant",
+     "km": 2.0,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "high"
+    },
+    {
+     "name": "Brasserie Desbrosses",
+     "kind": "restaurant",
+     "km": 2.3,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "high"
+    },
+    {
+     "name": "Brecht Keller",
+     "kind": "restaurant",
+     "km": 2.5,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "high"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "issue": "long_walk",
+   "detail": "10.2 km straight-line between the day's stops: regroup or add a metro/tram note."
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 15222
+ }
+}

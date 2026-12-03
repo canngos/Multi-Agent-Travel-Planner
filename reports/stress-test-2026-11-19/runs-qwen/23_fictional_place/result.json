@@ -1,0 +1,31 @@
+{
+ "id": "23_fictional_place",
+ "title": "Fictional destination (Hogwarts / Atlantis)",
+ "turns": [
+  {
+   "user": "Plan a 3-day trip to Atlantis for two from Helsinki, 1-3 July 2027, mid budget.",
+   "seconds": 5.2,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I can plan a trip from one city to a real destination city — but \"Atlantis\" isn't one I can look up as a place. Could you tell me which city or resort you mean? (If you're thinking of a fictional place, I'll need a real city name to plan around.)"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 5.182468399987556,
+   "last": 5.182468399987556
+  }
+ },
+ "seconds": 5.2,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}
