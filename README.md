@@ -18,7 +18,7 @@ and decisions.
 
 ![The web UI: ten agents drawn as a transit map, with the research branches working in parallel](docs/images/ui-route-map.jpg)
 
-**Example request:** *"Plan 5 days in Lisbon for two, mid budget, we love history and street food."* About seven to nine
+**Example request:** *"Plan 5 days in Lisbon for two, mid budget, we love history and street food."* About 20
 minutes later you get `output/lisbon-2027-05-10-to-2027-05-14.md` and `.html` with:
 
 - the chosen flights and their alternatives;
@@ -52,7 +52,7 @@ Then pick one of three ways to watch it:
 | ADK web | `DEMO=1 .venv/Scripts/adk web`, then pick `travel_planner` | ADK's chat UI with the full event trace |
 | Web UI | `.venv/Scripts/python scripts/serve.py --demo`, then open http://localhost:8000 (needs Node.js 18+ for the first build) | The animated agent map, inspector, timeline and guide |
 
-In `adk web` and the web UI, type (or click) exactly these eight messages, because the replay only knows the
+In `adk web` and the web UI, type (or click) exactly these seven messages, because the replay only knows the
 recorded conversation (they are listed in `travel_planner/demo_script.py`):
 
 1. `Plan 5 days in Lisbon for two, mid budget, we love history and street food.`
@@ -60,14 +60,14 @@ recorded conversation (they are listed in `travel_planner/demo_script.py`):
 3. `Yes, that's right, go ahead.` (planning starts; the reviewed plan is shown for approval)
 4. `Looks good, please write the guide.`
 5. `Thanks! Which day do we visit Belém, and what does the tower cost?`
-6. `Could we take it a bit slower, with a relaxed pace, and stay somewhere cheaper?`
-7. `Yes, please do that.` (the concierge re-plans: only the stay is researched again)
-8. `Looks good, please write the guide.`
+6. `Could we take it a bit slower, with a relaxed pace, and stay somewhere cheaper?` (the concierge re-plans:
+   only the stay is researched again)
+7. `Looks good, please write the guide.`
 
 Any other message gets `LLM_CACHE_MISS`: the replay has no model to answer it.
 
 In PowerShell, set variables first: `$env:DEMO="1"; .venv\Scripts\adk web`. Add `DEMO_PACE=0.2` to replay the
-model answers at a realistic speed (about 2 minutes for the whole run) instead of instantly.
+model answers at a realistic speed (about 3.5 minutes for the whole conversation) instead of instantly.
 
 ## The web UI
 
@@ -101,7 +101,7 @@ One command starts the planner and the UI together. It builds the UI on first st
 ## Plan your own trip (live)
 
 This is how to run the planner for real on your own computer and ask for any trip: any city, your dates, your
-budget. Setup takes about 15 minutes; each plan then takes 7 to 9 minutes.
+budget. Setup takes about 15 minutes; each plan then takes about 20 minutes.
 
 ### 1. Install
 
@@ -173,14 +173,14 @@ charging, tolls and parking are not estimated (they depend on the car). The plan
 > architecture, art museums and tapas.
 
 Then:
-- Watch the agents work on the map; it takes 7 to 9 minutes.
+- Watch the agents work on the map; it takes about 20 minutes.
 - The reviewed plan appears in the chat. Approve it, or say what to change.
 - The guide opens in the **Guide** tab, and is saved as Markdown and HTML in `output/`, with a calendar file
   (`.ics`, one event per planned item) and a map file (`.geojson`, the planned places in order).
 - Ask follow-up questions in the same chat. They are answered from the guide.
 - To change the plan, say so. The concierge decides which research the change needs: "a cheaper hotel" redoes
   only the stay search, "start the days at 8" or "a slower pace" skips the research and only re-plans the days
-  (research is 1.5 to 2.5 minutes of a plan; the itinerary writer and the review always run again). A new city, new dates, another origin or another group size is a new trip and is
+  (research is only a few minutes of a plan; the itinerary writer and the review, which take most of it, always run again). A new city, new dates, another origin or another group size is a new trip and is
   researched from scratch.
 - **New conversation** starts over.
 
@@ -198,7 +198,7 @@ Without the UI, a scripted trip runs in the terminal: `.venv/Scripts/python scri
   is faster and uses less free-tier quota. Delete `cache/` (but not `cache/demo/`) to fetch everything fresh.
 - **Failures:** a failing source does not stop the plan. Each agent has fallbacks, and the guide's
   "Good to know" section lists what was missing.
-- **Waiting:** a plan takes 7 to 9 minutes (12 to 18 when several plans run at once). The map shows what is
+- **Waiting:** a plan takes about 20 minutes (30 to 45 when several plans run at once). The map shows what is
   happening.
 
 ### Troubleshooting
@@ -339,15 +339,15 @@ Twenty-four function tools, one agent used as a tool, and two MCP servers. Every
 |---|---|
 | At least 3 different agents | 10 LLM agents with distinct roles and prompts in `travel_planner/agents/`, plus a culture researcher the itinerary writer uses as a tool, and 5 workflow agents; `tests/test_agents.py::test_root_agent_tree` checks the tree |
 | Multi-agent orchestration pattern | Delegation (`concierge.py`), sequential, parallel, nested parallel (`teams.py`, `pipeline.py`), loop (`review_loop.py`), agent as tool (`extra_sights.py`) and human in the loop (`approval.py`) |
-| At least one tool call | 24 function tools in `travel_planner/tools/`, `agents/review_checks.py`, `agents/replan.py` and `agents/approval.py`, an agent used as a tool (`agents/extra_sights.py`) and 2 MCP servers (`tools/mcp.py`); the demo makes 51 tool calls |
+| At least one tool call | 24 function tools in `travel_planner/tools/`, `agents/review_checks.py`, `agents/replan.py` and `agents/approval.py`, an agent used as a tool (`agents/extra_sights.py`) and 2 MCP servers (`tools/mcp.py`); the demo makes 76 tool calls |
 | Fully agentic | Agents make the choices between steps too: the concierge decides which research a change needs (`request_replan`) and when you approved the plan (`approve_plan`); the itinerary writer decides when to research more (`extra_sights_researcher`). Code checks facts, refuses unsafe actions with a reason and logs every override; see "Who decides what" and the evaluation below |
 | No code from assignments 2 and 3 | New repository written from scratch (see the git history) |
-| Executable, no errors | 498 offline tests (`pytest`, including an end-to-end replay of the demo that must have no cache miss) and 21 UI tests (`npm test`). Four test trips pass live (PLAN.md, Phase 9), plus a custom trip through `scripts/serve.py` and a trip with no data-source keys (Phase 10b). `scripts/check_setup.py` checks a new machine. The recorded demo replays offline with `scripts/run_trip.py --demo` |
+| Executable, no errors | 508 offline tests (`pytest`, including an end-to-end replay of the demo that must have no cache miss) and 21 UI tests (`npm test`). Four test trips pass live (PLAN.md, Phase 9), plus a custom trip through `scripts/serve.py` and a trip with no data-source keys (Phase 10b). `scripts/check_setup.py` checks a new machine. The recorded demo replays offline with `scripts/run_trip.py --demo` |
 
 ## Tests
 
 ```bash
-.venv/Scripts/python -m pytest            # 498 offline tests, ~10 s: tools on recorded responses, agents, guards, the demo replay
+.venv/Scripts/python -m pytest            # 508 offline tests, ~10 s: tools on recorded responses, agents, guards, the demo replay
 .venv/Scripts/python -m pytest -m live    # hits the real APIs and re-records tests/fixtures/cache
 cd travel-planner-ui && npm test          # UI layout and event reducer, checked against the recorded demo
 ```
@@ -368,58 +368,83 @@ recorded demo end to end in a temporary output folder and fails on any LLM cache
 CRITIC_MODE=code_only RUN_LABEL=code_only .venv/Scripts/python scripts/run_trip.py --trip krakow   # ablation
 ```
 
-The demo column is the recorded Lisbon demo replayed: its times are replay times, and the state is the second
-plan's. The other columns are live runs of 2026-11-25 (Lehmus LLM) with six conversations running at the same
-time, which is why they took 11 to 16 minutes (Tallinn alone took 7); the two "code only" runs ran next to the
-stress test and took 26 minutes. "code only" is the ablation: the
-critic's verdict and findings come from the code check alone, without the LLM critic.
+The demo column is the recorded Lisbon demo replayed (recorded on Qwen3.8-27B, 3 Dec 2026): its times are replay
+times, and the state is the second plan's. The other columns are live runs of 3 Dec 2026 on Qwen3.8-27B, made while
+the 33-conversation stress test and three more trips used the same Lehmus server (up to eleven conversations at
+once), which is why they took 27 to 39 minutes. "code only" is the ablation: the critic's verdict and findings
+come from the code check alone, without the LLM critic.
 
 | Measure | lisbon (demo, 2nd plan) | tallinn | rome | krakow | tallinn (code only) | krakow (code only) |
 |---|---|---|---|---|---|---|
-| Review rounds | 2 | 4 | 4 | 2 | 4 | 4 |
-| Final verdict | APPROVED | APPROVED | APPROVED | APPROVED | REVISE | REVISE |
+| Review rounds | 2 | 3 | 4 | 4 | 4 | 4 |
+| Final verdict | APPROVED | APPROVED | APPROVED | REVISE | REVISE | APPROVED |
 | Critic mode | llm | llm | llm | llm | code_only | code_only |
-| Critic = code verdict (rounds) | 1/2 | 4/4 | 4/4 | 1/2 | 4/4 | 4/4 |
-| Code overrides | r2: critic REVISE -> APPROVED | none | none | r2: critic REVISE -> APPROVED | none | none |
-| Must/should per round | 2/1 → 0/2 | 2/2 → 1/0 → 0/0 → 0/0 | 0/4 → 13/3 → 2/14 → 0/14 | 2/1 → 0/3 | 2/1 → 2/0 → 1/1 → 3/1 | 2/0 → 1/1 → 1/0 → 1/1 |
-| Day-shape findings to decide per round | 0 → 0 | 0 → 0 → 1 → 0 | 11 → 4 → 0 → 0 | 1 → 0 | 1 → 0 → 0 → 0 | 2 → 1 → 1 → 0 |
-| Declined by the critic (with a reason) | 0 | 0 | 4 | 0 | 0 | 0 |
+| Critic = code verdict (rounds) | 1/2 | 3/3 | 4/4 | 4/4 | 4/4 | 4/4 |
+| Code overrides | r2: critic REVISE -> APPROVED | none | none | none | none | none |
+| Must/should per round | 8/5 → 0/8 | 3/3 → 1/0 → 0/0 | 2/5 → 1/4 → 0/4 → 0/5 | 3/1 → 4/1 → 1/1 → 1/1 | 6/1 → 1/3 → 1/0 → 3/5 | 1/1 → 5/1 → 4/1 → 0/1 |
+| Day-shape findings to decide per round | 0 → 0 | 0 → 1 → 0 | 4 → 2 → 2 → 0 | 0 → 1 → 1 → 1 | 1 → 0 → 0 → 0 | 1 → 0 → 1 → 0 |
+| Declined by the critic (with a reason) | 0 | 0 | 2 | 1 | 0 | 0 |
 | Declines refused by code (stock reason) | 0 | 0 | 0 | 0 | 0 | 0 |
-| A decline, as written | - | - | day 2 empty_afternoon: alternatives (Galleria Colonna) are only open on Saturdays,  | - | - | - |
-| Final plan must/should (code check) | 0/2 | 0/0 | 0/14 | 0/3 | 1/1 | 1/1 |
+| A decline, as written | - | - | day 5 empty_afternoon: the only listed alternative is Palatine Hill (1.1 km), but t | day 1 empty_afternoon: St Mary's runs 13:30–18:00 (open Monday 12:00–18:00), so the | - | - |
+| Final plan must/should (code check) | 0/8 | 0/0 | 0/5 | 1/1 | 1/0 | 0/1 |
 | Revisions undone by code | 0 | 0 | 0 | 0 | 1 | 0 |
-| Planned places found in research | 16/16 | 12/12 | 21/21 | 13/13 | 11/11 | 9/9 |
-| Links removed (invented) | 1 | 0 | 2 | 1 | 0 | 0 |
+| Planned places found in research | 17/17 | 12/12 | 30/30 | 14/14 | 10/10 | 13/13 |
+| Links removed (invented) | 1 | 0 | 2 | 2 | 2 | 0 |
 | Budget EUR | 2500.0 | 450.0 | - | 900.0 | 450.0 | 900.0 |
-| Computed total EUR | 1584.0 | 434.8 | 3093.48 | 1091.44 | 466.0 | 901.34 |
+| Computed total EUR | 1687.0 | 430.0 | 7004.5 | 932.72 | 443.4 | 888.04 |
 | Sights researched on demand | 0 | 0 | 0 | 0 | 0 | 0 |
 | Re-plans (agent's scope) | rerun ['stay'] | none | none | none | none | none |
 | Re-plan requests refused | 0 | 0 | 0 | 0 | 0 | 0 |
-| Seconds (whole chat) | 0.6 | 721.4 | 949.9 | 661.8 | 1553.8 | 1549.4 |
-| Seconds saved by reusing research | 0.2 | - | - | - | - | - |
-| Tool calls | 51 | 35 | 40 | 36 | 38 | 39 |
-| Tokens (prompt + output) | 856732 | 606942 | 761860 | 544713 | 607507 | 622509 |
+| Seconds (whole chat) | 0.8 | 1627.5 | 2108.6 | 1990.0 | 2004.3 | 2347.4 |
+| Seconds saved by reusing research | 0.4 | - | - | - | - | - |
+| Tool calls | 76 | 47 | 51 | 65 | 40 | 42 |
+| Tokens (prompt + output) | 1600478 | 847988 | 1203697 | 1526779 | 735184 | 672238 |
 | LLM cache misses | 0 | 0 | 0 | 0 | 0 | 0 |
+
+The logs, state and metrics of these runs are in `reports/live-2026-12-03/` (the guide files there are from the
+code-only runs of Tallinn and Kraków, which ran last; each state file holds its own run's guide).
 
 What the numbers say:
 - **Grounding holds:** every planned place in every run is in the research, and code removed the few links the
-  model invented (0 to 2 per run). The three runs with the LLM critic end with no must-fix problem left.
-- **Who decides the verdict:** code overrode the critic twice (the demo and Kraków), both times to approve in round 2
-  when the critic asked for another round but no must-fix problem was left. It never had to turn an approval into
-  REVISE.
-- **Day shape is the critic's call:** in Rome the check gave the critic 11 day-shape findings to decide; it fixed
-  most and declined 4 with a reason about this trip (for example a sight that is only open on Saturdays), and code
-  refused none. Rome still ended with thin days (14 should-fix points, see Limitations).
-- **Research on demand:** the itinerary writer did not call `extra_sights_researcher` in these runs, even in Rome,
-  where days 4 to 7 have one sight each. The tool works (tests cover it) but the model rarely chooses it.
+  model invented (0 to 2 per run).
+- **Must-fix problems:** Tallinn and Rome end with none. Kraków ends €32.72 over its €900 budget: the critic told
+  the writer to count three churches as free visits, which code does not allow (ticket prices never change), and
+  the writer never dropped a paid sight instead. The guide lists the overrun under "Still to check".
+- **Who decides the verdict:** in the live runs the critic agreed with the code verdict in every round. In the demo
+  code overrode it once, to approve in round 2 when the critic asked for another round but no must-fix problem was
+  left. Code never had to turn an approval into REVISE.
+- **Day shape is the critic's call:** in Rome the check gave the critic 4 day-shape findings to decide; it fixed
+  most and declined 2 with a reason about this trip (the only nearby alternative did not fit), and code refused
+  none. Every Rome day before the departure day has two to four sights.
+- **Research on demand:** the itinerary writer did not call `extra_sights_researcher` in these runs. The tool works
+  (tests cover it) but the model rarely chooses it.
 - **Change router:** in the demo the concierge scoped "a relaxed pace and a cheaper stay" to `rerun: ["stay"]`, so
   only the stay research ran again; the itinerary writer and the review run again on every re-plan.
-- **Ablation:** with `CRITIC_MODE=code_only` both plans used all four rounds and ended with a must-fix problem: a
-  small budget overrun (€16 in Tallinn, €1.34 in Kraków) that removing one paid sight would have fixed. With the LLM
-  critic the same trips were approved within budget. The code check lists the problems; the critic's written advice
-  is what gets the writer to fix them.
+- **Ablation:** with `CRITIC_MODE=code_only` Tallinn used all four rounds and ended with a must-fix problem (a
+  castle visit at closing time; code undid one revision that made the plan worse), while the LLM critic got the
+  same trip approved in three rounds. Kraków went the other way: code only approved it in round 4 at €888, while the
+  LLM critic's advice about free church visits kept it over budget. The code check lists the problems; the
+  critic's advice usually helps the writer fix them, but advice that goes against a code rule does not.
 - **Variance:** the same script can take another turn live. In a live Lisbon run the concierge asked for a nightly
   price cap before re-planning, which the scripted replies never gave, so no re-plan happened.
+
+**Compared with GPT OSS 120B.** The project was built on GPT OSS 120B, which the university retired in December
+2026; the same trips and the stress test were run again on Qwen3.8-27B. Grounding and the code checks held on both
+models: in the 33-conversation stress test every full plan was grounded, had the right number of days and all four
+files, and Qwen handled all ten conversations that should not lead to a plan (GPT OSS 9 of 10; Qwen asks which
+"Springfield" is meant). But Qwen's itinerary writer fixed fewer problems in four rounds: 8 of 22 stress plans kept
+a must-fix problem (GPT OSS 2 of 23), and for Monaco it searched the wrong airports and found no flights. Details:
+`reports/stress-test-2026-11-19/QWEN.md`. Qwen used more tool calls (47 to 65 against 35 to 40) and 1.4 to 2.8 times the tokens, and its plans were
+fuller: Rome has no thin days now, where GPT OSS left one sight on each of days 4 to 7. It was also slower: 19 minutes
+for Tallinn alone (GPT OSS: 7), and 27 to 39 minutes per conversation with up to eleven running at once (GPT OSS:
+11 to 16 with six at once). For "high budget
+without a limit" it chose a much dearer hotel (Rome €7,004 against €3,093). Two Qwen habits needed code changes:
+it wrote its own trip summary and then asked to confirm it again (the confirmation step now accepts a summary the
+user already answered), and once it wrapped a research answer inside one of its own fields (code now unwraps it).
+The stress test also found a code bug that GPT OSS never triggered: a transport "option" with no arrival time looked
+like the best one (code now ignores such options).
+It also acts on a clear change request at once instead of asking first, so the demo has seven messages instead of
+eight.
 
 ## Project layout
 
@@ -441,16 +466,23 @@ docs/                     DEMO.md (presentation script) and screenshots
 
 ## Limitations
 
-- **Speed:** a live run takes about 7 minutes on its own and 9 to 16 minutes when six run at once (25 Nov 2026);
-  the model's answers are the bottleneck, and each team waits for its slowest searcher.
+- **Speed:** on Qwen3.8-27B a live run took 19 minutes on its own (Tallinn, four review rounds) and 27 to 47 minutes
+  when up to eleven ran at once (3 Dec 2026); on GPT OSS 120B it was about 7 and 9 to 16. The review loop is most
+  of it (about 12 of the 19 minutes): the writer and the critic re-read the whole plan and research every round.
   A change to a finished plan is faster when the concierge reuses research, but only as fast as the slowest
   branch it reruns.
-- **Thin days:** long trips can get thin days (the live Rome run: one sight on each of days 4 to 7). The itinerary
+- **Thin days:** long trips can get thin days (the live Rome run on GPT OSS: one sight on each of days 4 to 7). The itinerary
   writer can research an area on demand (at most twice per review round), but in the live runs it did not choose
   to; thin days are should-fix points, so they do not block approval. A 21-day trip (Porto, stress test) ended
-  with five days without a sight.
-- **Ambiguous places:** the concierge shows the place it found and asks for confirmation, but it does not always
-  ask which one is meant: "Springfield" became Springfield, Illinois (stress test, 25 Nov 2026).
+  with six days without a sight (five on GPT OSS).
+- **Ambiguous places:** the concierge shows the place it found and asks for confirmation. On Qwen it asked which
+  "Springfield" was meant; on GPT OSS it took Springfield, Illinois without asking.
+- **Cities without an airport:** nothing tells the flight searcher which airport serves such a city. For Monaco
+  Qwen searched Orlando (MCO, rejected by code as far away) and the Monaco heliport instead of Nice, found no
+  flights, and planned a 53-hour bus (stress test, 3 Dec 2026).
+- **Fixing every point:** on Qwen the itinerary writer often leaves a must-fix problem after four rounds (8 of 22
+  stress plans: a sight before opening time, a restaurant on its closed day, a small budget overrun). The guide
+  lists each one under "Still to check".
 - **Change scope is the concierge's judgement:** code refuses unsafe scopes (a new city, dates, origin or group;
   a new "no flights" without transport), but a scope that is too narrow for a matter of taste (e.g. new interests
   without culture) is not caught.

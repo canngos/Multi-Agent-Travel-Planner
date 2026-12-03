@@ -72,7 +72,7 @@ def main() -> None:
     args = parse_args()
     if args.demo:
         os.environ["DEMO"] = "1"  # before importing the package: config reads it at import time
-        os.environ.setdefault("DEMO_PACE", "0.2")  # watchable speed, about 2 minutes for the whole run
+        os.environ.setdefault("DEMO_PACE", "0.2")  # watchable speed, about 3.5 minutes for the whole conversation
     if args.rebuild_ui or not (DIST / "index.html").exists():
         build_ui()
 
