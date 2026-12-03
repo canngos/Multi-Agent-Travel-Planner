@@ -1,0 +1,199 @@
+{
+ "agents": {
+  "concierge": {
+   "tool_calls": 5,
+   "prompt_tokens": 46252,
+   "output_tokens": 784,
+   "llm_calls": 7,
+   "first_s": 10.1,
+   "last_s": 2108.6
+  },
+  "planning_pipeline": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 56.4,
+   "last_s": 1910.5
+  },
+  "food_agent": {
+   "tool_calls": 8,
+   "prompt_tokens": 77250,
+   "output_tokens": 2945,
+   "llm_calls": 7,
+   "first_s": 69.6,
+   "last_s": 585.4
+  },
+  "culture_agent": {
+   "tool_calls": 10,
+   "prompt_tokens": 154012,
+   "output_tokens": 5259,
+   "llm_calls": 8,
+   "first_s": 90.5,
+   "last_s": 763.1
+  },
+  "flight_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 27410,
+   "output_tokens": 2473,
+   "llm_calls": 3,
+   "first_s": 90.5,
+   "last_s": 455.8
+  },
+  "airbnb_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 18126,
+   "output_tokens": 2449,
+   "llm_calls": 3,
+   "first_s": 91.8,
+   "last_s": 444.0
+  },
+  "ground_searcher": {
+   "tool_calls": 3,
+   "prompt_tokens": 18203,
+   "output_tokens": 2616,
+   "llm_calls": 4,
+   "first_s": 101.8,
+   "last_s": 506.1
+  },
+  "hotel_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 17213,
+   "output_tokens": 2290,
+   "llm_calls": 3,
+   "first_s": 104.5,
+   "last_s": 409.7
+  },
+  "stay_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 444.0,
+   "last_s": 444.0
+  },
+  "transport_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 506.1,
+   "last_s": 506.1
+  },
+  "review_loop": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 763.3,
+   "last_s": 763.3
+  },
+  "itinerary_writer": {
+   "tool_calls": 7,
+   "prompt_tokens": 325509,
+   "output_tokens": 28830,
+   "llm_calls": 11,
+   "first_s": 763.3,
+   "last_s": 1884.0
+  },
+  "plan_critic": {
+   "tool_calls": 9,
+   "prompt_tokens": 328781,
+   "output_tokens": 5770,
+   "llm_calls": 12,
+   "first_s": 1122.9,
+   "last_s": 1910.5
+  },
+  "guide_writer": {
+   "tool_calls": 3,
+   "prompt_tokens": 129827,
+   "output_tokens": 7698,
+   "llm_calls": 4,
+   "first_s": 2077.2,
+   "last_s": 2105.1
+  }
+ },
+ "turns": [
+  {
+   "turn": 0,
+   "message": "Plan a week in Rome for two adults, high budget: ancient history, art and great restaurants.",
+   "seconds": 10.2,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 1,
+   "message": "Flying from Helsinki, 3-9 June 2027. No fixed total budget.",
+   "seconds": 23.0,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 2,
+   "message": "Correct, go ahead.",
+   "seconds": 1877.3,
+   "agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "flight_searcher",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic",
+    "planning_pipeline",
+    "review_loop",
+    "stay_team",
+    "transport_team"
+   ],
+   "llm_agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "flight_searcher",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic"
+   ]
+  },
+  {
+   "turn": 3,
+   "message": "Looks good, please write the guide.",
+   "seconds": 194.6,
+   "agents": [
+    "concierge",
+    "guide_writer"
+   ],
+   "llm_agents": [
+    "concierge",
+    "guide_writer"
+   ]
+  },
+  {
+   "turn": 4,
+   "message": "On which day do we see the Colosseum?",
+   "seconds": 3.4,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  }
+ ],
+ "seconds": 2108.6,
+ "tool_calls": 51,
+ "demo": false,
+ "llm_cache_misses": 0
+}

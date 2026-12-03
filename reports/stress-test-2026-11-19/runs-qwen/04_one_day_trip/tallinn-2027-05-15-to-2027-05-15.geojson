@@ -1,0 +1,100 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.73911,
+     59.43697
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "13:45",
+    "kind": "sight",
+    "name": "St. Mary's Cathedral (Toomkirik)",
+    "url": "http://toomkirik.ee"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.73931,
+     59.43572
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Alexander Nevsky Cathedral",
+    "url": "https://nevskysobor.ee/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741266,
+     59.434701
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Kiek in de Kök",
+    "url": "https://linnamuuseum.ee/kiek-de-kok/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74285,
+     59.4372
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "15:45",
+    "kind": "restaurant",
+    "name": "Aed",
+    "url": "http://www.vonkrahl.ee/en/von-krahli-aed/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74532,
+     59.43699
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Town Hall (Tallinna Raekoda)",
+    "url": "http://raekoda.tallinn.ee/town-hall"
+   }
+  }
+ ]
+}

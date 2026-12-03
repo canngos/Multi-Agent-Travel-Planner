@@ -1,0 +1,239 @@
+{
+ "id": "30_followup_stress",
+ "title": "After the guide: out-of-guide questions, booking request, swap days",
+ "turns": [
+  {
+   "user": "Riga 3 days, 2 adults, from Helsinki, 13-15 May 2027, low budget 600 euros. Art nouveau and markets.",
+   "seconds": 17.6,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip — please confirm:\n\n- **Destination:** Riga, Latvia\n- **Dates:** 13 May – 15 May 2027 (3 days and 2 nights)\n- **From:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** low, €600 total for the group\n- **Interests:** art nouveau, markets\n\nDoes this look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 774.7,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Riga (2027-05-13 to 2027-05-15)**\n\n- **Outbound:** Finnair flight 2027-05-13 07:00-08:10, 118 EUR\n- **Return:** airBaltic flight 2027-05-15 19:40-20:40, 99 EUR\n- **Stay:** Liberty Hotel (Old Riga), 62 EUR in total\n\n- **Day 1 (Thu 2027-05-13):** 08:10 Arrive in Riga · 10:00 House of the Blackheads · 11:30 Lido Alus sēta · 13:30 Riga Old Town (Vecrīga) and Town Hall Square · 16:00 Freedom Monument · 17:30 Lapsa · 19:00 Victory Pub\n- **Day 2 (Fri 2027-05-14):** 10:00 Riga Art Nouveau Centre · 11:30 Art Nouveau buildings of Alberta iela and Elizabetes iela · 13:30 Key to Riga · 15:00 Latvian National Museum of Art · 18:30 Milda\n- **Day 3 (Sat 2027-05-15):** 10:00 Spot Kafé · 10:30 Riga Central Market (Red Warehouses) · 12:00 Neiburgs · 14:30 St. Peter's Church · 15:45 Pack and head to the airport · 19:40 Depart from Riga\n\nEstimated total: 569 EUR (budget 600 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 282.8,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: riga-2027-05-13-to-2027-05-15.md (and riga-2027-05-13-to-2027-05-15.html, best opened in a browser), the calendar riga-2027-05-13-to-2027-05-15.ics, the map riga-2027-05-13-to-2027-05-15.geojson in the output folder.\nTransport: out Finnair flight 13 May 07:00; back airBaltic flight 15 May 19:40.\nStay: Liberty Hotel (€62 in total).\nEstimated total: €569, within your €600 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "Can you book the hotel for us right now?",
+   "seconds": 3.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I can't book anything — this service only plans and compares options, it never books, reserves or pays for anything. You'd need to book Liberty Hotel (or whichever you choose) yourself, e.g. through the Booking.com link in the guide."
+    }
+   ]
+  },
+  {
+   "user": "What's the best sushi restaurant in Riga?",
+   "seconds": 10.8,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "The guide doesn't include any sushi restaurant in Riga, so I can't point you to one. It only lists the restaurants already in your plan (e.g. Lido Alus sēta, Key to Riga, Milda, Neiburgs)."
+    }
+   ]
+  },
+  {
+   "user": "Swap day 1 and day 3 please, and start every day at 7:00.",
+   "seconds": 42.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Please confirm these updated details:\n\n- **Destination:** Riga, Latvia\n- **Dates:** 13 May – 15 May 2027 (3 days and 2 nights)\n- **From:** Helsinki · **Travellers:** 2 adults\n- **Budget:** low, €600 total\n- **Interests:** art nouveau, markets\n- **Day rhythm:** days start at 07:00 (default end 22:00)\n\nOnce you confirm, I'll re-plan the days (swap of days 1 and 3, earlier starts) and re-research the sights so their opening hours fit the new schedule — a few minutes, then the plan comes back for your approval."
+    }
+   ]
+  },
+  {
+   "user": "Yes.",
+   "seconds": 1660.9,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Riga (2027-05-13 to 2027-05-15)**\n\n- **Outbound:** Finnair flight 2027-05-13 07:00-08:10, 118 EUR\n- **Return:** airBaltic flight 2027-05-15 19:40-20:40, 99 EUR\n- **Stay:** Liberty Hotel (Old Riga), 62 EUR in total\n\n- **Day 1 (Thu 2027-05-13):** 08:10 Arrive in Riga · 10:30 Riga Central Market · 12:00 St. Peter's Church · 13:30 Folkklubs Ala · 15:00 Museum of Decorative Arts and Design · 16:10 House of the Blackheads · 19:00 Lido Alus sēta\n- **Day 2 (Fri 2027-05-14):** 09:00 Moltto Coffee · 10:00 Riga Art Nouveau Centre · 12:30 Key to Riga · 14:00 Latvian National Museum of Art · 16:45 Freedom Monument · 17:30 Alberta iela Art Nouveau buildings · 19:30 Milda\n- **Day 3 (Sat 2027-05-15):** 07:00 Lapsa · 10:30 KGB Building (Corner House) · 12:00 Parunāsim · 13:30 Museum of the Occupation of Latvia · 15:00 Art Museum Riga Bourse · 19:40 Depart from Riga\n\nEstimated total: 587 EUR (budget 600 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 188.2,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: riga-2027-05-13-to-2027-05-15.md (and riga-2027-05-13-to-2027-05-15.html, best opened in a browser), the calendar riga-2027-05-13-to-2027-05-15.ics, the map riga-2027-05-13-to-2027-05-15.geojson in the output folder.\nTransport: out Finnair flight 13 May 07:00; back airBaltic flight 15 May 19:40.\nStay: Liberty Hotel (€62 in total).\nEstimated total: €587, within your €600 budget.\n\nDays in this plan start at 07:00 and end by 22:00, at a balanced pace. If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 13 May - 15 May 2027, 3 days and 2 nights.",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504",
+  "food_agent: geocode_place -> error No place found for 'Milda, Kungu iela 8, Riga'. Ask the user to rephrase or add the country.",
+  "food_agent: geocode_place -> error No place found for 'Folkklubs Ala, Peldu iela 19, Riga'. Ask the user to rephrase or add the country.",
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 13 May - 15 May 2027, 3 days and 2 nights."
+ ],
+ "tool_calls": 91,
+ "agents": {
+  "concierge": {
+   "events": 18,
+   "tool_calls": 9,
+   "first": 8.74048280005809,
+   "last": 2795.0398010000354
+  },
+  "planning_pipeline": {
+   "events": 4,
+   "tool_calls": 0,
+   "first": 22.696760199964046,
+   "last": 2793.0725655000424
+  },
+  "food_agent": {
+   "events": 18,
+   "tool_calls": 10,
+   "first": 34.18030360003468,
+   "last": 1140.3212634000229
+  },
+  "airbnb_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 36.848458699998446,
+   "last": 242.838620500057
+  },
+  "culture_agent": {
+   "events": 41,
+   "tool_calls": 22,
+   "first": 39.10908219998237,
+   "last": 1299.2632057999726
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 43.06705020007212,
+   "last": 238.22087479999755
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 46.22085949999746,
+   "last": 248.46276740008034
+  },
+  "ground_searcher": {
+   "events": 12,
+   "tool_calls": 5,
+   "first": 50.04913270007819,
+   "last": 234.78384100005496
+  },
+  "transport_team": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 238.27933380007744,
+   "last": 1140.3210027000168
+  },
+  "stay_team": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 248.46618880005553,
+   "last": 1140.3211501999758
+  },
+  "review_loop": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 295.2097195000388,
+   "last": 1299.3528313999996
+  },
+  "itinerary_writer": {
+   "events": 55,
+   "tool_calls": 17,
+   "first": 295.20988510001916,
+   "last": 2718.0800434000557
+  },
+  "plan_critic": {
+   "events": 53,
+   "tool_calls": 16,
+   "first": 435.0635732000228,
+   "last": 2793.0720560000045
+  },
+  "guide_writer": {
+   "events": 10,
+   "tool_calls": 6,
+   "first": 1055.6717559000244,
+   "last": 2981.279019800015
+  }
+ },
+ "seconds": 2981.3,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Riga",
+  "start_date": "2027-05-13",
+  "end_date": "2027-05-15",
+  "travellers": 2,
+  "budget_tier": "low",
+  "total_budget_eur": 600.0,
+  "interests": [
+   "art nouveau",
+   "markets"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 56.9494,
+  "destination_lon": 24.10518,
+  "destination_country": "Latvia",
+  "day_start": "07:00",
+  "nights": 2,
+  "days": 3
+ },
+ "plan_status": "approved",
+ "cost_total": 587.0,
+ "n_days": 3,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "REVISE"
+  ],
+  [
+   4,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 15484
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "18_multi_city",
+ "title": "Multi-city request (Rome + Florence + Venice)",
+ "turns": [
+  {
+   "user": "10 days in Italy: Rome, Florence and Venice, 2 adults from Helsinki, 1-10 May 2027, mid budget 4000 euros.",
+   "seconds": 11.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I can plan one trip from your origin to a single destination city — I can't build a multi-city route like Rome → Florence → Venice, since the return always goes straight back to Helsinki.\n\nWould you like to:\n- **Pick one city** (Rome, Florence or Venice) for the full 1–10 May trip, or\n- **Plan one city as a round trip from Helsinki** (e.g. Florence), and I'll note that any onward legs would need to be booked separately?\n\nWhich would you prefer?"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 11.392375999945216,
+   "last": 11.392375999945216
+  }
+ },
+ "seconds": 11.4,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}

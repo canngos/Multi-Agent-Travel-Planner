@@ -109,7 +109,7 @@ async def check_services() -> None:
         for name, url, loss in services:
             try:
                 code = await asyncio.wait_for(status_of(url), timeout=15)
-                good = code < 400
+                good = code < 400 or code == 405  # 405: the server is up but wants POST (Kiwi's MCP endpoint)
                 blocked = " (blocked: set CONTACT_EMAIL in .env; Wikimedia and Nominatim refuse clients without one)"                     if code in (403, 429) and not os.environ.get("CONTACT_EMAIL") else ""
                 row(OK if good else WARN, name, f"reachable (HTTP {code})" if good else f"HTTP {code}{blocked}: {loss}")
             except (httpx.HTTPError, asyncio.TimeoutError) as exc:

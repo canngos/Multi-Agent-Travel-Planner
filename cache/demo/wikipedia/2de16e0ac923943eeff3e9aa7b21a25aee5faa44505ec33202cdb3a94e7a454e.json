@@ -1,0 +1,41 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "titles": "São Bento Palace, Lisbon",
+   "redirects": 1,
+   "format": "json",
+   "formatversion": 2,
+   "prop": "extracts|coordinates|description|info|pageprops",
+   "exintro": 1,
+   "explaintext": 1,
+   "inprop": "url",
+   "ppprop": "disambiguation"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306652.480662,
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "ns": 0,
+     "title": "São Bento Palace, Lisbon",
+     "missing": true,
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "fullurl": "https://en.wikipedia.org/wiki/S%C3%A3o_Bento_Palace,_Lisbon",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=S%C3%A3o_Bento_Palace,_Lisbon&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/S%C3%A3o_Bento_Palace,_Lisbon"
+    }
+   ]
+  }
+ }
+}

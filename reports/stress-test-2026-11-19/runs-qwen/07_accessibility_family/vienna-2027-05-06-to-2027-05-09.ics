@@ -1,0 +1,257 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Vienna
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-1@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T082500
+DTEND:20270506T092500
+SUMMARY:Arrive in Vienna
+DESCRIPTION:Day 1. Flight with airBaltic\; see Getting there and back. http
+ s://kiwi.com/u/umkx3f5swx
+URL:https://kiwi.com/u/umkx3f5swx
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-2@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T110000
+DTEND:20270506T123000
+SUMMARY:Burggarten
+DESCRIPTION:Day 1. Flat\, stroller-friendly park by the Hofburg\; the toddl
+ er can burn energy on the lawn while you rest after the flight. https://en
+ .wikipedia.org/wiki/Burggarten
+GEO:48.204384;16.365952
+URL:https://en.wikipedia.org/wiki/Burggarten
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-3@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T123000
+DTEND:20270506T140000
+SUMMARY:Schmetterlinghaus (Butterfly House\, Palm House)
+DESCRIPTION:Day 1. Live butterflies in a step-free glass house next to the 
+ park — the highlight for a 2-year-old. http://www.schmetterlinghaus.at/e
+ n/
+GEO:48.205460;16.366446
+URL:http://www.schmetterlinghaus.at/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-4@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T143000
+DTEND:20270506T153000
+SUMMARY:Palmenhaus
+DESCRIPTION:Day 1. Imperial palm-house restaurant across the path — order
+  a big Wiener Schnitzel to share plus a plate of Kaiserschmarrn for the ch
+ ild. http://www.palmenhaus.at/
+GEO:48.205095;16.366645
+URL:http://www.palmenhaus.at/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-5@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T163000
+DTEND:20270506T173000
+SUMMARY:Volksgarten
+DESCRIPTION:Day 1. Small flat statue-lined garden on the Hofburg side\; eas
+ y 30-minute stroll and bench break. https://en.wikipedia.org/wiki/Volksgar
+ ten\,_Vienna
+GEO:48.208035;16.361786
+URL:https://en.wikipedia.org/wiki/Volksgarten,_Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-6@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T173000
+DTEND:20270506T190000
+SUMMARY:Prunksaal (State Hall\, Austrian National Library)
+DESCRIPTION:Day 1. Baroque state reading hall\; open on Thursday 10:00-21:0
+ 0\, so the evening visit fits (elevator access\, no stairs to the hall). h
+ ttps://www.onb.ac.at/en/museums/state-hall/
+GEO:48.206164;16.366780
+URL:https://www.onb.ac.at/en/museums/state-hall/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-7@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270506T193000
+DTEND:20270506T203000
+SUMMARY:Reinthaler Gasthaus
+DESCRIPTION:Day 1. Traditional Beisl with daily specials (usually a vegetar
+ ian option too) — relaxed evening after a travel day. https://en.wikivoy
+ age.org/wiki/Vienna/Innere_Stadt
+GEO:48.205553;16.369108
+URL:https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-8@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T093000
+DTEND:20270507T100000
+SUMMARY:Aida
+DESCRIPTION:Day 2. Viennese coffeehouse chain whose menu charts each coffee
+ 's ingredients — a gentle\, step-free Kaffeehaus start (Melange for the 
+ adults\, warm drink for the child). http://www.aida.at/
+URL:http://www.aida.at/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-9@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T100000
+DTEND:20270507T113000
+SUMMARY:Mozarthaus Vienna (Figaro House)
+DESCRIPTION:Day 2. Mozart's 1784-87 home on the same street as the café\; 
+ short\, stroller-friendly interior tour that a toddler can follow. http://
+ www.mozarthausvienna.at/en/VISIT/Opening-hours-prices
+GEO:48.208208;16.374951
+URL:http://www.mozarthausvienna.at/en/VISIT/Opening-hours-prices
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-10@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T120000
+DTEND:20270507T133000
+SUMMARY:Haus der Musik (House of Music)
+DESCRIPTION:Day 2. Interactive sound museum (Vienna Philharmonic heritage) 
+ in the former Archduke Charles palace — open until 22:00 on drizzly days
+  and made for families\; the 2-year-old is free under 3. https://www.hdm.a
+ t/en/visit
+GEO:48.203792;16.373155
+URL:https://www.hdm.at/en/visit
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-11@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T143000
+DTEND:20270507T153000
+SUMMARY:Inigo
+DESCRIPTION:Day 2. Modern kitchen on the Mozartstraße line with mains arou
+ nd €10 and strong vegetarian options — easy lunch for all three. http:
+ //inigo.at/restaurant/
+GEO:48.208693;16.376916
+URL:http://inigo.at/restaurant/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-12@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T160000
+DTEND:20270507T173000
+SUMMARY:Stadtpark (City Park)
+DESCRIPTION:Day 2. Flat Ringstraße park with statues of Strauss II\, Schub
+ ert and Bruckner — the music/park crossover\; check whether a Kursalon w
+ altz concert is on for the child to sit through one waltz. https://en.wiki
+ pedia.org/wiki/Stadtpark\,_Vienna
+GEO:48.204769;16.379677
+URL:https://en.wikipedia.org/wiki/Stadtpark,_Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-13@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270507T193000
+DTEND:20270507T203000
+SUMMARY:Brezl-Gwölb
+DESCRIPTION:Day 2. 17th-century cellar restaurant that plays classical musi
+ c while you eat — dinner with a soundtrack for the music interest (verif
+ y the entry is step-free before booking). http://www.brezl.at
+GEO:48.211837;16.368674
+URL:http://www.brezl.at
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-14@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270508T093000
+DTEND:20270508T101500
+SUMMARY:Oberlaa
+DESCRIPTION:Day 3. Viennese coffeehouse chain with a bakery and soup/mains 
+ menu — Melange (€3.70) and a slice of Torte (€3.50) as a proper Kaff
+ eehaus breakfast on the way in. http://www.oberlaa-wien.at/
+URL:http://www.oberlaa-wien.at/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-15@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270508T103000
+DTEND:20270508T120000
+SUMMARY:Belvedere (Upper Belvedere\, Austrian Gallery)
+DESCRIPTION:Day 3. Klimt's 'The Kiss' and the tiered Baroque garden with fo
+ untains\; timed-entry tickets online\, the 2-year-old is free\, stroller-f
+ riendly ramps on the axis. https://belvederetickets.com
+GEO:48.194167;16.380278
+URL:https://belvederetickets.com
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-16@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270508T140000
+DTEND:20270508T143000
+SUMMARY:Figlmüller
+DESCRIPTION:Day 3. Famous mid-tier Wiener Schnitzel restaurant (1.7 km\, op
+ en daily 11:00-21:30) — order the huge schnitzel with potato salad to sh
+ are plus a plate for the child\, then walk the 10 minutes to the Museum of
+  Fine Arts. https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt
+GEO:48.209199;16.374494
+URL:https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-17@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270508T143000
+DTEND:20270508T160000
+SUMMARY:Kunsthistorisches Museum (Museum of Fine Arts)
+DESCRIPTION:Day 3. One of the world's great art museums (Raphael\, Titian\,
+  Bosch\, Egyptian and Greco-Roman collections)\; open Saturdays 10:00-18:0
+ 0\, so a ~2.5-hour visit after lunch fits — the 2-year-old is free\, and
+  it adds the second sight to the day. https://en.wikipedia.org/wiki/Kunsth
+ istorisches_Museum
+GEO:48.203790;16.361796
+URL:https://en.wikipedia.org/wiki/Kunsthistorisches_Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-18@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270508T193000
+DTEND:20270508T203000
+SUMMARY:Plachutta
+DESCRIPTION:Day 3. The splurge dinner: Tafelspitz — boiled beef served in
+  its clear broth in a copper pan\, Vienna's signature dish (mains €18-36
+ \; book ahead and confirm step-free seating). https://www.plachutta-wollze
+ ile.at/
+GEO:48.207607;16.378724
+URL:https://www.plachutta-wollzeile.at/
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-19@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270509T093000
+DTEND:20270509T110000
+SUMMARY:Schönbrunn Palace & Gardens
+DESCRIPTION:Day 4. UNESCO Habsburg summer palace and its huge flat baroque 
+ gardens and great parterre — plenty of room for the stroller\; enter by 
+ 09:30 to beat the midday crowds\, then a café break inside the palace (th
+ e 2-year-old is free). https://www.schoenbrunn.at/en/tickets-and-prices/al
+ l-tickets-tours
+GEO:48.184516;16.311865
+URL:https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-20@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270509T130000
+DTEND:20270509T140000
+SUMMARY:Lunch near Schönbrunn / back towards the centre
+DESCRIPTION:Day 4. No unused nearby restaurant in the data\, so a simple ca
+ fé/bakery lunch before heading back (also leaves time to repack).
+END:VEVENT
+BEGIN:VEVENT
+UID:vienna-2027-05-06-to-2027-05-09-21@trip-planner
+DTSTAMP:20261203T173350Z
+DTSTART:20270509T201500
+DTEND:20270509T211500
+SUMMARY:Depart from Vienna
+DESCRIPTION:Day 4. Flight with airBaltic\; see Getting there and back. http
+ s://kiwi.com/u/mu6djhwm76
+URL:https://kiwi.com/u/mu6djhwm76
+END:VEVENT
+END:VCALENDAR

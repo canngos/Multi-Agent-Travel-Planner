@@ -4,11 +4,13 @@ Each fixture is a run's session state (guide text and local paths removed). The 
 the run ended with: every check added after the test must find the problem the report describes."""
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
 from travel_planner.agents.output import extract_json, was_repaired
 from travel_planner.agents.review_checks import check_plan
+from travel_planner.agents.summaries import summarize_transport
 
 FIXTURES = Path(__file__).parent / "fixtures" / "stress"
 
@@ -95,6 +97,20 @@ def test_recommended_option_prefers_the_day_keeping_flight():
     assert best["depart"].endswith("18:55")
 
 
+def test_an_option_without_an_arrival_time_is_never_recommended():
+    # a live Qwen Tokyo run: the ground searcher wrote an "option" it called impractical (no arrival, 0 minutes),
+    # and the code check told the writer for four rounds to swap the flight for it
+    from travel_planner.agents.review_checks import recommended_option, usable_options
+    brief = {"start_date": "2027-04-05", "end_date": "2027-04-11", "travellers": 2, "budget_tier": "high"}
+    flight = {"mode": "flight", "operator": "Finnair", "depart": "2027-04-05T15:55", "arrive": "2027-04-06T10:40",
+              "duration_min": 825, "price_eur": 1075.0}
+    rail = {"mode": "train", "operator": "Russian Railways (Trans-Siberian) + ferry", "depart": "2027-04-05T07:00",
+            "arrive": None, "duration_min": 0, "price_eur": 416.0}
+    summary = {"outbound": [rail, flight]}
+    assert usable_options(summary, "outbound", brief) == [flight]
+    assert recommended_option(summary, "outbound", brief) is flight
+
+
 def test_unknown_fares_are_not_counted_silently():
     from travel_planner.agents.guide_writer import render_cost, travel_warnings
     from travel_planner.agents.review_checks import plan_cost
@@ -103,6 +119,7 @@ def test_unknown_fares_are_not_counted_silently():
     cost = plan_cost(plan, state["trip_brief"])
     assert cost["incomplete"] and "Not included (price unknown)" in render_cost(cost)
     aland = state_of("15")
+    summarize_transport(SimpleNamespace(state=aland))  # recorded before the summaries were code; that run had dropped the unpriced ferries
     assert any("no known fare" in n for n in travel_warnings(extract_json(aland["itinerary"]), aland))
 
 
@@ -161,7 +178,7 @@ def test_long_trips_get_more_research_calls():
 
 
 def test_items_too_late_to_leave_are_dropped_after_the_last_round():
-    from travel_planner.agents.itinerary_reviser import drop_too_late_to_leave
+    from travel_planner.agents.review_loop import drop_too_late_to_leave
     state = state_of("24")
     state["review_round"] = 3
     drop_too_late_to_leave(state)

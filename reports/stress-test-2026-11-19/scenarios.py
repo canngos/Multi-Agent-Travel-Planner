@@ -115,3 +115,21 @@ SCENARIOS["05b_tokyo"] = {"title": "Tokyo 7 days (answering the province questio
 SCENARIOS["25b_ambiguous_date"] = {"title": "Ambiguous 03/04/2027 date, continue after USD question", "turns": [
     "Paris 03/04/2027 to 06/04/2027, 2 adults from Helsinki, budget $2500. Art and croissants.",
     "Yes, convert it to euros.", C, A]}
+
+# Three trips the system had not seen, for the final live check (not part of the stress set; runall.py skips them
+# unless named). First run 2026-11-24/25; rebuilt here from the recorded details on 2026-12-03.
+NEW_TRIPS = {
+    "n1_amsterdam_family": {"title": "Family with kids aged 8 and 11, Amsterdam 4 days", "turns": [
+        "A family trip to Amsterdam: two adults and two kids aged 8 and 11, flying from Helsinki, 14-17 July 2027. "
+        "Mid budget, about 2200 euros in total. Kid-friendly museums and cycling.",
+        C, A, "What can we do if it rains?"]},
+    "n2_seville_vegetarian_solo": {"title": "Solo vegetarian, Seville 5 days from Stockholm", "turns": [
+        "5 days in Seville for me alone, 6-10 October 2027, from Stockholm. I'm vegetarian. Budget about 1200 euros. "
+        "Flamenco, architecture and tapas.",
+        C, A, "Which restaurants in the plan are vegetarian-friendly?"]},
+    "n3_riga_overland": {"title": "Two friends, Riga 3 days by bus from Tallinn, no flights", "turns": [
+        "3 days in Riga for two friends, 21-23 May 2027, from Tallinn. We go by bus, no flights. "
+        "500 euros in total. Art nouveau, markets and nightlife.",
+        C, A, "How long is the bus ride and how much does it cost?"]},
+}
+SCENARIOS.update(NEW_TRIPS)

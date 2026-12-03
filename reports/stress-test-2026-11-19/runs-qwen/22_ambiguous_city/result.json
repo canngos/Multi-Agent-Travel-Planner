@@ -1,0 +1,31 @@
+{
+ "id": "22_ambiguous_city",
+ "title": "Ambiguous city name (Valencia / Springfield)",
+ "turns": [
+  {
+   "user": "4 days in Springfield, 2 adults, from Helsinki, 10-13 June 2027, mid budget 3000 euros.",
+   "seconds": 6.1,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "4 days in Springfield is ambiguous — it could mean Springfield in the United States (Illinois, Missouri, Massachusetts, etc.) or the UK. Which Springfield did you mean?"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 6.054813300026581,
+   "last": 6.054813300026581
+  }
+ },
+ "seconds": 6.1,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}

@@ -1,0 +1,229 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.972807,
+     41.005015
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Ada Hotel Istanbul",
+    "url": "https://www.booking.com/searchresults.html?ss=Ada+Hotel+Istanbul%2C+Istanbul&checkin=2027-05-12&checkout=2027-05-16&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9778,
+     41.0081
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-12",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Basilica Cistern",
+    "url": "https://www.yerebatan.com/en"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.974915,
+     41.00628
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Turkish and Islamic Arts Museum",
+    "url": "https://en.wikipedia.org/wiki/Turkish_and_Islamic_Arts_Museum"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9768,
+     41.0054
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "13:30",
+    "kind": "sight",
+    "name": "Sultanahmet (Blue) Mosque",
+    "url": "http://www.sultanahmetcami.org/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9719,
+     41.0028
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-05-13",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Little Hagia Sophia (Church of Saints Sergius and Bacchus)",
+    "url": "https://littlehagiasophia.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.968189,
+     41.01062
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 3,
+    "date": "2027-05-14",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Grand Bazaar (Kapalıçarşı)",
+    "url": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.971624,
+     41.008542
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 3,
+    "date": "2027-05-14",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Çemberlitaş Hammam",
+    "url": "https://en.wikipedia.org/wiki/%C3%87emberlita%C5%9F_Hamam"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9688,
+     41.0176
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 3,
+    "date": "2027-05-14",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Rüstem Pasha Mosque",
+    "url": "https://en.wikivoyage.org/wiki/Istanbul/Historical_Peninsula"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.984,
+     41.013
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 4,
+    "date": "2027-05-15",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Topkapı Palace",
+    "url": "https://en.wikipedia.org/wiki/Topkapı_Palace"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9799,
+     41.0085
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 4,
+    "date": "2027-05-15",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Hagia Sophia Grand Mosque",
+    "url": "https://ayasofyacamii.gov.tr/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9639,
+     41.0161
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 4,
+    "date": "2027-05-15",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Süleymaniye Mosque",
+    "url": "http://www.suleymaniyecamii.org/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.956539,
+     41.018022
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 5,
+    "date": "2027-05-16",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Zeyrek Çinili Hamam",
+    "url": "https://zeyrekcinilihamam.com/en/"
+   }
+  }
+ ]
+}

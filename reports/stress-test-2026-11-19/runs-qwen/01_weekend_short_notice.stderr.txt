@@ -1,0 +1,126 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T14:33:14.995Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T14:33:14.996Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T14:33:14.997Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T14:33:16.045Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 1,
+    "checkin": "2026-12-05",
+    "checkout": "2026-12-06",
+    "location": "Copenhagen, Denmark"
+  }
+}
+[2026-12-03T14:33:16.046Z] [INFO] Geocoding location via Photon: {
+  "location": "Copenhagen, Denmark"
+}
+[2026-12-03T14:33:16.898Z] [INFO] Photon selected feature: {
+  "location": "Copenhagen, Denmark",
+  "type": "city",
+  "name": "København",
+  "country": "Danmark",
+  "hasExtent": false
+}
+[2026-12-03T14:33:16.898Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Copenhagen, Denmark"
+}
+[2026-12-03T14:33:17.225Z] [INFO] Nominatim fallback succeeded: {
+  "location": "Copenhagen, Denmark",
+  "extent": [
+    12.4100724,
+    55.8467243,
+    12.7300724,
+    55.5267243
+  ]
+}
+[2026-12-03T14:33:17.226Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Copenhagen, Denmark",
+  "coords": {
+    "sw_lat": "55.4267243",
+    "ne_lat": "55.9467243",
+    "sw_lng": "12.3100724",
+    "ne_lng": "12.8300724",
+    "displayName": "København"
+  }
+}
+[2026-12-03T14:33:17.226Z] [INFO] Performing Airbnb search: {
+  "location": "Copenhagen, Denmark",
+  "checkin": "2026-12-05",
+  "checkout": "2026-12-06",
+  "adults": 1,
+  "children": 0
+}
+[2026-12-03T14:33:18.164Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T14:33:18.164Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "2119ms",
+  "success": true
+}
+[2026-12-03T14:33:58.385Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 1,
+    "checkin": "2026-12-05",
+    "checkout": "2026-12-06",
+    "location": "Indre By, Copenhagen"
+  }
+}
+[2026-12-03T14:33:58.385Z] [INFO] Geocoding location via Photon: {
+  "location": "Indre By, Copenhagen"
+}
+[2026-12-03T14:33:59.197Z] [INFO] Photon selected feature: {
+  "location": "Indre By, Copenhagen",
+  "type": "house",
+  "name": "Nasdaq Copenhagen",
+  "country": "Danmark",
+  "hasExtent": false
+}
+[2026-12-03T14:33:59.197Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Indre By, Copenhagen"
+}
+[2026-12-03T14:33:59.602Z] [INFO] Nominatim fallback succeeded: {
+  "location": "Indre By, Copenhagen",
+  "extent": [
+    12.5713289,
+    55.6807298,
+    12.5733161,
+    55.6796355
+  ]
+}
+[2026-12-03T14:33:59.602Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Indre By, Copenhagen",
+  "coords": {
+    "sw_lat": "55.5796355",
+    "ne_lat": "55.7807298",
+    "sw_lng": "12.4713289",
+    "ne_lng": "12.6733161",
+    "displayName": "Københavns Universitet"
+  }
+}
+[2026-12-03T14:33:59.602Z] [INFO] Performing Airbnb search: {
+  "location": "Indre By, Copenhagen",
+  "checkin": "2026-12-05",
+  "checkout": "2026-12-06",
+  "adults": 1,
+  "children": 0
+}
+[2026-12-03T14:34:00.613Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T14:34:00.614Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "2229ms",
+  "success": true
+}
+tool calculate_trip_cost failed: unsupported operand type(s) for -: 'str' and 'float'

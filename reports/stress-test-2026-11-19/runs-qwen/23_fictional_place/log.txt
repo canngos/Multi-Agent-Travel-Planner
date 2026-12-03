@@ -1,0 +1,7 @@
+
+>>> USER: Plan a 3-day trip to Atlantis for two from Helsinki, 1-3 July 2027, mid budget.
+[   5.2s] <<< CONCIERGE:
+I can plan a trip from one city to a real destination city — but "Atlantis" isn't one I can look up as a place. Could you tell me which city or resort you mean? (If you're thinking of a fictional place, I'll need a real city name to plan around.)
+
+
+=== done in 5.2 s, 0 tool calls, errors=[]

@@ -1,0 +1,268 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tokyo
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-1@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270405T202500
+DTEND:20270405T212500
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/z9cwudxnbc
+URL:https://kiwi.com/u/z9cwudxnbc
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-2@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270406T205500
+DTEND:20270406T215500
+SUMMARY:Arrive in Tokyo
+DESCRIPTION:Day 2. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/z9cwudxnbc
+URL:https://kiwi.com/u/z9cwudxnbc
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-3@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T093000
+DTEND:20270407T103000
+SUMMARY:Breakfast near Shinjuku (hotel area)
+DESCRIPTION:Day 3. Early light meal before the eastward push.
+GEO:35.695880;139.700410
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-4@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T103000
+DTEND:20270407T120000
+SUMMARY:Mitsubishi Ichigokan Museum
+DESCRIPTION:Day 3. Rebuilt 1894 Conder building by Tokyo Station\, good war
+ m-up in Marunouchi. https://en.wikipedia.org/wiki/Mitsubishi%20Ichigokan%2
+ 0Museum%2C%20Tokyo
+GEO:35.678411;139.763222
+URL:https://en.wikipedia.org/wiki/Mitsubishi%20Ichigokan%20Museum%2C%20Toky
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-5@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T123000
+DTEND:20270407T133000
+SUMMARY:山本山 ふじヱ茶房 (Yamamotoyama Fujie Saboro)
+DESCRIPTION:Day 3. Historic matcha tea house near Ginza/Tsukiji for a calm 
+ green-tea lunch. https://www.openstreetmap.org/node/3505153907
+GEO:35.681629;139.773429
+URL:https://www.openstreetmap.org/node/3505153907
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-6@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T143000
+DTEND:20270407T160000
+SUMMARY:Dembō-in Temple & Garden (Sensō-ji complex)
+DESCRIPTION:Day 3. Garden opens for exhibition mid-March to early May\, rig
+ ht in trip window\; shows the temple's cultural treasures. http://www.sens
+ o-ji.jp/guide/guide13.html
+GEO:35.713236;139.795459
+URL:http://www.senso-ji.jp/guide/guide13.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-7@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T160000
+DTEND:20270407T173000
+SUMMARY:Sensō-ji (incl. Kaminarimon\, Hōzōmon\, Kannondō\, Gojūnotō)
+DESCRIPTION:Day 3. Walk the Nakamise arcade and view the five-storey pagoda
+  before it closes. https://en.wikivoyage.org/wiki/Tokyo/Asakusa
+GEO:35.714722;139.796750
+URL:https://en.wikivoyage.org/wiki/Tokyo/Asakusa
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-8@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270407T180000
+DTEND:20270407T190000
+SUMMARY:Lunch near Asakusa
+DESCRIPTION:Day 3. Dinner to be had back near Shinjuku (free item placehold
+ er)\; use time to walk back to hotel for early sleep before the early flig
+ ht.
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-9@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T093000
+DTEND:20270408T103000
+SUMMARY:Breakfast near Shinjuku (hotel area)
+DESCRIPTION:Day 4. Fuel up before the anime day.
+GEO:35.695880;139.700410
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-10@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T103000
+DTEND:20270408T120000
+SUMMARY:Yōshūkan Memorial Museum (Yasukuni)
+DESCRIPTION:Day 4. Indoor museum of Imperial Japan war artefacts next to Ku
+ danshita. https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+GEO:35.695130;139.743330
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-11@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T123000
+DTEND:20270408T133000
+SUMMARY:Torafugu-Tei
+DESCRIPTION:Day 4. Kabukichō fugu (blowfish) lunch\, set dinner around ¥5
+ \,000 with fugu prepared several ways. https://en.wikivoyage.org/wiki/Toky
+ o/Shinjuku
+GEO:35.696384;139.704814
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-12@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T153000
+DTEND:20270408T163000
+SUMMARY:Kanda Myojin Shrine
+DESCRIPTION:Day 4. 8th-century shrine just north of Akihabara with anime-th
+ emed ema and Love Live collab. https://en.wikivoyage.org/wiki/Tokyo/Chiyod
+ a
+GEO:35.701944;139.767778
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-13@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T163000
+DTEND:20270408T180000
+SUMMARY:Akihabara Electric Town
+DESCRIPTION:Day 4. Anime\, manga\, video-game and arcade district\; Chuo-do
+ ri is closed to cars on Sunday afternoons (today is Thursday). https://en.
+ wikipedia.org/wiki/Akihabara
+GEO:35.698333;139.773056
+URL:https://en.wikipedia.org/wiki/Akihabara
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-14@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270408T193000
+DTEND:20270408T203000
+SUMMARY:Dinner near Akihabara (street stalls / themed café)
+DESCRIPTION:Day 4. Free dinner placeholder — pick a themed anime café in
+  Akihabara (try takoyaki / okonomiyaki).
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-15@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270409T093000
+DTEND:20270409T103000
+SUMMARY:Breakfast near Shinjuku (hotel area)
+DESCRIPTION:Day 5. Early start before the drizzle picks up.
+GEO:35.695880;139.700410
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-16@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270409T103000
+DTEND:20270409T120000
+SUMMARY:Idemitsu Museum of Arts
+DESCRIPTION:Day 5. Indoor traditional Japanese art and calligraphy museum n
+ ear Tokyo Station — the day's safe indoor anchor. https://en.wikivoyage.
+ org/wiki/Tokyo/Chiyoda
+GEO:35.676373;139.760910
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-17@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270409T123000
+DTEND:20270409T133000
+SUMMARY:Sushi Kanesaka
+DESCRIPTION:Day 5. Two-Michelin-star Ginza sushi counter\; reserve well in 
+ advance\, lunch omakase from ¥5\,000. https://en.wikivoyage.org/wiki/Toky
+ o/Ginza
+GEO:35.667988;139.762643
+URL:https://en.wikivoyage.org/wiki/Tokyo/Ginza
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-18@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270409T150000
+DTEND:20270409T163000
+SUMMARY:Tokyo Tower
+DESCRIPTION:Day 5. Main Deck (150 m) and Top Deck (249.6 m)\; indoor viewin
+ g decks shelter the drizzle. https://en.wikipedia.org/wiki/Tokyo_Tower
+GEO:35.658575;139.745444
+URL:https://en.wikipedia.org/wiki/Tokyo_Tower
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-19@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270409T173000
+DTEND:20270409T183000
+SUMMARY:Pasutakan
+DESCRIPTION:Day 5. Shinjuku okonomiyaki cooked at the table\, ~¥1200 — c
+ asual local dinner back near the hotel. https://en.wikivoyage.org/wiki/Tok
+ yo/Shinjuku
+GEO:35.689434;139.699630
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-20@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270410T093000
+DTEND:20270410T103000
+SUMMARY:Breakfast near Shinjuku (hotel area)
+DESCRIPTION:Day 6. Pack umbrella\; heavy-rain day so the plan is indoor-onl
+ y.
+GEO:35.695880;139.700410
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-21@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270410T103000
+DTEND:20270410T120000
+SUMMARY:teamLab Planets TOKYO
+DESCRIPTION:Day 6. Immersive digital-art museum in Toyosu\; book timed-entr
+ y ahead of the trip. Wading sections\, so bring a change of shoes. https:/
+ /planets.teamlab.art/tokyo/
+GEO:35.649380;139.789728
+URL:https://planets.teamlab.art/tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-22@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270410T140000
+DTEND:20270410T153000
+SUMMARY:Tokyo Metropolitan Government Center (free observatories)
+DESCRIPTION:Day 6. Indoor 202 m twin-tower observatory back in Shinjuku for
+  rain-free Tokyo views. https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+GEO:35.689510;139.691710
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-23@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270410T153000
+DTEND:20270410T163000
+SUMMARY:Suzuya
+DESCRIPTION:Day 6. Famous Shinjuku tonkatsu shop\; salty green-tea tonkatsu
+  plus katsudon\, ¥1000-2000. https://en.wikivoyage.org/wiki/Tokyo/Shinjuk
+ u
+GEO:35.693918;139.700963
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-24@trip-planner
+DTSTAMP:20261203T182215Z
+DTSTART:20270411T021000
+DTEND:20270411T031000
+SUMMARY:Depart from Tokyo
+DESCRIPTION:Day 7. Flight with Peach Aviation\, China Southern Airlines\; s
+ ee Getting there and back. https://kiwi.com/u/8qugvcc6zd
+URL:https://kiwi.com/u/8qugvcc6zd
+END:VEVENT
+END:VCALENDAR

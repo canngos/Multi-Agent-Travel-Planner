@@ -17,7 +17,7 @@ load_dotenv(REPO_ROOT / ".env")
 log = logging.getLogger(__name__)
 
 # Optional: any LiteLLM model instead of Lehmus, e.g. LLM_MODEL=openai/gpt-4.1-mini with LLM_API_KEY. The prompts
-# were developed and tested on GPT OSS 120B (Lehmus); other models are not tested.
+# are developed and tested on Qwen3.8-27B (Lehmus); other models are not tested.
 LLM_MODEL = os.environ.get("LLM_MODEL", "").strip()
 
 _missing = [] if LLM_MODEL else [n for n in ("LEHMUS_API_BASE", "LEHMUS_API_KEY") if not os.environ.get(n)]
@@ -25,7 +25,7 @@ if _missing and os.environ.get("DEMO") != "1":
     log.warning("Missing %s in .env (see .env.example); LLM calls will fail.", ", ".join(_missing))
 
 LEHMUS_API_BASE = os.environ.get("LEHMUS_API_BASE", "")  # must end with /v1
-DEFAULT_MODEL_ID = "azsydsttjnlbfjbgqnwd"  # GPT OSS 120B on Lehmus; also the model the demo was recorded with
+DEFAULT_MODEL_ID = "Qwen3.8-27B"  # Qwen3.8-27B on Lehmus; also the model the demo is recorded with
 LEHMUS_MODEL_ID = os.environ.get("LEHMUS_MODEL_ID", DEFAULT_MODEL_ID)
 
 DEFAULT_CACHE_DIR = REPO_ROOT / "cache"

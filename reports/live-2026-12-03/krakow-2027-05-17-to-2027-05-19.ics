@@ -1,0 +1,179 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Kraków
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-1@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T080500
+DTEND:20270517T090500
+SUMMARY:Arrive in Kraków
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/xuy72wf63n
+URL:https://kiwi.com/u/xuy72wf63n
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-2@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T100000
+DTEND:20270517T113000
+SUMMARY:Wawel Royal Castle
+DESCRIPTION:Day 1. Poland's most visited royal complex\; timed entry - book
+  the State Rooms and/or Crown Treasury (separately priced). http://www.waw
+ el.krakow.pl/en/
+GEO:50.054010;19.935140
+URL:http://www.wawel.krakow.pl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-3@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T123000
+DTEND:20270517T140000
+SUMMARY:Wawel Cathedral
+DESCRIPTION:Day 1. Gothic royal basilica where Polish monarchs were crowned
+  and buried\; visit before its 16:00 Monday closing. https://www.katedra-w
+ awelska.pl/en/
+GEO:50.054600;19.935500
+URL:https://www.katedra-wawelska.pl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-4@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T140000
+DTEND:20270517T153000
+SUMMARY:St Mary's Basilica
+DESCRIPTION:Day 1. 14th-c. Gothic brick church\; the Veit Stoss altar and t
+ he hourly trumpeter's hejnał\; tower climb for the view. http://www.maria
+ cki.com/
+GEO:50.061660;19.939110
+URL:http://www.mariacki.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-5@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T153000
+DTEND:20270517T163000
+SUMMARY:St. Florian's Gate
+DESCRIPTION:Day 1. 14th-c. Gothic corner tower and former Old Town gate bes
+ ide the Barbican - a free 30-minute stop before dinner. https://www.openst
+ reetmap.org/way/39357538
+GEO:50.064873;19.941360
+URL:https://www.openstreetmap.org/way/39357538
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-6@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T163000
+DTEND:20270517T173000
+SUMMARY:Pierogarnia Krakowiacy
+DESCRIPTION:Day 1. Dedicated pierogarnia right by the square - order a mixe
+ d plate of pierogi with different fillings (your pierogi interest). https:
+ //www.openstreetmap.org/node/3226846526
+GEO:50.062915;19.934209
+URL:https://www.openstreetmap.org/node/3226846526
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-7@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270517T200000
+DTEND:20270517T210000
+SUMMARY:Polakowski
+DESCRIPTION:Day 1. Kazimierz cafeteria-style Polish kitchen for a second ev
+ ening meal\; menu in Polish. https://en.wikivoyage.org/wiki/Krak%C3%B3w/Ka
+ zimierz
+GEO:50.053291;19.947224
+URL:https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-8@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T093000
+DTEND:20270518T110000
+SUMMARY:Princes Czartoryski Museum
+DESCRIPTION:Day 2. National Museum palace\; the star is Leonardo da Vinci's
+  Lady with an Ermine. https://mnk.pl/branch/the-princes-czartoryski-museum
+ /about-the-branch
+GEO:50.065000;19.940000
+URL:https://mnk.pl/branch/the-princes-czartoryski-museum/about-the-branch
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-9@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T113000
+DTEND:20270518T130000
+SUMMARY:Cloth Hall (Sukiennice)
+DESCRIPTION:Day 2. Renaissance market hall\; the National Museum's Gallery 
+ of 19th-Century Polish Art upstairs (open Tue). https://mnk.pl/oddzial/gal
+ eria-sztuki-polskiej
+GEO:50.061660;19.937360
+URL:https://mnk.pl/oddzial/galeria-sztuki-polskiej
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-10@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T130000
+DTEND:20270518T140000
+SUMMARY:W Starej Kuchni
+DESCRIPTION:Day 2. Traditional Old Town kitchen on the Rynek - bigos\, żur
+ ek or kotlet schabowy. https://www.wstarejkuchni.pl/
+GEO:50.063869;19.936742
+URL:https://www.wstarejkuchni.pl/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-11@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T143000
+DTEND:20270518T154500
+SUMMARY:Old Synagogue (Synagoga Stara)\, Kazimierz
+DESCRIPTION:Day 2. Oldest synagogue building still standing in Poland on Sz
+ eroka Street\; museum on Jewish life in Kraków. https://www.muzeumkrakowa
+ .pl/branches/old-synagogue
+GEO:50.051390;19.948610
+URL:https://www.muzeumkrakowa.pl/branches/old-synagogue
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-12@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T154500
+DTEND:20270518T171500
+SUMMARY:Remuh Synagogue and Jewish Cemetery
+DESCRIPTION:Day 2. Atmospheric synagogue beside the 1535 Jewish cemetery\; 
+ grave of Rabbi Moses Isserles. http://krakow.jewish.org.pl/synagogi/
+GEO:50.052672;19.947258
+URL:http://krakow.jewish.org.pl/synagogi/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-13@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T171500
+DTEND:20270518T184500
+SUMMARY:St. Michael's Church (Skałka)
+DESCRIPTION:Day 2. 'Church on the Rock' with the Pauline monastery on the c
+ rag above the Vistula. http://www.skalka.paulini.pl/
+GEO:50.048500;19.944100
+URL:http://www.skalka.paulini.pl/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-14@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270518T190000
+DTEND:20270518T200000
+SUMMARY:Kuchnia u Doroty
+DESCRIPTION:Day 2. Popular Kazimierz spot for Polish home cooking - pierogi
+ \, żurek and kotlet schabowy. https://en.wikivoyage.org/wiki/Krak%C3%B3w/
+ Kazimierz
+GEO:50.052100;19.942800
+URL:https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-15@trip-planner
+DTSTAMP:20261203T155204Z
+DTSTART:20270519T092000
+DTEND:20270519T102000
+SUMMARY:Depart from Kraków
+DESCRIPTION:Day 3. Bus with FlixBus-eu (VR via Turku connections)\; see Get
+ ting there and back. https://global.flixbus.com
+URL:https://global.flixbus.com
+END:VEVENT
+END:VCALENDAR

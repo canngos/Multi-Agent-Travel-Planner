@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Amsterdam
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-1@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270602T094500
+DTEND:20270602T104500
+SUMMARY:Arrive in Amsterdam
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/69q592qf3q
+URL:https://kiwi.com/u/69q592qf3q
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-2@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270602T134500
+DTEND:20270602T144500
+SUMMARY:New King
+DESCRIPTION:Day 1. Popular authentic Mandarin Chinese near the Zeedijk for 
+ lunch\; great value\, expect a queue. https://en.wikivoyage.org/wiki/Amste
+ rdam/Binnenstad
+GEO:52.373620;4.900280
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-3@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270602T160000
+DTEND:20270602T170000
+SUMMARY:Prinsengracht / canal walk
+DESCRIPTION:Day 1. Short\, brief free stroll along the Prinsengracht and th
+ e west-side canals under the light rain — keep it short and duck under a
+ rcades or back to the Jordaan café if it picks up\; the day's rainy cover
+ . https://en.wikivoyage.org/wiki/Amsterdam/Canal_District
+GEO:52.374500;4.885000
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Canal_District
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-4@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270602T190000
+DTEND:20270602T200000
+SUMMARY:Long Pura
+DESCRIPTION:Day 1. Indonesian rijsttafel (many small dishes) for dinner in 
+ the Jordaan — a nod to Amsterdam's colonial-era heritage. http://www.res
+ taurant-longpura.com/
+GEO:52.373700;4.881100
+URL:http://www.restaurant-longpura.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-5@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270603T093000
+DTEND:20270603T110000
+SUMMARY:Van Gogh Museum
+DESCRIPTION:Day 2. Largest Van Gogh collection in the world (Sunflowers\, T
+ he Potato Eaters)\; timed-entry slots\, book ahead. https://en.wikipedia.o
+ rg/wiki/Van_Gogh_Museum
+GEO:52.358218;4.881171
+URL:https://en.wikipedia.org/wiki/Van_Gogh_Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-6@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270603T121500
+DTEND:20270603T131500
+SUMMARY:Burgermeester
+DESCRIPTION:Day 2. Jordaan burgers for lunch\; order the mini-trio of three
+  small burgers for a quick bite. http://www.burgermeester.eu/
+GEO:52.369300;4.878800
+URL:http://www.burgermeester.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-7@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270603T140000
+DTEND:20270603T153000
+SUMMARY:Rijksmuseum
+DESCRIPTION:Day 2. The national museum: Rembrandt\, Hals and Vermeer across
+  8\,000 works\; a full 3-hour visit before it closes at 17:00. https://en.
+ wikipedia.org/wiki/Rijksmuseum
+GEO:52.359863;4.885131
+URL:https://en.wikipedia.org/wiki/Rijksmuseum
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-8@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270603T171500
+DTEND:20270603T181500
+SUMMARY:Vondelpark
+DESCRIPTION:Day 2. A free\, car-free stroll/ride through the city's largest
+  park (open-air theatre season starts this weekend) as a gentle wind-down 
+ after the museums. https://en.wikivoyage.org/wiki/Amsterdam/Zuid
+GEO:52.356944;4.866389
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Zuid
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-9@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270603T184500
+DTEND:20270603T194500
+SUMMARY:Kantjil & de Tijger
+DESCRIPTION:Day 2. Indian/Indonesian for dinner\; try the Nasi Goreng Rames
+ . https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+GEO:52.369240;4.889090
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-10@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T100000
+DTEND:20270604T113000
+SUMMARY:Rembrandt House
+DESCRIPTION:Day 3. Where Rembrandt and Saskia lived 1639-1658\, with 260 of
+  his 290 etchings on show\; opens 10:00 so it starts the day. https://en.w
+ ikivoyage.org/wiki/Amsterdam/Binnenstad
+GEO:52.369444;4.901389
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-11@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T123000
+DTEND:20270604T131500
+SUMMARY:Haring & Zo
+DESCRIPTION:Day 3. Central fish spot near Dam for lunch — classic broodje
+  haring\, the Hollandse Nieuwe herring experience (hours not confirmed in 
+ research\; nearby fallback is Rob Wigboldus Fishmonger\, also a herring st
+ and). https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+GEO:52.372645;4.890580
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-12@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T131500
+DTEND:20270604T140000
+SUMMARY:Royal Palace (exterior)
+DESCRIPTION:Day 3. Free exterior stop on Dam Square\, inside the 12:00-17:0
+ 0 hours: the old Golden Age city hall built on 13\,569 wooden poles\, now 
+ a royal palace (no ticket for the exterior\; the research's interior ticke
+ t is not charged). https://en.wikipedia.org/wiki/Royal%20Palace%20of%20Ams
+ terdam
+GEO:52.373060;4.891390
+URL:https://en.wikipedia.org/wiki/Royal%20Palace%20of%20Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-13@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T140000
+DTEND:20270604T150000
+SUMMARY:Begijnhof
+DESCRIPTION:Day 3. Free medieval courtyard off the Kalverstraat\; house no.
+  34 is Amsterdam's oldest home. https://en.wikivoyage.org/wiki/Amsterdam/B
+ innenstad
+GEO:52.369444;4.890000
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-14@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T150000
+DTEND:20270604T160000
+SUMMARY:Canal Ring cycle loop (UNESCO World Heritage)
+DESCRIPTION:Day 3. Rented-bike loop around the UNESCO canal ring\, extended
+  around Vondelpark — grounds the cycling interest on the driest day. htt
+ ps://www.leisurecycletours.com/blog/amsterdam-scenic-cycling-routes
+GEO:52.364020;4.893270
+URL:https://www.leisurecycletours.com/blog/amsterdam-scenic-cycling-routes
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-15@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T164500
+DTEND:20270604T173000
+SUMMARY:Van der Linde
+DESCRIPTION:Day 3. Iconic whipped ice cream with the soup spoon\, plus almo
+ nd cookies\, after the ride. https://en.wikivoyage.org/wiki/Amsterdam/Binn
+ enstad
+GEO:52.374908;4.894240
+URL:https://en.wikivoyage.org/wiki/Amsterdam/Binnenstad
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-16@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270604T193000
+DTEND:20270604T203000
+SUMMARY:Greetje
+DESCRIPTION:Day 3. Traditional Dutch for dinner — order biefstuk\, stampp
+ ot or hutspot\; reservation usually needed. http://www.restaurantgreetje.n
+ l
+GEO:52.371581;4.907678
+URL:http://www.restaurantgreetje.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-17@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270605T134500
+DTEND:20270605T144500
+SUMMARY:Café Luxembourg
+DESCRIPTION:Day 4. Historic canal-side hall for a light farewell lunch — 
+ patat\, bitterballen and a Dutch classic. https://www.luxembourg.nl
+GEO:52.368661;4.888703
+URL:https://www.luxembourg.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-18@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270605T150000
+DTEND:20270605T160000
+SUMMARY:Dam Square photos
+DESCRIPTION:Day 4. Free 90-minute block for Dam Square\, the Royal Palace e
+ xterior and last photos before heading to Schiphol (~2 h before the 21:00 
+ departure).
+GEO:52.373060;4.891390
+END:VEVENT
+BEGIN:VEVENT
+UID:amsterdam-2027-06-02-to-2027-06-05-19@trip-planner
+DTSTAMP:20261203T160106Z
+DTSTART:20270605T210000
+DTEND:20270605T220000
+SUMMARY:Depart from Amsterdam
+DESCRIPTION:Day 4. Flight with KLM Royal Dutch Airlines\, Finnair\; see Get
+ ting there and back. https://kiwi.com/u/bjpjk8w24q
+URL:https://kiwi.com/u/bjpjk8w24q
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.427932600000001,
+     43.740932099999995
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Hotel Metropole, Monte Carlo",
+    "url": "https://www.booking.com/searchresults.html?ss=Hotel+Metropole%2C+Monte+Carlo%2C+Monaco&checkin=2027-05-21&checkout=2027-05-24&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.422645,
+     43.729988
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 4,
+    "date": "2027-05-24",
+    "time": "09:13",
+    "kind": "sight",
+    "name": "Cathédrale Notre-Dame-Immaculée",
+    "url": "http://www.cathedrale.mc/"
+   }
+  }
+ ]
+}

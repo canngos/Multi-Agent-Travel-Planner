@@ -1,0 +1,197 @@
+{
+ "id": "01_weekend_short_notice",
+ "title": "This weekend, minimal info (dates within forecast window)",
+ "turns": [
+  {
+   "user": "Copenhagen this weekend, just me, cheap.",
+   "seconds": 18.0,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Quick check before I save the trip: this weekend is **Thu 3 Dec → Sun 6 Dec (2 nights)** — is that right, or do you mean Fri→Sun (or Sat→Sun)? Also, do you fly, or would I check trains/buses too?"
+    }
+   ]
+  },
+  {
+   "user": "From Helsinki, Saturday to Sunday. No idea about budget, keep it cheap.",
+   "seconds": 11.6,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Got it — let me confirm the details:\n\n- **Destination:** Copenhagen, Denmark\n- **Dates:** Sat 5 Dec → Sun 6 Dec 2026 (1 night)\n- **Origin:** Helsinki\n- **Travellers:** 1\n- **Budget:** low / keep it cheap\n- **Transport:** flights or other modes — anything is fine\n\nDoes that look right? (Tell me if anything's off and I'll fix it.)"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1702.4,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Copenhagen (2026-12-05 to 2026-12-06)**\n\n- **Outbound:** SAS flight 2026-12-05 06:15-07:05, 161 EUR\n- **Return:** Finnair flight 2026-12-06 19:20-21:55, 181 EUR\n- **Stay:** MEININGER Hotel Copenhagen (Nørrevold), 41 EUR in total\n\n- **Day 1 (Sat 2026-12-05):** 07:05 Arrive in Copenhagen · 10:30 Rosenborg Castle · 12:00 Amalienborg Palace · 13:30 Café Petersborg · 15:00 Marmorkirken (Marble Church) · 16:30 Nyhavn · 19:30 Bøf og Ost\n- **Day 2 (Sun 2026-12-06):** 11:00 Christiansborg Palace · 12:15 Riz Raz · 13:30 Thorvaldsen Museum · 15:00 Church of Our Saviour (Vor Frelsers Kirke) · 19:20 Depart from Copenhagen\n\nEstimated total: 559 EUR.\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 289.9,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: copenhagen-2026-12-05-to-2026-12-06.md (and copenhagen-2026-12-05-to-2026-12-06.html, best opened in a browser), the calendar copenhagen-2026-12-05-to-2026-12-06.ics, the map copenhagen-2026-12-05-to-2026-12-06.geojson in the output folder.\nTransport: out SAS flight 5 Dec 06:15; back Finnair flight 6 Dec 19:20.\nStay: MEININGER Hotel Copenhagen (€41 in total).\nEstimated total: €559.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "What will the weather be like?",
+   "seconds": 3.2,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Overcast on Sat 5 Dec (0.6–4 °C, no rain) and foggy on Sun 6 Dec (0.2–6.2 °C, no rain) — so dress warm for a short December winter day."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "food_agent: web_search -> error Tool budget used up (10 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "food_agent: web_search -> error Tool budget used up (10 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "food_agent: web_search -> error Tool budget used up (10 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "food_agent: web_search -> error Tool budget used up (10 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error TypeError: unsupported operand type(s) for -: 'str' and 'float'"
+ ],
+ "tool_calls": 61,
+ "agents": {
+  "concierge": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 18.004279599990696,
+   "last": 2025.1708520000102
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 49.75415819999762,
+   "last": 1732.0449217000278
+  },
+  "food_agent": {
+   "events": 29,
+   "tool_calls": 14,
+   "first": 61.51767249999102,
+   "last": 899.6599796999944
+  },
+  "airbnb_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 67.22380609996617,
+   "last": 426.7378902999917
+  },
+  "culture_agent": {
+   "events": 23,
+   "tool_calls": 16,
+   "first": 68.73277080000844,
+   "last": 925.3043323999736
+  },
+  "flight_searcher": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 75.04372429999057,
+   "last": 515.7129852999933
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 84.03580119996332,
+   "last": 435.8939940999262
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 5,
+   "first": 85.34040819993243,
+   "last": 454.6132116999943
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 435.8978880000068,
+   "last": 435.8978880000068
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 515.7684683999978,
+   "last": 515.7684683999978
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 925.3379655999597,
+   "last": 925.3379655999597
+  },
+  "itinerary_writer": {
+   "events": 22,
+   "tool_calls": 8,
+   "first": 925.3382695999462,
+   "last": 1688.5568902000086
+  },
+  "plan_critic": {
+   "events": 12,
+   "tool_calls": 3,
+   "first": 1361.7244266999187,
+   "last": 1732.0438329000026
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2006.1368537999224,
+   "last": 2021.9731245000148
+  }
+ },
+ "seconds": 2025.2,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Copenhagen",
+  "start_date": "2026-12-05",
+  "end_date": "2026-12-06",
+  "travellers": 1,
+  "budget_tier": "low",
+  "total_budget_eur": null,
+  "interests": [],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 55.68672,
+  "destination_lon": 12.57007,
+  "destination_country": "Denmark",
+  "nights": 1,
+  "days": 2
+ },
+ "plan_status": "approved",
+ "cost_total": 558.8,
+ "n_days": 2,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 14003
+ }
+}

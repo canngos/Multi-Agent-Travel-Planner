@@ -1,0 +1,248 @@
+{
+ "id": "05_long_haul_tokyo",
+ "title": "Tokyo 7 days, non-euro currency, long-haul",
+ "turns": [
+  {
+   "user": "Tokyo for a week, 2 adults, from Helsinki, 5-11 April 2027 (cherry blossom!). High budget, around 8000 euros. Anime, sushi, temples.",
+   "seconds": 31.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's your trip plan summary:\n\n- **Destination:** Tokyo, Japan\n- **Dates:** 05 Apr – 11 Apr 2027 (7 days, 6 nights)\n- **Origin:** Helsinki\n- **Travellers:** 2 adults\n- **Budget:** High (~€8,000 total)\n- **Interests:** Anime, sushi, temples, cherry blossom\n\nPerfect timing for cherry blossom season! Does everything look good? Just say the word and I'll kick off the planning."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 2378.5,
+   "replies": []
+  },
+  {
+   "user": "How much is the flight and which airline?",
+   "seconds": 27.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "The planning team is just getting started on your Tokyo trip, so the flight options haven't been researched or presented yet. As soon as the plan is ready, it will include the transport options (flights, airlines, prices) for you to review. I'll let you know once it's there! 🇯🇵🌸"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  "itinerary_writer: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn \"Yes, that's right, go ahead.\": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 05 Apr - 11 Apr 2027, 7 days and 6 nights.",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "culture_agent: wiki_summary -> error No Wikipedia article found for 'Chidori-gafuchi, Tokyo'",
+  "hotel_searcher: search_hotel_rates -> error Tool budget used up (6 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 73,
+ "agents": {
+  "concierge": {
+   "events": 8,
+   "tool_calls": 4,
+   "first": 12.974057400017045,
+   "last": 2437.2106408999534
+  },
+  "planning_pipeline": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 45.95724240003619,
+   "last": 45.95724240003619
+  },
+  "food_agent": {
+   "events": 17,
+   "tool_calls": 9,
+   "first": 59.25623479997739,
+   "last": 877.3195516000269
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 63.517299499944784,
+   "last": 892.8286225999473
+  },
+  "culture_agent": {
+   "events": 25,
+   "tool_calls": 12,
+   "first": 64.76016790000722,
+   "last": 948.1806557000382
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 77.69106870004907,
+   "last": 507.50026220001746
+  },
+  "hotel_searcher": {
+   "events": 16,
+   "tool_calls": 7,
+   "first": 80.29164309997577,
+   "last": 988.0617623999715
+  },
+  "ground_searcher": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 86.84091679996345,
+   "last": 395.3115572000388
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 892.8938577000517,
+   "last": 892.8938577000517
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 988.0640841999557,
+   "last": 988.0640841999557
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 988.0643938999856,
+   "last": 988.0643938999856
+  },
+  "itinerary_writer": {
+   "events": 62,
+   "tool_calls": 27,
+   "first": 988.0645363000222,
+   "last": 2409.812777700019
+  },
+  "plan_critic": {
+   "events": 16,
+   "tool_calls": 5,
+   "first": 1654.3110779999988,
+   "last": 2341.492541900021
+  }
+ },
+ "seconds": 2437.3,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Tokyo",
+  "start_date": "2027-04-05",
+  "end_date": "2027-04-11",
+  "travellers": 2,
+  "budget_tier": "high",
+  "total_budget_eur": 8000.0,
+  "interests": [
+   "anime",
+   "sushi",
+   "temples",
+   "cherry blossom"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 35.67686,
+  "destination_lon": 139.76389,
+  "destination_country": "Japan",
+  "nights": 6,
+  "days": 7
+ },
+ "plan_status": null,
+ "cost_total": 4796.05,
+ "n_days": 7,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [
+  {
+   "day": 3,
+   "issue": "ungrounded_place",
+   "detail": "'谷ラーメン' is not in the research results: use a researched place (same name) or drop it."
+  },
+  {
+   "day": 5,
+   "issue": "closed",
+   "detail": "'Chidorigafuchi & Imperial Palace East Gardens' is closed on Fridays (East Gardens 09:00-16:30, closed Mon and Fri; Chidorigafuchi promenade open all day): move it to an open day or drop it."
+  },
+  {
+   "day": 6,
+   "issue": "outside_hours",
+   "detail": "'Gonpachi' at 10:30, but it is open 11:30-14:00, 11:30-03:30, 17:00-02:00 on Saturdays: move it inside the opening hours (at least 30 min before closing)."
+  },
+  {
+   "day": null,
+   "issue": "poor_transport_choice",
+   "detail": "The return option (Peach Aviation, Finnair 2027-04-11T02:40, €1226) is poor value for this high-budget trip: Peach Aviation, China Southern Airlines 2027-04-11T02:10, €1009 costs €217 less and it loses about 6 fewer hours of the trip days (or of a day at home) and it takes 10 h less. Switch to it (copied unchanged from the transport summary, where it is the recommended option)."
+  }
+ ],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 09:30-22:00.",
+   "alternatives": []
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": []
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  },
+  {
+   "day": 4,
+   "issue": "far_meal",
+   "detail": "'Torafugu-Tei' is 6.6 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "long_walk",
+   "detail": "18.7 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 6,
+   "issue": "far_meal",
+   "detail": "'Gonpachi' is 4.5 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "far_meal",
+   "detail": "'Pasutakan' is 5.0 km from the day's sights.",
+   "alternatives": []
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": []
+ }
+}

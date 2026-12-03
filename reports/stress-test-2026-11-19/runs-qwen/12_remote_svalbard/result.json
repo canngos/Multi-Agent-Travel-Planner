@@ -1,0 +1,249 @@
+{
+ "id": "12_remote_svalbard",
+ "title": "Longyearbyen in January (polar night, sparse data)",
+ "turns": [
+  {
+   "user": "4 days in Longyearbyen, Svalbard, 14-17 January 2027, from Helsinki, two adults, high budget 5000 euros. Northern lights, husky sledding.",
+   "seconds": 74.1,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's a summary of your trip:\n\n- **Destination:** Longyearbyen, Svalbard, Norway\n- **Dates:** 14 Jan – 17 Jan 2027 (4 days, 3 nights)\n- **Origin:** Helsinki, Finland\n- **Travellers:** 2 adults\n- **Budget:** High, 5,000 EUR total for the group\n- **Interests:** Northern lights, husky sledding\n\nDoes everything look good? Just say \"yes\" and I'll start planning!"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1661.8,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Longyearbyen (2027-01-14 to 2027-01-17)**\n\n- **Outbound:** Finnair, SAS flight 2027-01-14 23:50-11:30 (+1 day, 12 h 40 min), 402 EUR\n- **Return:** Norwegian Air Shuttle, Norwegian Air Sweden flight 2027-01-17 12:10-18:40, 340 EUR\n- **Stay:** Mary-Ann's Polarrigg (Elvsletta Nord), 455 EUR in total\n\n- **Day 1 (Thu 2027-01-14):** 23:50 Depart from Helsinki\n- **Day 2 (Fri 2027-01-15):** 11:30 Arrive in Longyearbyen · 13:00 Stationen · 14:30 WildPhoto Travel (Arctic photo gallery) · 16:30 24-Hour Sundial · 17:15 Gruve 1A (Amerikagruva) Historic Mine · 19:00 Barentz Pub & Spiseri · 21:00 Adventdalen Northern Lights Tour (Chasing the Dancing Aurora)\n- **Day 3 (Sat 2027-01-16):** 09:30 North Pole Expedition Museum (Spitsbergen Airship Museum) · 11:15 Svalbard Museum · 13:30 Fruene AS · 15:00 Arctic Husky Travellers – Mountain Dog Sledding (Bolterdalen/Breinosa) · 19:00 Vinterhagen Restaurant & Peisen Bar\n- **Day 4 (Sun 2027-01-17):** 08:30 Svalbard Church · 12:10 Depart from Longyearbyen\n\nEstimated total: 1885 EUR (budget 5000 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 358.5,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: longyearbyen-2027-01-14-to-2027-01-17.md (and longyearbyen-2027-01-14-to-2027-01-17.html, best opened in a browser), the calendar longyearbyen-2027-01-14-to-2027-01-17.ics, the map longyearbyen-2027-01-14-to-2027-01-17.geojson in the output folder.\nTransport: out Finnair, SAS flight 14 Jan 23:50; back Norwegian Air Shuttle, Norwegian Air Sweden flight 17 Jan 12:10.\nStay: Mary-Ann's Polarrigg (€455 in total).\nEstimated total: €1885, within your €5000 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 14 Jan - 17 Jan 2027, 4 days and 3 nights.",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "ground_searcher: plan_public_transport -> error No public-transport connection found for this route and day",
+  "airbnb_searcher: airbnb_search -> error Airbnb found 18 listings, none within 15 km of the centre; search again with a central neighbourhood of Elvevoll, e.g. '<neighbourhood>, Elvevoll'",
+  "airbnb_searcher: airbnb_search -> error Airbnb found 18 listings, none within 15 km of the centre; search again with a central neighbourhood of Elvevoll, e.g. '<neighbourhood>, Elvevoll'",
+  "airbnb_searcher: airbnb_search -> error Airbnb found 18 listings, none within 15 km of the centre; search again with a central neighbourhood of Longyearbyen City Centre, e.g. '<neighbourhood>, Longyearbyen City Centre'",
+  "itinerary_writer: get_forecast -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 56,
+ "agents": {
+  "concierge": {
+   "events": 9,
+   "tool_calls": 5,
+   "first": 8.109164899913594,
+   "last": 1741.9466375999618
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 134.6239901999943,
+   "last": 1735.9668119999114
+  },
+  "food_agent": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 166.56280640000477,
+   "last": 457.2603453999618
+  },
+  "culture_agent": {
+   "events": 19,
+   "tool_calls": 9,
+   "first": 176.88322679989506,
+   "last": 656.2864492998924
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 180.85558569990098,
+   "last": 545.5398666999536
+  },
+  "airbnb_searcher": {
+   "events": 11,
+   "tool_calls": 5,
+   "first": 184.83709169994108,
+   "last": 604.694997399929
+  },
+  "ground_searcher": {
+   "events": 13,
+   "tool_calls": 6,
+   "first": 188.2453420999227,
+   "last": 493.9594416999025
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 188.68135119997896,
+   "last": 450.02753759990446
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 545.641081299982,
+   "last": 545.641081299982
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 604.7005118998932,
+   "last": 604.7005118998932
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 656.3042463999009,
+   "last": 656.3042463999009
+  },
+  "itinerary_writer": {
+   "events": 35,
+   "tool_calls": 14,
+   "first": 656.3048344999552,
+   "last": 1650.8248055999866
+  },
+  "plan_critic": {
+   "events": 23,
+   "tool_calls": 7,
+   "first": 969.3971012999536,
+   "last": 1735.9663150999695
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2080.7174358000048,
+   "last": 2094.484744999907
+  }
+ },
+ "seconds": 2094.5,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Longyearbyen",
+  "start_date": "2027-01-14",
+  "end_date": "2027-01-17",
+  "travellers": 2,
+  "budget_tier": "high",
+  "total_budget_eur": 5000.0,
+  "interests": [
+   "northern lights",
+   "husky sledding"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 78.22316,
+  "destination_lon": 15.64637,
+  "destination_country": "Norway",
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 1885.34,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": [
+    {
+     "name": "Restaurant Nansen",
+     "kind": "restaurant",
+     "km": 0.3,
+     "hours": "Daily 18:00–23:00",
+     "ticket_eur": null,
+     "budget_tier": "high"
+    },
+    {
+     "name": "Mix kiosk",
+     "kind": "restaurant",
+     "km": 0.4,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "low"
+    },
+    {
+     "name": "Kroa",
+     "kind": "restaurant",
+     "km": 0.6,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "high"
+    }
+   ]
+  },
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": [
+    {
+     "name": "Restaurant Nansen",
+     "kind": "restaurant",
+     "km": 0.3,
+     "hours": "Daily 18:00–23:00",
+     "ticket_eur": null,
+     "budget_tier": "high"
+    },
+    {
+     "name": "Mix kiosk",
+     "kind": "restaurant",
+     "km": 0.4,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "low"
+    },
+    {
+     "name": "Kroa",
+     "kind": "restaurant",
+     "km": 0.6,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "high"
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 15895
+ }
+}

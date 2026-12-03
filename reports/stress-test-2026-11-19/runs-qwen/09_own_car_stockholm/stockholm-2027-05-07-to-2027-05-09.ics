@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Stockholm
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-1@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270507T203700
+DTEND:20270507T213700
+SUMMARY:Depart from Turku
+DESCRIPTION:Day 1. Ferry with Viking Line\; see Getting there and back.
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-2@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T065600
+DTEND:20270508T075600
+SUMMARY:Arrive in Stockholm
+DESCRIPTION:Day 2. Ferry with Viking Line\; see Getting there and back.
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-3@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T093000
+DTEND:20270508T101500
+SUMMARY:Stockholm Cathedral (Storkyrkan)
+DESCRIPTION:Day 2. Oldest Gamla Stan church\; see the 15th-century St Georg
+ e statue and Vädersolstavlan\, the oldest image of the city. https://en.w
+ ikivoyage.org/wiki/Stockholm/Gamla_stan
+GEO:59.325760;18.070390
+URL:https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-4@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T101500
+DTEND:20270508T110000
+SUMMARY:Stortorget and Slottsbacken
+DESCRIPTION:Day 2. Walk the 13th-century square and the Slottsbacken ramp w
+ ith the Gustav III obelisk and harbour view\; free\, quick on foot. https:
+ //en.wikivoyage.org/wiki/Stockholm/Gamla_stan
+GEO:59.325869;18.071506
+URL:https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-5@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T110000
+DTEND:20270508T123000
+SUMMARY:Riddarholmen Church
+DESCRIPTION:Day 2. Medieval abbey church and burial place of Gustav II Adol
+ f and Charles XII\; the guided tour slot is on Thursdays\, so enter freely
+ . https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan
+GEO:59.324650;18.064610
+URL:https://en.wikivoyage.org/wiki/Stockholm/Gamla_stan
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-6@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T123000
+DTEND:20270508T133000
+SUMMARY:Kungsholmen
+DESCRIPTION:Day 2. Refined food-court concept on a Kungsholmen quay with la
+ rge portions of tasty food in many styles\; a short taxi hop west from Gam
+ la Stan for a relaxed sit-down lunch. Mains 175-260 kr. https://en.wikivoy
+ age.org/wiki/Stockholm/Kungsholmen
+GEO:59.326500;18.043650
+URL:https://en.wikivoyage.org/wiki/Stockholm/Kungsholmen
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-7@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T143000
+DTEND:20270508T160000
+SUMMARY:Swedish Centre for Architecture and Design (ArkDes)
+DESCRIPTION:Day 2. Core design stop on Skeppsholmen: architecture\, urban p
+ lanning and design exhibitions\, free entry (open Sat 10:00-18:00). https:
+ //arkdes.se/
+GEO:59.325814;18.084654
+URL:https://arkdes.se/
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-8@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T163000
+DTEND:20270508T180000
+SUMMARY:Vasa Museum
+DESCRIPTION:Day 2. The 1628 warship Vasa\, almost fully intact\; a 2-h muse
+ um close to Skansen on Djurgården\, open until 18:00.
+GEO:59.328084;18.091370
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-9@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270508T190000
+DTEND:20270508T200000
+SUMMARY:Kryp In
+DESCRIPTION:Day 2. Regional Swedish dinner in Gamla Stan after crossing bac
+ k\; try husmanskost mains such as pytt i panna or sill. https://www.openst
+ reetmap.org/node/1778676726
+GEO:59.324670;18.070131
+URL:https://www.openstreetmap.org/node/1778676726
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-10@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270509T093000
+DTEND:20270509T103000
+SUMMARY:Drive the car to Vaxholm (~40 km via the Vaxholm Bridge)
+DESCRIPTION:Day 3. Own-car archipelago trip\, car only with no walking betw
+ een stops: leave the city early and park at Vaxholm for the fortress\; con
+ firm the seasonal open-air schedule for 9 May. https://www.stockholmtouris
+ m.org/archipelago-day-trip
+GEO:59.403056;18.359722
+URL:https://www.stockholmtourism.org/archipelago-day-trip
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-11@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270509T103000
+DTEND:20270509T120000
+SUMMARY:Vaxholm Fortress (Vaxholms fästning)
+DESCRIPTION:Day 3. 16th-century archipelago fortress guarding the sea entra
+ nce to Stockholm: historic halls\, cannon batteries and Cold War undergrou
+ nd installations. https://en.wikipedia.org/wiki/Vaxholm_Fortress
+GEO:59.403056;18.359722
+URL:https://en.wikipedia.org/wiki/Vaxholm_Fortress
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-12@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270509T140000
+DTEND:20270509T150000
+SUMMARY:Lunch near Vaxholm
+DESCRIPTION:Day 3. No sourced restaurant on Vaxholmen in the research\, so 
+ take a simple lunch at the fortress café/waterfront before the drive back
+  (car only\, no walking between stops).
+GEO:59.403056;18.359722
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-13@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270509T153000
+DTEND:20270509T163000
+SUMMARY:Drive back to the hotel and pick up the car
+DESCRIPTION:Day 3. Drive back by car to Södermalm\, collect the car and ha
+ ve a relaxed last evening\; grab a kanelbulle at a Södermalm café if the
+ re is time (car only\, no walking between stops).
+GEO:59.302780;18.087699
+END:VEVENT
+BEGIN:VEVENT
+UID:stockholm-2027-05-07-to-2027-05-09-14@trip-planner
+DTSTAMP:20261203T172910Z
+DTSTART:20270509T194000
+DTEND:20270509T204000
+SUMMARY:Depart from Stockholm
+DESCRIPTION:Day 3. Ferry with Viking Line\; see Getting there and back.
+END:VEVENT
+END:VCALENDAR

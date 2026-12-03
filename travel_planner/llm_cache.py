@@ -82,7 +82,7 @@ def _spellings(path: Path) -> list[str]:
 def replay_delay(item: dict) -> float:
     """Seconds to wait before a replayed answer: DEMO_PACE x an estimated real latency (0 = instant, default).
 
-    The estimate uses the recorded token counts (GPT OSS on Lehmus: roughly 1 s overhead, ~80 output tokens/s,
+    The estimate uses the recorded token counts (the recorded model on Lehmus: roughly 1 s overhead, ~80 output tokens/s,
     ~4000 prompt tokens/s), so a paced replay shows agents working in parallel like the live run did.
     """
     try:
@@ -128,7 +128,7 @@ class CachedLiteLlm(LiteLlm):
             if not response.partial:
                 final.append(response.model_dump(mode="json", exclude_none=True))
                 if not any(r.get("error_code") for r in final):
-                    # write BEFORE yielding: after a transfer or exit_loop ADK may stop reading this generator,
+                    # write BEFORE yielding: after a transfer or an escalation ADK may stop reading this generator,
                     # and code after the loop would never run (the first recording lost the concierge's save turn)
                     _cache.write(NAMESPACE, key, final)
             yield response

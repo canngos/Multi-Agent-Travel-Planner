@@ -1,0 +1,251 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Berlin
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-1@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T080000
+DTEND:20261230T090000
+SUMMARY:Arrive in Berlin
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/84u8phxkk2
+URL:https://kiwi.com/u/84u8phxkk2
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-2@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T110000
+DTEND:20261230T123000
+SUMMARY:Humboldt Forum (Stadtschloss)
+DESCRIPTION:Day 1. 2 h indoor warm-up: rebuilt Stadtschloss museums\, and t
+ he festive Lustgarten Christmas market still running into early January. h
+ ttps://www.humboldtforum.org/en/
+GEO:52.517032;13.401227
+URL:https://www.humboldtforum.org/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-3@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T133000
+DTEND:20261230T143000
+SUMMARY:Witty's Currywurst
+DESCRIPTION:Day 1. Lunch on the way: organic currywurst and fries\, Berlin'
+ s signature street food. https://en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.520242;13.388122
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-4@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T143000
+DTEND:20261230T160000
+SUMMARY:Fernsehturm (TV Tower) - rooftop fireworks view
+DESCRIPTION:Day 1. 30-45 min on the 203 m viewing platform\; 368 m tower an
+ d the best elevated view of the whole city skyline. http://www.tv-turm.de/
+ en
+GEO:52.520833;13.409444
+URL:http://www.tv-turm.de/en
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-5@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T160000
+DTEND:20261230T173000
+SUMMARY:Alexanderplatz (fireworks viewing)
+DESCRIPTION:Day 1. Stroll the big square past the Weltzeituhr\; this is you
+ r planned NYE fireworks base - note the city's ban on private fireworks in
+  parts of the square. https://travel2berlin.com/post/new-years-eve-berlin-
+ complete-guide
+GEO:52.521160;13.413310
+URL:https://travel2berlin.com/post/new-years-eve-berlin-complete-guide
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-6@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261230T183000
+DTEND:20261230T193000
+SUMMARY:Ständige Vertretung
+DESCRIPTION:Day 1. Dinner in the brewery: Flammekuchen and a couple of Rhen
+ ish beers before club day\; open until 01:00 as a back-up. https://en.wiki
+ voyage.org/wiki/Berlin/Mitte
+GEO:52.521200;13.385500
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-7@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T110000
+DTEND:20261231T123000
+SUMMARY:Memorial to the Murdered Jews of Europe
+DESCRIPTION:Day 2. 1-1.5 h walk through the 2\,711 slabs - open 24 h\, so i
+ t works as a slow\, cold NYE-morning indoor-ish refuge\; information centr
+ e runs a shortened Dec 31 window. http://www.stiftung-denkmal.de/en
+GEO:52.513938;13.378624
+URL:http://www.stiftung-denkmal.de/en
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-8@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T130000
+DTEND:20261231T140000
+SUMMARY:Curry Wolf am Brandenburger Tor
+DESCRIPTION:Day 2. Quick NYE lunch: the famous currywurst right by the Bran
+ denburg Gate - grab-and-go as most proper restaurants close early today. h
+ ttps://en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.517550;13.383400
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-9@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T143000
+DTEND:20261231T160000
+SUMMARY:Brandenburg Gate
+DESCRIPTION:Day 2. 45 min at the reunification symbol\; designated NYE fire
+ works viewing area\, but its perimeter is a fireworks ban zone - check ber
+ lin.de the week before. https://www.berlintourism.org/berlin-new-years-eve
+GEO:52.516272;13.377722
+URL:https://www.berlintourism.org/berlin-new-years-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-10@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T160000
+DTEND:20261231T173000
+SUMMARY:Potsdamer Platz (nightlife & fireworks)
+DESCRIPTION:Day 2. Early evening bar crawl in the club-premierscene heart -
+  the right move on a snowy\, rainy NYE\; it's also one of the main free pu
+ blic fireworks spots. https://www.berlintourism.org/berlin-new-years-eve
+GEO:52.509500;13.375800
+URL:https://www.berlintourism.org/berlin-new-years-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-11@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T193000
+DTEND:20261231T203000
+SUMMARY:Midtown Grill
+DESCRIPTION:Day 2. NYE dinner: old-school steakhouse\, a hearty meal before
+  midnight (book ahead - many restaurants close or cut hours on Silvester).
+  https://en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.510980;13.376460
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-12@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20261231T223000
+DTEND:20270101T000000
+SUMMARY:Tresor (Köpenicker Str. 70)
+DESCRIPTION:Day 2. Rang the NYE club night here: top industrial-techno venu
+ e in a former air-raid shelter near Ostbahnhof\, opens ~23:00-00:00\, cash
+  only\; the 2026 guides' most accessible alternative to Berghain. https://
+ berlin-enjoy.com/party/clubs/the-best-techno-clubs
+GEO:52.510000;13.412000
+URL:https://berlin-enjoy.com/party/clubs/the-best-techno-clubs
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-13@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270101T110000
+DTEND:20270101T120000
+SUMMARY:Slow New Year's Day along the Spree
+DESCRIPTION:Day 3. Public holiday with almost everything closed: hangover w
+ alk and snow along the Spree from the hotel to Holzmarkt instead of museum
+ s.
+GEO:52.508000;13.438550
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-14@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270101T130000
+DTEND:20270101T140000
+SUMMARY:Lunch near Holzmarkt
+DESCRIPTION:Day 3. NYE-day leftovers mean most kitchens are closed\, so gra
+ b what's open in the riverside quarter (no sourced restaurant in the resea
+ rch fits Jan 1).
+GEO:52.505000;13.434000
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-15@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270101T160000
+DTEND:20270101T173000
+SUMMARY:Oberbaumbrücke (fireworks over the Spree)
+DESCRIPTION:Day 3. 30 min at the double-decker brick bridge and former Wall
+  border crossing\; the water side is the post-Christmas mirror of the fire
+ works view. https://travel2berlin.com/post/new-years-eve-berlin-complete-g
+ uide
+GEO:52.509111;13.418889
+URL:https://travel2berlin.com/post/new-years-eve-berlin-complete-guide
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-16@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270101T180000
+DTEND:20270101T190000
+SUMMARY:Dinner near Holzmarkt
+DESCRIPTION:Day 3. Easy dinner as the few open bars and kiosks on the Spree
+  come back to life for Friday night.
+GEO:52.505000;13.434000
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-17@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270101T233000
+DTEND:20270102T010000
+SUMMARY:Kater Blau (Holzmarktstr. 25)
+DESCRIPTION:Day 3. Melodic-techno in the Holzmarkt riverside quarter\; terr
+ ace is winter-closed\, so it's fully indoor\; opens ~23:00-00:00\, €15-2
+ 0\, cash. https://www.berlin-escape.com/guides/berlin-techno-clubs-guide
+GEO:52.505000;13.434000
+URL:https://www.berlin-escape.com/guides/berlin-techno-clubs-guide
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-18@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270102T110000
+DTEND:20270102T120000
+SUMMARY:Slow last-morning walk around Friedrichshain
+DESCRIPTION:Day 4. Recover\, walk the neighbourhood\, and check the door of
+  Berghain on the way back\; the world's most famous techno club mostly run
+ s Fri-Sun/Mon nights\, so Sat is the reliable day - door policy is strict\
+ , bring cash and no phone. https://en.wikipedia.org/wiki/Berghain
+GEO:52.511000;13.443100
+URL:https://en.wikipedia.org/wiki/Berghain
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-19@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270102T130000
+DTEND:20270102T140000
+SUMMARY:Lunch near Berghain
+DESCRIPTION:Day 4. Quick bite near the club before the wait\; no sourced re
+ staurant from the research is close enough on this side of the Spree.
+GEO:52.511000;13.443100
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-20@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270102T150000
+DTEND:20270102T163000
+SUMMARY:Berghain
+DESCRIPTION:Day 4. The defining Berlin club night\, run from a former power
+  plant until sunrise - if the door lets you in\; entry is the trip's big t
+ icket (€40\, cash preferred). https://en.wikipedia.org/wiki/Berghain
+GEO:52.511000;13.443100
+URL:https://en.wikipedia.org/wiki/Berghain
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2026-12-30-to-2027-01-02-21@trip-planner
+DTSTAMP:20261203T154141Z
+DTSTART:20270102T193000
+DTEND:20270102T203000
+SUMMARY:Depart from Berlin
+DESCRIPTION:Day 4. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/pdzbs8xkk3
+URL:https://kiwi.com/u/pdzbs8xkk3
+END:VEVENT
+END:VCALENDAR

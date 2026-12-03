@@ -1,0 +1,174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Krakow
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-1@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T080500
+DTEND:20270517T090500
+SUMMARY:Arrive in Krakow
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/2nr2vdf2hz
+URL:https://kiwi.com/u/2nr2vdf2hz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-2@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T100000
+DTEND:20270517T110000
+SUMMARY:Main Market Square (Rynek Główny)
+DESCRIPTION:Day 1. The huge 13th-century square\; walk the ring of tenement
+ s under the drizzle — both major galleries in the square (Cloth Hall and
+  Czartoryski) are closed Mondays\, so the free arcade and exterior are the
+  day's Old Town anchor. https://en.wikipedia.org/wiki/Main_Square\,_Krak%C
+ 3%B3w
+GEO:50.061660;19.937222
+URL:https://en.wikipedia.org/wiki/Main_Square,_Krak%C3%B3w
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-3@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T110000
+DTEND:20270517T123000
+SUMMARY:Town Hall Tower
+DESCRIPTION:Day 1. The square's surviving medieval tower: climb to the obse
+ rvation deck and see the radio-synchronised clock — a proper indoor stop
+  in the drizzle (Mar-Oct Monday hours 10:30-14:00\, so it is open this Mon
+ day). https://www.muzeumkrakowa.pl/branches/town-hall-tower
+GEO:50.061470;19.936410
+URL:https://www.muzeumkrakowa.pl/branches/town-hall-tower
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-4@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T123000
+DTEND:20270517T133000
+SUMMARY:Polakowski
+DESCRIPTION:Day 1. Cafeteria-style Polish food a short walk into Kazimierz 
+ — quick lunch of pierogi or barszcz czerwony between drizzles. https://e
+ n.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+GEO:50.053291;19.947224
+URL:https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-5@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T143000
+DTEND:20270517T160000
+SUMMARY:St. Mary's Basilica
+DESCRIPTION:Day 1. The Brick Gothic basilica at the square's north-east cor
+ ner: the Veit Stoss altarpiece and Matejko murals (opens 12:00 on weekdays
+ \; the hourly 'Hejnał' trumpeter's call is from the taller tower). http:/
+ /www.mariacki.com/
+GEO:50.061660;19.939110
+URL:http://www.mariacki.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-6@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270517T183000
+DTEND:20270517T193000
+SUMMARY:Kuchnia u Doroty
+DESCRIPTION:Day 1. Home-style Kazimierz dinner: try the bigos or gołąbki 
+ with the soup of the day. https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazim
+ ierz
+GEO:50.052100;19.942800
+URL:https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-7@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T093000
+DTEND:20270518T110000
+SUMMARY:Wawel Royal Castle
+DESCRIPTION:Day 2. Timed-entry Renaissance and medieval castle\, the day's 
+ indoor anchor in the light rain. https://wawel.krakow.pl/en/what-to-see
+GEO:50.054010;19.935140
+URL:https://wawel.krakow.pl/en/what-to-see
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-8@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T114500
+DTEND:20270518T131500
+SUMMARY:Wawel Cathedral
+DESCRIPTION:Day 2. Gothic royal cathedral in the castle grounds: the Sigism
+ und Bells and the kings' crypts. https://www.katedra-wawelska.pl/en/
+GEO:50.054600;19.935500
+URL:https://www.katedra-wawelska.pl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-9@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T133000
+DTEND:20270518T143000
+SUMMARY:Marchewka z Groszkiem
+DESCRIPTION:Day 2. Traditional Polish lunch in Kazimierz\, about 10 minutes
+ ' walk from Wawel — order the pierogi and żurek. https://en.wikivoyage.
+ org/wiki/Krak%C3%B3w/Kazimierz
+GEO:50.050200;19.947500
+URL:https://en.wikivoyage.org/wiki/Krak%C3%B3w/Kazimierz
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-10@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T150000
+DTEND:20270518T161500
+SUMMARY:Remuh Synagogue
+DESCRIPTION:Day 2. Elegant Renaissance synagogue on Szeroka Street\, with R
+ abbi Rema's tomb in the adjoining 1535 cemetery. https://en.wikipedia.org/
+ wiki/Remah_Synagogue
+GEO:50.052672;19.947258
+URL:https://en.wikipedia.org/wiki/Remah_Synagogue
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-11@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T161500
+DTEND:20270518T174500
+SUMMARY:Old Synagogue
+DESCRIPTION:Day 2. Poland's oldest standing synagogue\, now a museum on Jew
+ ish Kraków\; closes 17:00. https://www.muzeumkrakowa.pl/branches/old-syna
+ gogue
+GEO:50.051390;19.948610
+URL:https://www.muzeumkrakowa.pl/branches/old-synagogue
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-12@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270518T180000
+DTEND:20270518T190000
+SUMMARY:Kapłony i Szczeżuje
+DESCRIPTION:Day 2. 1930s Jewish-Polish restaurant in Kazimierz closing the 
+ day of history\; no budget tier is claimed for it\, so dinner is covered b
+ y the standard daily food budget. https://kaplonyiszczezuje.pl/
+GEO:50.051500;19.946900
+URL:https://kaplonyiszczezuje.pl/
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-13@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270519T090000
+DTEND:20270519T103000
+SUMMARY:Oskar Schindler's Enamel Factory
+DESCRIPTION:Day 3. The museum in Schindler's real factory and the story of 
+ the 1\,200 Jews he saved\; shortened to about 1 h (opening at 09:00) becau
+ se the 12:30 flight means leaving for the airport by 10:00 — the recomme
+ nded 2.5 h visit is not possible this morning. https://muzeumkrakowa.pl/en
+ /branches/oskar-schindlers-enamel-factory
+GEO:50.047462;19.961621
+URL:https://muzeumkrakowa.pl/en/branches/oskar-schindlers-enamel-factory
+END:VEVENT
+BEGIN:VEVENT
+UID:krakow-2027-05-17-to-2027-05-19-14@trip-planner
+DTSTAMP:20261203T183003Z
+DTSTART:20270519T123000
+DTEND:20270519T133000
+SUMMARY:Depart from Krakow
+DESCRIPTION:Day 3. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/x48cnqjdp7
+URL:https://kiwi.com/u/x48cnqjdp7
+END:VEVENT
+END:VCALENDAR

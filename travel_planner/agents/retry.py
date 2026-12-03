@@ -1,4 +1,4 @@
-"""Retry after a malformed tool call (GPT OSS sometimes writes tool arguments that are not valid JSON).
+"""Retry after a malformed tool call (the LLM sometimes writes tool arguments that are not valid JSON).
 
 ADK's LiteLlm adapter drops such a call and marks the response MALFORMED_FUNCTION_CALL; the agent then ends
 without output (a live planner run ended this way and left no itinerary). These two callbacks give the model
@@ -8,7 +8,7 @@ another chance, the same way ADK's ReflectAndRetryModelPlugin does, but per agen
   request's tools_dict only, so it is never declared to the model;
 - `retry_malformed_call` (after-model) replaces the failed response with a call to that tool. ADK runs it and
   the model receives its reply: "your call was not run, call it again with valid JSON". At most
-  MAX_RETRIES per agent run (per review round for the critic and the reviser, which run up to three times in one
+  MAX_RETRIES per agent run (per review round for the critic and the itinerary writer, which run up to four times in one
   invocation).
 """
 import uuid
@@ -37,7 +37,7 @@ _TOOL = FunctionTool(func=tool_call_failed)
 
 def offer_retry_tool(callback_context, llm_request):
     """Before-model callback: makes the hidden retry tool callable, and lets a tool be called with "_" for "-" or
-    the other way round (GPT OSS called Kiwi's "search-flight" as "search_flight"). Aliases are only added to
+    the other way round (the LLM called Kiwi's "search-flight" as "search_flight"). Aliases are only added to
     the lookup table, never declared to the model."""
     tools = llm_request.tools_dict
     for name, tool in list(tools.items()):

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Mariehamn
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-1@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270604T160000
+DTEND:20270604T170000
+SUMMARY:Arrive in Mariehamn
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/7z9vbu95qc
+URL:https://kiwi.com/u/7z9vbu95qc
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-2@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270604T173000
+DTEND:20270604T184500
+SUMMARY:Tullarns äng
+DESCRIPTION:Day 1. Free Natura 2000 meadow and forest walk (with an old Bom
+ arsund cannon) just north-east of the centre\; the driest\, mildest day su
+ its the short nature outing. (Lunch was eaten on board/airport in Helsinki
+ \, as this is an arrival day.) https://visitaland.com/en/experience/sights
+ -excursions/mariehamn/
+GEO:60.094000;19.948300
+URL:https://visitaland.com/en/experience/sights-excursions/mariehamn/
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-3@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270604T184500
+DTEND:20270604T200000
+SUMMARY:Järsö cycling route
+DESCRIPTION:Day 1. Rental bikes from the stay\, an easy flat evening lap of
+  the Järsö-route coastline — the full ~20 km crossing to Järsö islan
+ d is the classic day cycle if you want more\; the route is free. https://n
+ orthtrotter.com/2016/07/31/cycling-aland-leg-4-sund-to-jarso-and-mariehamn
+GEO:60.094000;19.948300
+URL:https://northtrotter.com/2016/07/31/cycling-aland-leg-4-sund-to-jarso-a
+ nd-mariehamn
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-4@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270604T200000
+DTEND:20270604T210000
+SUMMARY:Pizza Diablo
+DESCRIPTION:Day 1. Well-regarded local pizzeria for a low-key dinner after 
+ the bike lap (open daily until 22:00). https://diablo.ax/
+GEO:60.100150;19.942540
+URL:https://diablo.ax/
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-5@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270605T100000
+DTEND:20270605T113000
+SUMMARY:Pommern
+DESCRIPTION:Day 2. Board the 1903 four-masted iron barque\, kept in her ori
+ ginal form in the harbour\; an indoor-leaning visit that suits the drizzle
+ . https://en.wikipedia.org/wiki/Pommern%20%28ship%29
+GEO:60.097360;19.925045
+URL:https://en.wikipedia.org/wiki/Pommern%20%28ship%29
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-6@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270605T130000
+DTEND:20270605T140000
+SUMMARY:Café Julius
+DESCRIPTION:Day 2. Central café\; order the local Åland pancake (Ålandsp
+ annkaka\, ~€5.50) with coffee. https://julle.ax/fi/
+GEO:60.099190;19.941890
+URL:https://julle.ax/fi/
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-7@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270605T141500
+DTEND:20270605T154500
+SUMMARY:Åland Museum and Åland Art Museum
+DESCRIPTION:Day 2. Two museums under one roof (prehistory to present plus r
+ egional art)\, open daily 10:00–17:00 — a good rainy-day stop. https:/
+ /www.museum.ax/en
+GEO:60.097150;19.944820
+URL:https://www.museum.ax/en
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-8@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270605T173000
+DTEND:20270605T183000
+SUMMARY:Hesburger Mariehamn
+DESCRIPTION:Day 2. Reliable low-budget Finnish fast-food burger for a cheap
+  dinner after the museums\; the evening after is kept free for rest (no re
+ searched indoor option is open 17:30–22:00 — the museums close by 17:0
+ 0). https://www.hesburger.com/restaurants?tid=167
+GEO:60.099080;19.943280
+URL:https://www.hesburger.com/restaurants?tid=167
+END:VEVENT
+BEGIN:VEVENT
+UID:mariehamn-2027-06-04-to-2027-06-06-9@trip-planner
+DTSTAMP:20261203T161807Z
+DTSTART:20270606T095000
+DTEND:20270606T105000
+SUMMARY:Depart from Mariehamn
+DESCRIPTION:Day 3. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/wydbfqphc4
+URL:https://kiwi.com/u/wydbfqphc4
+END:VEVENT
+END:VCALENDAR

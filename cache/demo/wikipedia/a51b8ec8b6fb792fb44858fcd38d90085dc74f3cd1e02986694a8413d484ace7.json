@@ -1,0 +1,41 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "list": "search",
+   "srsearch": "São Bento Palace, Lisbon",
+   "srlimit": 1,
+   "format": "json",
+   "formatversion": 2
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306653.5523934,
+ "response": {
+  "batchcomplete": true,
+  "continue": {
+   "sroffset": 1,
+   "continue": "-||"
+  },
+  "query": {
+   "searchinfo": {
+    "totalhits": 312
+   },
+   "search": [
+    {
+     "ns": 0,
+     "title": "São Bento Palace",
+     "pageid": 2665642,
+     "size": 8124,
+     "wordcount": 805,
+     "snippet": "The <span class=\"searchmatch\">São</span> <span class=\"searchmatch\">Bento</span> <span class=\"searchmatch\">Palace</span> (Portuguese: Palácio de <span class=\"searchmatch\">São</span> <span class=\"searchmatch\">Bento</span>, lit. &#039;<span class=\"searchmatch\">Palace</span> of Saint Benedict&#039;) is the seat of the Assembly of the Republic, the parliament of",
+     "timestamp": "2026-03-17T05:09:43Z"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1113273,
+     56.9504758
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Liberty Hotel",
+    "url": "https://www.booking.com/searchresults.html?ss=Liberty+Hotel%2C+Riga&checkin=2027-05-21&checkout=2027-05-23&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106812,
+     56.947127
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-21",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "House of the Blackheads",
+    "url": "https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106398,
+     56.948241
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-21",
+    "time": "18:00",
+    "kind": "restaurant",
+    "name": "Lido Alus sēta",
+    "url": "https://www.openstreetmap.org/node/3575097196"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.109444,
+     56.9475
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-21",
+    "time": "20:30",
+    "kind": "sight",
+    "name": "Old Town (Vecrīga) nightlife streets",
+    "url": "https://neontrails.com/latvia/rīga-party-districts-map"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.107852,
+     56.948798
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-21",
+    "time": "22:00",
+    "kind": "bar",
+    "name": "O'Paps Pub",
+    "url": "https://www.openstreetmap.org/node/1826026292"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.108517,
+     56.95961
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Riga Art Nouveau Centre (Alberta iela 12)",
+    "url": "https://jugendstils.riga.lv/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.105671,
+     56.950008
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Key to Riga",
+    "url": "https://www.openstreetmap.org/node/445460372"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106792,
+     56.946764
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Museum of the Occupation of Latvia",
+    "url": "https://okupacijasmuzejs.lv/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.104944,
+     56.950063
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "17:30",
+    "kind": "sight",
+    "name": "Art Museum Riga Bourse",
+    "url": "https://opentripmap.com/en/card/R9248240"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.105664,
+     56.94851
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "Neiburgs",
+    "url": "https://www.openstreetmap.org/node/3172202148"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106669,
+     56.948772
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-05-22",
+    "time": "20:30",
+    "kind": "bar",
+    "name": "Victory Pub",
+    "url": "https://www.openstreetmap.org/node/4583709876"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.114904,
+     56.94371
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-05-23",
+    "time": "08:30",
+    "kind": "sight",
+    "name": "Riga Central Market",
+    "url": "https://en.wikipedia.org/wiki/Riga_Central_Market"
+   }
+  }
+ ]
+}

@@ -320,6 +320,56 @@ def confirmation_warnings(brief: TripBrief) -> str:
     return text
 
 
+def _last_concierge_text(tool_context) -> str:
+    """The concierge's last message before this turn: the one the user has just answered ("" if the last
+    message came from another agent, e.g. the reviewed plan, or there is none)."""
+    for event in reversed(getattr(getattr(tool_context, "session", None), "events", None) or []):
+        if event.invocation_id == tool_context.invocation_id or event.author == "user":
+            continue
+        text = "".join(p.text or "" for p in (event.content.parts if event.content else None) or [])
+        if text.strip():
+            return text if event.author == "concierge" else ""
+    return ""
+
+
+_NUMBER = r"(?<![\d.,]){}(?![\d]|[.,]\d)"
+
+
+def _shows_number(text: str, n: float) -> bool:
+    """`n` written as a whole number, with or without a thousands separator (1200, 1,200, 1 200, 1.200)."""
+    digits = f"{round(n)}"
+    pattern = digits if len(digits) < 4 else rf"{digits[:-3]}[ ,.  ]?{digits[-3:]}"
+    return re.search(_NUMBER.format(pattern), text) is not None
+
+
+def _shows_date(text: str, d: date) -> bool:
+    """`d` in a casefolded summary: ISO, or the day next to its month ("12 may", "12-14 may", "may 12",
+    "may 12-14") and the year somewhere."""
+    if d.isoformat() in text:
+        return True
+    day, mon, dash = rf"0?{d.day}(?:st|nd|rd|th)?", rf"{_MONTHS[d.month - 1]}[a-z]*\.?", r"\s*[-–—]\s*"
+    near = (rf"(?<![\d.,]){day}(?:{dash}\d{{1,2}}(?:st|nd|rd|th)?)?\s+{mon}"
+            rf"|\b{mon}\s+{day}(?!\d)|\b{mon}\s+\d{{1,2}}(?:st|nd|rd|th)?{dash}{day}(?!\d)")
+    return re.search(near, text) is not None and str(d.year) in text
+
+
+def _summary_shows(text: str, brief: TripBrief) -> bool:
+    """Did this message show the user the brief's key details: destination, origin, both dates, the number of
+    travellers and the total budget? Some models (Qwen3.8-27B) write the summary themselves and call
+    save_trip_brief only after the user's "yes"; then that summary is what the user confirmed."""
+    t = text.casefold()
+    travellers = rf"(?:travell?er|adult|people|person|guest|friend|of us)[^\n\d]{{0,20}}{brief.travellers}(?!\d)" \
+                 rf"|(?<!\d){brief.travellers}\s*(?:travell?er|adult|people|person|guest|friend|of us)"
+    return bool(t) and all((
+        brief.destination.casefold() in t,
+        brief.origin.casefold() in t,
+        _shows_date(t, brief.start_date),
+        _shows_date(t, brief.end_date),
+        re.search(travellers, t) or (brief.travellers == 1 and re.search(r"\b(?:solo|alone|just you)\b", t)),
+        brief.total_budget_eur is None or _shows_number(t, brief.total_budget_eur),
+    ))
+
+
 def require_confirmation(tool, args, tool_context):
     """Before-tool callback: save_trip_brief only saves details the user saw and confirmed in a later turn,
     and the planning pipeline only starts in the turn in which the brief was saved.
@@ -327,7 +377,9 @@ def require_confirmation(tool, args, tool_context):
     The first save_trip_brief call of a turn validates the details (so the user never confirms an impossible
     brief), stores them as pending and answers "needs_confirmation". A call in a later invocation (the user has
     replied) with the same details goes through: every field counts, including coordinates (Paris, France is not
-    Paris, Texas), country and interests; omitted fields count as their defaults.
+    Paris, Texas), country and interests; omitted fields count as their defaults. A first call also goes through
+    when the concierge's previous message, which the user has answered, already showed the key details
+    (_summary_shows), so the user is not asked twice.
     transfer_to_agent is refused unless save_trip_brief returned "ok" in this invocation: in a live run the
     concierge restarted the pipeline on a follow-up question, and the research agents, given only that
     question, overwrote the research with empty results.
@@ -344,9 +396,10 @@ def require_confirmation(tool, args, tool_context):
     if name != "save_trip_brief":
         return None
     try:
-        shown = _shown(check_brief(args))
+        brief = check_brief(args)
     except ToolError as exc:
         return {"status": "error", "reason": str(exc)}
+    shown = _shown(brief)
     if scoped_save(tool_context.state, shown, tool_context.invocation_id):  # a change confirmed this turn
         tool_context.state[PENDING_KEY] = None
         return None
@@ -354,8 +407,10 @@ def require_confirmation(tool, args, tool_context):
     if pending and pending.get("invocation_id") != tool_context.invocation_id and _same_brief(pending.get("brief"), shown):
         tool_context.state[PENDING_KEY] = None
         return None
+    if _summary_shows(_last_concierge_text(tool_context), brief):  # the user confirmed the concierge's own summary
+        tool_context.state[PENDING_KEY] = None
+        return None
     tool_context.state[PENDING_KEY] = {"invocation_id": tool_context.invocation_id, "brief": shown}
-    brief = check_brief(args)
     reason = ("Not saved yet. Show the user a short summary of these details and ask them to confirm. "
               "When they confirm in their next message, call save_trip_brief again with exactly the same arguments. "
               + trip_length_sentence(brief))

@@ -1,0 +1,7 @@
+
+>>> USER: I want 45 days in Lisbon from 1 March to 14 April 2027, alone, from Helsinki, budget 6000 euros.
+[  15.6s] <<< CONCIERGE:
+I can't plan that trip as described: 45 days is well beyond what works well here — trips of 2–10 days are what the planning team does well (3, 5 or 7 are typical). Could you give me a shorter window inside 1 March – 14 April 2027, e.g. 5 or 7 days? Once I have exact dates, I'll confirm the brief with you.
+
+
+=== done in 15.6 s, 0 tool calls, errors=[]

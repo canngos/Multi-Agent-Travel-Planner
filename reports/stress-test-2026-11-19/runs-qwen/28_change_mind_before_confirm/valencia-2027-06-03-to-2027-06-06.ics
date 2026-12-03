@@ -1,0 +1,229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Valencia
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-1@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270603T161500
+DTEND:20270603T170000
+SUMMARY:Arrive in Valencia
+DESCRIPTION:Day 1. Flight with Finnair\, Wizz Air Malta\; see Getting there
+  and back. https://kiwi.com/u/ggz92cpxb6
+URL:https://kiwi.com/u/ggz92cpxb6
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-2@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270603T170000
+DTEND:20270603T183000
+SUMMARY:Catedral de Santa Maria de València
+DESCRIPTION:Day 1. Valencian Gothic cathedral\; last admission is 17:45 (45
+  min before the 18:30 close)\, so this slot is tight - take the metro stra
+ ight from the airport and head for the door\, and drop the paid interior i
+ f the transfer runs late. https://catedraldevalencia.es/
+GEO:39.475600;-0.375060
+URL:https://catedraldevalencia.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-3@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270603T203000
+DTEND:20270603T213000
+SUMMARY:Bodega La Rentaora
+DESCRIPTION:Day 1. Creative high-quality tapas (€7-10 per tapa plus a dri
+ nk) for an easy dinner after travel\; open from 20:00 on weekdays. https:/
+ /en.wikivoyage.org/wiki/Valencia
+GEO:39.477790;-0.380250
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-4@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T093000
+DTEND:20270604T103000
+SUMMARY:L'Umbracle
+DESCRIPTION:Day 2. Free botanical garden and sculpture promenade to cool of
+ f in the morning. http://www.cac.es/umbracle/
+GEO:39.455200;-0.353800
+URL:http://www.cac.es/umbracle/
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-5@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T103000
+DTEND:20270604T120000
+SUMMARY:L'Oceanogràfic
+DESCRIPTION:Day 2. Europe's largest oceanarium: walk-through shark tunnel\,
+  dolphinarium and bird aviary\; fills most of the morning. https://www.oce
+ anografic.org/en/
+GEO:39.453100;-0.347200
+URL:https://www.oceanografic.org/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-6@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T130000
+DTEND:20270604T140000
+SUMMARY:Alquería del Pou
+DESCRIPTION:Day 2. Traditional Valencian rice dishes right by the complex -
+  order paella valenciana or fideuà (mains €12-20). https://en.wikivoyag
+ e.org/wiki/Valencia
+GEO:39.450480;-0.353340
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-7@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T160000
+DTEND:20270604T173000
+SUMMARY:Museu de les Ciències Príncep Felip
+DESCRIPTION:Day 2. Whale-skeleton science museum\; interactive exhibits ove
+ r three floors. http://www.cac.es/en/museu-de-les-ciencies.html
+GEO:39.455800;-0.351600
+URL:http://www.cac.es/en/museu-de-les-ciencies.html
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-8@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T183000
+DTEND:20270604T200000
+SUMMARY:Ciutat de les Arts i les Ciències
+DESCRIPTION:Day 2. Wander the Calatrava/Candela complex and admire the arch
+ itecture as the light goes golden (free to walk around). https://en.wikipe
+ dia.org/wiki/City_of_Arts_and_Sciences
+GEO:39.454200;-0.350000
+URL:https://en.wikipedia.org/wiki/City_of_Arts_and_Sciences
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-9@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270604T203000
+DTEND:20270604T213000
+SUMMARY:Taberna Comer Beber Amar
+DESCRIPTION:Day 2. Paella\, fideuà and meat/seafood mains with a good wine
+  list\; set menu €24. https://en.wikivoyage.org/wiki/Valencia
+GEO:39.463350;-0.357790
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-10@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T100000
+DTEND:20270605T113000
+SUMMARY:Museu Nacional de Ceràmica
+DESCRIPTION:Day 3. Baroque palace with Moorish tiles\, stagecoaches and six
+  Picasso-designed plates (closes 14:00 on Saturday). http://www.mecd.gob.e
+ s/mnceramica/en/home.html
+GEO:39.472550;-0.374810
+URL:http://www.mecd.gob.es/mnceramica/en/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-11@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T133000
+DTEND:20270605T143000
+SUMMARY:Restaurante Navarro
+DESCRIPTION:Day 3. Classic Mediterranean set menu (€22) using Mercat Cent
+ ral ingredients\; Saturday lunch service starts at 13:30 - expect a short 
+ wait for the table in the hour after the museum. https://en.wikivoyage.org
+ /wiki/Valencia
+GEO:39.469310;-0.378030
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-12@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T160000
+DTEND:20270605T171500
+SUMMARY:Llotja de la Seda
+DESCRIPTION:Day 3. UNESCO-listed late Valencian Gothic Silk Exchange: Hall 
+ of Columns\, Golden Chamber and Patio of Oranges (Saturday afternoon close
+ s 19:00). https://en.wikipedia.org/wiki/Lonja_de_la_Seda
+GEO:39.474410;-0.378430
+URL:https://en.wikipedia.org/wiki/Lonja_de_la_Seda
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-13@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T171500
+DTEND:20270605T180000
+SUMMARY:Església de Sant Nicolau
+DESCRIPTION:Day 3. 15th-century Gothic church with fully restored 17th-cent
+ ury vault frescoes - a good rainy-day interior (Saturday closes 18:30). ht
+ tp://sannicolasvalencia.com/
+GEO:39.476130;-0.378810
+URL:http://sannicolasvalencia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-14@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T180000
+DTEND:20270605T193000
+SUMMARY:Micalet
+DESCRIPTION:Day 3. Climb the cathedral's 51 m bell tower for a (sheltered) 
+ view\; second daily session 16:30-19:00. http://www.catedraldevalencia.es/
+ en/miguelete-torre.php
+GEO:39.475290;-0.375600
+URL:http://www.catedraldevalencia.es/en/miguelete-torre.php
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-15@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270605T203000
+DTEND:20270605T213000
+SUMMARY:Tasca Ángel
+DESCRIPTION:Day 3. Tiny packed tapas bar - grilled sardines in garlic-infus
+ ed olive oil and gambas al ajillo for the evening. https://en.wikivoyage.o
+ rg/wiki/Valencia
+GEO:39.474860;-0.377660
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-16@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270606T090000
+DTEND:20270606T100000
+SUMMARY:Monestir de Sant Miquel dels Reis
+DESCRIPTION:Day 4. 16th-century Renaissance monastery (an early model for E
+ l Escorial)\; Sunday guided tour at 12:00 - book the slot and meet the gui
+ de. https://bv.gva.es/va/visites
+GEO:39.499310;-0.369090
+URL:https://bv.gva.es/va/visites
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-17@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270606T100000
+DTEND:20270606T113000
+SUMMARY:Torres de Serranos
+DESCRIPTION:Day 4. 1392 medieval city gate with city views\; Sunday is the 
+ last sight on the route before packing up. https://www.openstreetmap.org/w
+ ay/9281502
+GEO:39.479200;-0.376010
+URL:https://www.openstreetmap.org/way/9281502
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-18@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270606T113000
+DTEND:20270606T121500
+SUMMARY:Mercat de Colón
+DESCRIPTION:Day 4. Modernist 1916 market building - graze on tapas and coff
+ ee\; free classical music concerts every Sunday at noon. https://en.wikivo
+ yage.org/wiki/Valencia
+GEO:39.468900;-0.368400
+URL:https://en.wikivoyage.org/wiki/Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:valencia-2027-06-03-to-2027-06-06-19@trip-planner
+DTSTAMP:20261203T183729Z
+DTSTART:20270606T180000
+DTEND:20270606T190000
+SUMMARY:Depart from Valencia
+DESCRIPTION:Day 4. Flight with Lufthansa\; see Getting there and back. http
+ s://kiwi.com/u/zwgns8t2bx
+URL:https://kiwi.com/u/zwgns8t2bx
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,50 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "titles": "Pantheon",
+   "redirects": 1,
+   "format": "json",
+   "formatversion": 2,
+   "prop": "extracts|coordinates|description|info|pageprops",
+   "exintro": 1,
+   "explaintext": 1,
+   "inprop": "url",
+   "ppprop": "disambiguation"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306684.4768336,
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 23814,
+     "ns": 0,
+     "title": "Pantheon",
+     "extract": "Pantheon may refer to:\n\nPantheon (religion), a set of gods belonging to a particular religion or tradition, and a temple or sacred building\nPantheon, Rome, Italy, a Catholic church and former Roman temple\nPantheon may also refer to:",
+     "description": "Topics referred to by the same term",
+     "descriptionsource": "local",
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-07T19:45:57Z",
+     "lastrevid": 1376201097,
+     "length": 4077,
+     "fullurl": "https://en.wikipedia.org/wiki/Pantheon",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Pantheon&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Pantheon",
+     "pageprops": {
+      "disambiguation": ""
+     }
+    }
+   ]
+  }
+ }
+}

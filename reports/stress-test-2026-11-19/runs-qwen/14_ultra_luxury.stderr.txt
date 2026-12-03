@@ -1,0 +1,150 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T15:43:47.933Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T15:43:47.934Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T15:43:47.935Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T15:43:47.941Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Monaco, Monaco",
+    "checkin": "2027-05-21",
+    "checkout": "2027-05-24",
+    "adults": 2,
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:43:47.941Z] [INFO] Geocoding location via Photon: {
+  "location": "Monaco, Monaco"
+}
+[2026-12-03T15:43:48.317Z] [INFO] Photon selected feature: {
+  "location": "Monaco, Monaco",
+  "type": "country",
+  "name": "Monaco",
+  "country": "Monaco",
+  "hasExtent": true
+}
+[2026-12-03T15:43:48.317Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Monaco, Monaco",
+  "coords": {
+    "sw_lat": "43.4165358",
+    "ne_lat": "43.8519173",
+    "sw_lng": "7.3090279",
+    "ne_lng": "7.6329917",
+    "displayName": "Monaco"
+  }
+}
+[2026-12-03T15:43:48.317Z] [INFO] Performing Airbnb search: {
+  "location": "Monaco, Monaco",
+  "checkin": "2027-05-21",
+  "checkout": "2027-05-24",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:43:49.689Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:43:49.689Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1748ms",
+  "success": true
+}
+[2026-12-03T15:44:23.769Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Beausoleil, Monaco",
+    "checkin": "2027-05-21",
+    "checkout": "2027-05-24",
+    "adults": 2,
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:44:23.770Z] [INFO] Geocoding location via Photon: {
+  "location": "Beausoleil, Monaco"
+}
+[2026-12-03T15:44:23.980Z] [INFO] Photon selected feature: {
+  "location": "Beausoleil, Monaco",
+  "type": "street",
+  "name": "Avenue Prince Rainier III Monaco",
+  "country": "France",
+  "hasExtent": true
+}
+[2026-12-03T15:44:23.980Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Beausoleil, Monaco",
+  "coords": {
+    "sw_lat": "43.6348547",
+    "ne_lat": "43.8356741",
+    "sw_lng": "7.3127364",
+    "ne_lng": "7.5131196",
+    "displayName": "Avenue Prince Rainier III Monaco"
+  }
+}
+[2026-12-03T15:44:23.980Z] [INFO] Performing Airbnb search: {
+  "location": "Beausoleil, Monaco",
+  "checkin": "2027-05-21",
+  "checkout": "2027-05-24",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:44:25.100Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:44:25.100Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1331ms",
+  "success": true
+}
+[2026-12-03T15:44:47.465Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "checkin": "2027-05-21",
+    "checkout": "2027-05-24",
+    "adults": 2,
+    "location": "Roquebrune-Cap-Martin, Monaco",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:44:47.465Z] [INFO] Geocoding location via Photon: {
+  "location": "Roquebrune-Cap-Martin, Monaco"
+}
+[2026-12-03T15:44:47.743Z] [INFO] Photon selected feature: {
+  "location": "Roquebrune-Cap-Martin, Monaco",
+  "type": "locality",
+  "name": "Monaco Country Park",
+  "country": "France",
+  "hasExtent": true
+}
+[2026-12-03T15:44:47.744Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Roquebrune-Cap-Martin, Monaco",
+  "coords": {
+    "sw_lat": "43.6524893",
+    "ne_lat": "43.8530690",
+    "sw_lng": "7.3421922",
+    "ne_lng": "7.5443743",
+    "displayName": "Monaco Country Park"
+  }
+}
+[2026-12-03T15:44:47.744Z] [INFO] Performing Airbnb search: {
+  "location": "Roquebrune-Cap-Martin, Monaco",
+  "checkin": "2027-05-21",
+  "checkout": "2027-05-24",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:44:48.796Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:44:48.797Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1332ms",
+  "success": true
+}
+tool search_serpapi_flights failed: SerpApi: Google Flights hasn't returned any results for this query.
+tool search_serpapi_flights failed: SerpApi: Google Flights hasn't returned any results for this query.

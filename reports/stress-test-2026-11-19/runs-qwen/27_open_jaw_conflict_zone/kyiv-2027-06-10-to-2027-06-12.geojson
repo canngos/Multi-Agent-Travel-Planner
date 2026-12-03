@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.528771,
+     50.436285
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Arena Summit Apart Hotel",
+    "url": "https://www.booking.com/searchresults.html?ss=Arena+Summit+Apart+Hotel%2C+Kyiv&checkin=2027-06-10&checkout=2027-06-12&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.513056,
+     50.448333
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 3,
+    "date": "2027-06-12",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Golden Gate",
+    "url": "https://st-sophia.org.ua/en/museums-en/golden-gate-en/golden-gate/"
+   }
+  }
+ ]
+}

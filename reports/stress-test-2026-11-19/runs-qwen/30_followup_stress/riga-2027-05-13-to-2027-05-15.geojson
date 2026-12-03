@@ -1,0 +1,362 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1113273,
+     56.9504758
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Liberty Hotel",
+    "url": "https://www.booking.com/searchresults.html?ss=Liberty+Hotel%2C+Riga&checkin=2027-05-13&checkout=2027-05-15&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.114904,
+     56.94371
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Riga Central Market",
+    "url": "https://en.wikipedia.org/wiki/Riga_Central_Market"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.109444,
+     56.9475
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "12:00",
+    "kind": "sight",
+    "name": "St. Peter's Church",
+    "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Riga"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1077,
+     56.94637
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Folkklubs Ala",
+    "url": "https://www.riga-trip.com/guides/riga-restaurants-where-locals-eat"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1094,
+     56.9481
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Museum of Decorative Arts and Design",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106917,
+     56.947139
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "16:10",
+    "kind": "sight",
+    "name": "House of the Blackheads",
+    "url": "https://en.wikipedia.org/wiki/House_of_the_Blackheads_(Riga)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106398,
+     56.948241
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 1,
+    "date": "2027-05-13",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Lido Alus sēta",
+    "url": "https://www.lido.lv/en/contacts/lido-alus-seta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.10223,
+     56.948991
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "09:00",
+    "kind": "cafe",
+    "name": "Moltto Coffee",
+    "url": "https://www.openstreetmap.org/node/4795470033"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.108517,
+     56.95961
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Riga Art Nouveau Centre",
+    "url": "https://en.wikipedia.org/wiki/Art_Nouveau_architecture_in_Riga"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.105671,
+     56.950008
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Key to Riga",
+    "url": "https://www.openstreetmap.org/node/445460372"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.11307,
+     56.95578
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Latvian National Museum of Art",
+    "url": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.113222,
+     56.951556
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "16:45",
+    "kind": "sight",
+    "name": "Freedom Monument",
+    "url": "https://en.wikipedia.org/wiki/Freedom_Monument"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1105,
+     56.9516
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "17:30",
+    "kind": "sight",
+    "name": "Alberta iela Art Nouveau buildings",
+    "url": "https://en.wikivoyage.org/wiki/Riga/Centrs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.10986,
+     56.94586
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 2,
+    "date": "2027-05-14",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Milda",
+    "url": "https://skydive.lv/en/blogs/articles/best-restaurants-riga-2026"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.105904,
+     56.948891
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-05-15",
+    "time": "07:00",
+    "kind": "cafe",
+    "name": "Lapsa",
+    "url": "https://www.openstreetmap.org/node/4805302121"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.124212,
+     56.958168
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 3,
+    "date": "2027-05-15",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "KGB Building (Corner House)",
+    "url": "https://en.wikivoyage.org/wiki/Riga/Centrs"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.10468,
+     56.950645
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 3,
+    "date": "2027-05-15",
+    "time": "12:00",
+    "kind": "cafe",
+    "name": "Parunāsim",
+    "url": "https://www.openstreetmap.org/node/4530036495"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106364,
+     56.947092
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 3,
+    "date": "2027-05-15",
+    "time": "13:30",
+    "kind": "sight",
+    "name": "Museum of the Occupation of Latvia",
+    "url": "https://en.wikipedia.org/wiki/Museum_of_the_Occupation_of_Latvia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.105103,
+     56.950089
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 3,
+    "date": "2027-05-15",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "Art Museum Riga Bourse",
+    "url": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Istanbul
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-1@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270512T145000
+DTEND:20270512T155000
+SUMMARY:Arrive in Istanbul
+DESCRIPTION:Day 1. Flight with airBaltic\; see Getting there and back. http
+ s://kiwi.com/u/t994tnubxh
+URL:https://kiwi.com/u/t994tnubxh
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-2@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270512T170000
+DTEND:20270512T183000
+SUMMARY:Basilica Cistern
+DESCRIPTION:Day 1. Underground cistern of 336 columns with lighting and sou
+ nd\; a good way to ease into the trip indoors. Closed Wednesdays at some m
+ useums are not a problem here - it is open daily 09:00-18:30\, so enter be
+ fore closing. https://www.yerebatan.com/en
+GEO:41.008100;28.977800
+URL:https://www.yerebatan.com/en
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-3@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270512T190000
+DTEND:20270512T200000
+SUMMARY:Lunch/dinner near Sultanahmet
+DESCRIPTION:Day 1. No vegan-confirmed restaurant sits in Sultanahmet\; eat 
+ vegan meze (sarma\, dolma\, mercimek çorbası) at an esnaf lokanta that c
+ an serve a plant-based menu\, alcohol-free.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-4@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270513T093000
+DTEND:20270513T110000
+SUMMARY:Turkish and Islamic Arts Museum
+DESCRIPTION:Day 2. İznik tiles\, carpets and calligraphy in the 1524 vizie
+ r's palace - a strong indoor pick for the drizzly day. https://en.wikipedi
+ a.org/wiki/Turkish_and_Islamic_Arts_Museum
+GEO:41.006280;28.974915
+URL:https://en.wikipedia.org/wiki/Turkish_and_Islamic_Arts_Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-5@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270513T120000
+DTEND:20270513T130000
+SUMMARY:Lunch near Sultanahmet
+DESCRIPTION:Day 2. Vegetable-forward vegan lunch: mercimek çorbası plus k
+ arnıyarık-style aubergine or dolma\, alcohol-free.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-6@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270513T133000
+DTEND:20270513T150000
+SUMMARY:Sultanahmet (Blue) Mosque
+DESCRIPTION:Day 2. Step shoeless into the blue-tiled hall under the great d
+ ome\; enter via the SW courtyard and avoid prayer times. http://www.sultan
+ ahmetcami.org/
+GEO:41.005400;28.976800
+URL:http://www.sultanahmetcami.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-7@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270513T153000
+DTEND:20270513T170000
+SUMMARY:Little Hagia Sophia (Church of Saints Sergius and Bacchus)
+DESCRIPTION:Day 2. The small\, far less crowded 6th-century rotunda-mosque 
+ with fine marble details\, right beside the square. https://littlehagiasop
+ hia.com/
+GEO:41.002800;28.971900
+URL:https://littlehagiasophia.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-8@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270513T190000
+DTEND:20270513T200000
+SUMMARY:Dinner near Sultanahmet
+DESCRIPTION:Day 2. Vegetarian/vegan lokanta or Vegan Community Kitchen (cen
+ tral\, quick and cheap) - plant-based meze and sarma\, alcohol-free\; veri
+ fy opening first. https://vegnews.com/why-istanbul-is-a-must-visit-for-veg
+ ans
+URL:https://vegnews.com/why-istanbul-is-a-must-visit-for-vegans
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-9@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270514T093000
+DTEND:20270514T110000
+SUMMARY:Grand Bazaar (Kapalıçarşı)
+DESCRIPTION:Day 3. 61 covered streets\, 4\,000+ shops - the core bazaar int
+ erest\, and a natural indoor day since it is open Mo-Sa 09:00-19:00 (Frida
+ y included). https://en.wikipedia.org/wiki/Grand_Bazaar\,_Istanbul
+GEO:41.010620;28.968189
+URL:https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-10@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270514T130000
+DTEND:20270514T140000
+SUMMARY:Lunch near Grand Bazaar
+DESCRIPTION:Day 3. Kuru fasulye (white beans in tomato sauce) and sarma fro
+ m a halal esnaf lokanta\, vegan and alcohol-free.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-11@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270514T150000
+DTEND:20270514T163000
+SUMMARY:Çemberlitaş Hammam
+DESCRIPTION:Day 3. The traditional hammam interest: classic 1584 Sinan-era 
+ scrub and foam session\; arrive ~1.5 h before dinner to finish and freshen
+  up. Closed for prayer at midday\, so the afternoon slot is safe. https://
+ en.wikipedia.org/wiki/%C3%87emberlita%C5%9F_Hamam
+GEO:41.008542;28.971624
+URL:https://en.wikipedia.org/wiki/%C3%87emberlita%C5%9F_Hamam
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-12@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270514T163000
+DTEND:20270514T180000
+SUMMARY:Rüstem Pasha Mosque
+DESCRIPTION:Day 3. A quiet Sinan-built 1564 mosque whose interior is covere
+ d in peak-period İznik tiles - a short\, free walking break after the ham
+ mam that keeps the mosques interest going. https://en.wikivoyage.org/wiki/
+ Istanbul/Historical_Peninsula
+GEO:41.017600;28.968800
+URL:https://en.wikivoyage.org/wiki/Istanbul/Historical_Peninsula
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-13@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270514T193000
+DTEND:20270514T203000
+SUMMARY:Dinner near Sultanahmet
+DESCRIPTION:Day 3. Back at the hotel: vegan Turkish dinner (dolma\, sarma\,
+  mantı with a plant-based drizzle)\, alcohol-free.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-14@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270515T093000
+DTEND:20270515T110000
+SUMMARY:Topkapı Palace
+DESCRIPTION:Day 4. The sultans' four-centuries-old palace with Harem\, Stat
+ e Treasury and Bosphorus views\; open Wed-Mon so Saturday is fine\, allow 
+ ~2 h. (Note: Saturday 15 May is the Kurban Bayramı eve\, a half-holiday\,
+  so expect crowds.) https://en.wikipedia.org/wiki/Topkapı_Palace
+GEO:41.013000;28.984000
+URL:https://en.wikipedia.org/wiki/Topkapı_Palace
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-15@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270515T120000
+DTEND:20270515T130000
+SUMMARY:Lunch near Topkapı
+DESCRIPTION:Day 4. Vegan lunch in the Süleymaniye quarter: mercimek çorba
+ sı and vegetable dolma\, alcohol-free.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-16@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270515T140000
+DTEND:20270515T153000
+SUMMARY:Hagia Sophia Grand Mosque
+DESCRIPTION:Day 4. The 537 AD domed masterpiece\, again a working mosque - 
+ dress modestly and plan around prayer times\; the ~2.5 h slot fits inside 
+ the OSM 09:00-19:30 window. https://ayasofyacamii.gov.tr/
+GEO:41.008500;28.979900
+URL:https://ayasofyacamii.gov.tr/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-17@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270515T160000
+DTEND:20270515T173000
+SUMMARY:Süleymaniye Mosque
+DESCRIPTION:Day 4. Sinan's hilltop külliye with views over the Golden Horn
+ \; arrive 16:00 to leave by ~16:55\, safely inside the 17:00 Saturday clos
+ e\, and skip the cemetery if short on time. http://www.suleymaniyecamii.or
+ g/
+GEO:41.016100;28.963900
+URL:http://www.suleymaniyecamii.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-18@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270515T190000
+DTEND:20270515T200000
+SUMMARY:Dinner near Süleymaniye
+DESCRIPTION:Day 4. Vegan dinner before the Eid: plant-based meze and kuru f
+ asulye\, alcohol-free\; many restaurants may close early on the Bayram eve
+ \, so book ahead.
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-19@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270516T100000
+DTEND:20270516T113000
+SUMMARY:Zeyrek Çinili Hamam
+DESCRIPTION:Day 5. The second hammam interest on a rainy last morning: a Si
+ nan-designed 16th-century tiled bath above a Byzantine cistern\; a 1.5 h s
+ ession ends by 11:30\, and the M2 from Zeyrek to IST takes ~75-90 min\, so
+  depart the area by 11:45 to make the 13:05 airport cut-off (Kurban Bayram
+ ı day 1\, so the city is lively - book the slot in advance). https://zeyr
+ ekcinilihamam.com/en/
+GEO:41.018022;28.956539
+URL:https://zeyrekcinilihamam.com/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:istanbul-2027-05-12-to-2027-05-16-20@trip-planner
+DTSTAMP:20261203T155038Z
+DTSTART:20270516T153500
+DTEND:20270516T163500
+SUMMARY:Depart from Istanbul
+DESCRIPTION:Day 5. Flight with airBaltic\; see Getting there and back. http
+ s://kiwi.com/u/f94ns4up2n
+URL:https://kiwi.com/u/f94ns4up2n
+END:VEVENT
+END:VCALENDAR

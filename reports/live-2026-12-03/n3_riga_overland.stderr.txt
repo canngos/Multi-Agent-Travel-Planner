@@ -1,0 +1,90 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T14:35:31.365Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T14:35:31.366Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T14:35:31.366Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T14:35:31.373Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-21",
+    "checkout": "2027-05-23",
+    "location": "Vecrīga, Riga, Latvia"
+  }
+}
+[2026-12-03T14:35:31.374Z] [INFO] Geocoding location via Photon: {
+  "location": "Vecrīga, Riga, Latvia"
+}
+[2026-12-03T14:35:31.861Z] [INFO] Photon selected feature: {
+  "location": "Vecrīga, Riga, Latvia",
+  "type": "district",
+  "name": "Vecrīga",
+  "country": "Latvija",
+  "hasExtent": true
+}
+[2026-12-03T14:35:31.861Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Vecrīga, Riga, Latvia",
+  "coords": {
+    "sw_lat": "56.8416291",
+    "ne_lat": "57.0533058",
+    "sw_lng": "23.9942676",
+    "ne_lng": "24.2153995",
+    "displayName": "Vecrīga"
+  }
+}
+[2026-12-03T14:35:31.861Z] [INFO] Performing Airbnb search: {
+  "location": "Vecrīga, Riga, Latvia",
+  "checkin": "2027-05-21",
+  "checkout": "2027-05-23",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T14:35:32.769Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T14:35:32.769Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1396ms",
+  "success": true
+}
+[2026-12-03T14:36:49.247Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-21",
+    "checkout": "2027-05-23",
+    "location": "Krišjāņa Barona / Central Market, Riga, Latvia"
+  }
+}
+[2026-12-03T14:36:49.248Z] [INFO] Geocoding location via Photon: {
+  "location": "Krišjāņa Barona / Central Market, Riga, Latvia"
+}
+[2026-12-03T14:36:50.240Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Krišjāņa Barona / Central Market, Riga, Latvia"
+}
+[2026-12-03T14:36:50.350Z] [WARN] No bounding box from either geocoder: {
+  "location": "Krišjāņa Barona / Central Market, Riga, Latvia"
+}
+[2026-12-03T14:36:50.350Z] [INFO] Performing Airbnb search: {
+  "location": "Krišjāņa Barona / Central Market, Riga, Latvia",
+  "checkin": "2027-05-21",
+  "checkout": "2027-05-23",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T14:36:51.285Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T14:36:51.285Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "2038ms",
+  "success": true
+}

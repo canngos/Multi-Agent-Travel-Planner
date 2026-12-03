@@ -2,6 +2,8 @@
 
 Spec: [PROJECT.md](PROJECT.md). This file says **in what order** we build it and **how we know each phase is done**. Tick boxes as we go. Each phase ends with something runnable.
 
+> Phases are a build log: each one describes the system as it was built then. The submitted system has 10 LLM agents (see [Phase 13](#phase-13--fewer-agents--2026-11-25) and the README's Architecture section): the comparer agents of Phase 6 became code, and the planner and reviser of Phases 7–8 became one `itinerary_writer`.
+
 ## Conventions (apply in every phase)
 
 - **Layout:** repo root is the ADK "agents dir"; `travel_planner/` is the agent package (`__init__.py` does `from . import agent`; `agent.py` exposes `root_agent`). Run `adk web` from the repo root.
@@ -27,11 +29,11 @@ Files: `requirements.txt`, `.gitignore`, `.env.example`, `travel_planner/{__init
 - [x] Spike 1: one `LlmAgent` with a dummy `get_time(city)` tool. Confirm in `adk web` that the tool is called and its result is used.
 - [x] Spike 2: root `LlmAgent` → `transfer_to_agent` → a `SequentialAgent` of two dummy agents. Confirm the handover works; otherwise switch to the `AgentTool` fallback.
 - [x] Spike 3: a `ParallelAgent` of two LiteLlm agents with different `output_key`s, plus a `LoopAgent` that ends through `exit_loop` (`tool_context.actions.escalate = True`)
-- [x] ~~If tool calls misbehave, retry with Qwen3.8-27B~~ Not needed: GPT OSS 120B handles tool calls natively (see Decisions log)
+- [x] Tool calls work natively on the Lehmus model (Qwen3.8-27B since 2026-12-03, see Decisions log)
 
 **Done when:** all three spikes run in `adk web` and the event trace shows tool calls, the transfer, the parallel branches and the loop exit.
 
-**Status: done (2026-11-17).** `scratch/run_spikes.py` checks all of this headlessly: 7/7 checks passed on 3 runs with GPT OSS 120B (~10 s per toy pipeline run; Gemma4 26B was ~3 s). Spikes 2 + 3 are combined in `scratch/spike_pipeline/` (concierge → Sequential[Parallel, writer, Loop]), the same shape as the real planner.
+**Status: done (2026-11-17).** `scratch/run_spikes.py` checks all of this headlessly: 7/7 checks passed on 3 runs with the Lehmus model (~10 s per toy pipeline run; Gemma4 26B was ~3 s). Spikes 2 + 3 are combined in `scratch/spike_pipeline/` (concierge → Sequential[Parallel, writer, Loop]), the same shape as the real planner.
 
 ## Phase 1 — Accounts and environment  *(spec step 2; your actions, can overlap Phase 0)*
 - [x] Install Node.js 18+ and check that `node -v` and `npx -v` work in PowerShell
@@ -64,7 +66,7 @@ Files: `travel_planner/models.py`, `travel_planner/tools/{_result,_cache,_http}.
 ## Phase 3 — Function tool wrappers  *(spec step 3)*
 Files: `travel_planner/tools/{geo,weather,wiki,search,sights,food,transit,flights,hotels,trip}.py`, `tests/{test_tools_logic,test_tools_recorded}.py`, `tests/fixtures/cache/`
 
-Each tool gets its own module in `travel_planner/tools/`, an offline test plus a `@pytest.mark.live` test, and recorded fixtures. Keep the signatures **small and flat** (strings, numbers, short lists), which makes tool calling on GPT OSS more reliable.
+Each tool gets its own module in `travel_planner/tools/`, an offline test plus a `@pytest.mark.live` test, and recorded fixtures. Keep the signatures **small and flat** (strings, numbers, short lists), which makes tool calling more reliable.
 
 **3a. Geo and weather**
 - [x] `geocode_place` (Nominatim): name → lat/lon/country, cached, rate-limited
@@ -118,11 +120,11 @@ Files: `travel_planner/tools/mcp.py`, `scripts/list_mcp_tools.py`, `tests/test_m
 
 **Done when:** the script lists the tools of both servers, and a tiny test agent returns real flights and listings in `adk web`.
 
-**Status: done (2026-11-17).** `scratch/run_mcp_spike.py` (GPT OSS 120B + both servers + callbacks) passes 4/4 live (~20 s) and 4/4 replayed with `OFFLINE=1` (no MCP server started). The same agent runs in the browser with `adk web scratch` → `mcp_spike`. 104 offline tests pass; the 2 new live tests record one real call per server. Fixtures: 440 KB.
+**Status: done (2026-11-17).** `scratch/run_mcp_spike.py` (Lehmus model + both servers + callbacks) passes 4/4 live (~20 s) and 4/4 replayed with `OFFLINE=1` (no MCP server started). The same agent runs in the browser with `adk web scratch` → `mcp_spike`. 104 offline tests pass; the 2 new live tests record one real call per server. Fixtures: 440 KB.
 - **Every agent that uses an MCP toolset must register** `before_tool_callback=mcp_cache_before, after_tool_callback=mcp_cache_after`. Without them, results are raw (60 KB for Kiwi) and nothing is cached.
 - Kiwi results: 60 KB → 5 KB after normalising. `price_eur` is the total for all passengers. `details` flags **airport changes during layovers** (e.g. STN→LTN overnight), likely self-transfers and missing cabin bags. The flight agent's prompt must say these warnings have to be shown.
 - Airbnb searches a whole region (Lisbon district reaches 50 km out). Listings more than 15 km from `trip_brief.destination_lat/lon` are dropped, and `details` gives the distance. Search a neighbourhood ("Alfama, Lisbon") to compare areas.
-- Our own tool descriptions replace the servers' ones (`DESCRIPTIONS` in `mcp.py`). Kiwi's original told the model how to lay out the raw results and to "end with a fun fact", which GPT OSS obeyed.
+- Our own tool descriptions replace the servers' ones (`DESCRIPTIONS` in `mcp.py`). Kiwi's original told the model how to lay out the raw results and to "end with a fun fact", which the model obeyed.
 - The model sometimes passes made-up arguments (e.g. `tripType`); Kiwi ignores them.
 
 ## Phase 5 — Research agents, one at a time  *(spec step 5)*
@@ -146,7 +148,7 @@ Each agent reads `{trip_brief}` and writes its own key (PROJECT.md §6). Its out
 - Output shape: `{"results"|"outbound"/"return": [...], "fallback_links": [...], "notes": "..."}`. `fallback_links` exists because the model left search links out of free-text notes.
 - Typical run times (live model, warm cache): flights 30–45 s, hotels 20–30 s, Airbnb 50 s, ground 20–30 s, food 40–70 s, culture 65–125 s. In the parallel research team the slowest branch (culture) sets the pace.
 - The model sometimes exceeds the stated tool budget (culture made 10–15 calls for a budget of 12, and more web searches than allowed). Harmless now; if runs get slow, enforce the budget with a before-tool callback (Phase 9).
-- GPT OSS once called the Kiwi tool `search_flight` instead of `search-flight` (ADK answered "tool not found" and it corrected itself); the instruction now names it exactly.
+- The model once called the Kiwi tool `search_flight` instead of `search-flight` (ADK answered "tool not found" and it corrected itself); the instruction now names it exactly.
 
 ### Phase 5b — Fewer web searches (2026-11-17)
 Research on free alternatives to Tavily: `reports/Travel data APIs beyond web search.md` (notes in `research_notes/`). Free, no-card sources replace web search for dishes and museum hours; fares, ticket prices and restaurant ratings still need web search as the fallback.
@@ -156,6 +158,8 @@ Research on free alternatives to Tavily: `reports/Travel data APIs beyond web se
 - Result: the food agent makes 0 web searches on the Lisbon brief (was 2–4); the culture agent fills hours/tickets from OSM and searches the web at most twice. 132 offline tests, 18 live tests.
 
 ## Phase 6 — Comparers and teams  *(spec step 6)*
+*Replaced in Phase 13: the comparisons are now code (`agents/summaries.py`), the teams plain parallel agents.*
+
 Files: `travel_planner/agents/{comparers,teams}.py`; `agents/output.py` (nested schemas); tests in `tests/test_agents.py`; harness runs teams
 
 - [x] `transport_comparer` → `transport_summary`: per direction `cheapest`, `fastest` and up to 5 `ranked` options (copied unchanged), plus `recommendation` and `total_cheapest_eur`
@@ -172,6 +176,8 @@ Files: `travel_planner/agents/{comparers,teams}.py`; `agents/output.py` (nested 
 - ADK 2.x deprecates `SequentialAgent`/`ParallelAgent` in favour of `Workflow`, which cannot yet be an LlmAgent sub-agent; we keep them (Decisions log).
 
 ## Phase 7 — End-to-end pipeline without the loop  *(spec step 7)*
+*Later: the planner became the drafting step of `itinerary_writer` (Phase 13), and the guide writer became the concierge's second sub-agent, run after the user's approval (2026-11-19).*
+
 Files: `travel_planner/agents/{concierge,planner,guide_writer,pipeline,grounding,itinerary_tidy}.py`, `travel_planner/agent.py`
 
 - [x] `concierge` (root): asks for missing fields, geocodes origin and destination, confirms with the user, calls `save_trip_brief`, transfers to `planning_pipeline` (or uses the Phase 0 fallback)
@@ -204,6 +210,8 @@ Files: `travel_planner/agents/{concierge,planner,guide_writer,pipeline,grounding
   - The concierge sees one other agent's final reply because of `include_contents="none"` slicing; harmless.
 
 ## Phase 8 — Review loop  *(spec step 8)*
+*Replaced in Phase 13: the loop is now `itinerary_writer` → `plan_critic` (renamed from `budget_critic` on 2026-11-19), at most 4 rounds, ended by the critic's approval; `exit_loop` is gone.*
+
 Files: `travel_planner/agents/{budget_critic,itinerary_reviser,review_checks,retry}.py`; update `pipeline.py`, `itinerary_tidy.py`
 
 - [x] `budget_critic` → `critique`: calls `calculate_trip_cost`, flags over-budget totals, packed days, long walks and **ungrounded places or prices**. Ends with the literal verdict `APPROVED` or `REVISE`.
@@ -240,7 +248,7 @@ Files: `travel_planner/agents/{budget_critic,itinerary_reviser,review_checks,ret
 - **`itinerary_tidy`** recomputes `cost` and `walk_km` from the plan and resets ticket prices to the research values.
   - The planner had counted tickets for one traveller.
   - A reviser had set real ticket prices to €0 to fit the budget.
-- **`retry.py`:** a malformed tool call gets up to 2 retries (planner, critic, reviser, writer, research agents). GPT OSS once wrote invalid JSON arguments for `calculate_trip_cost`; ADK dropped the call and the planner ended without a plan.
+- **`retry.py`:** a malformed tool call gets up to 2 retries (planner, critic, reviser, writer, research agents). The model once wrote invalid JSON arguments for `calculate_trip_cost`; ADK dropped the call and the planner ended without a plan.
 - **Weak spots for Phase 9:**
   - The loop adds 1.5–2 min.
   - A repeated restaurant can survive an approval in round 3 (should_fix only).
@@ -314,7 +322,8 @@ Files: `travel-planner-ui/` (Vite + React + TypeScript), `scripts/export_agent_g
   suggestion (works with `DEMO=1`, no network)
 - [x] **Agent graph:** the real agent tree, drawn the way it runs:
   - concierge → planning_pipeline → research_team (4 parallel branches) → planner → review_loop
-    (critic ⇄ reviser, with a round counter) → guide_writer;
+    (critic ⇄ reviser, with a round counter) → guide_writer (since Phase 13: research_team → review_loop
+    with itinerary_writer ⇄ plan_critic; the graph is exported from the agent tree, so it follows);
   - the active agent is highlighted;
   - tool calls fly out of an agent as chips (spinner, then ok or error);
   - state keys (`flight_options`, `itinerary`, …) light up as agents write them;
@@ -413,7 +422,7 @@ Goal: a lecturer can run the planner on their own PC and ask for a trip of their
 - [x] Setup check: `scripts/check_setup.py` checks Python and the packages, sends one tiny LLM request, checks
   every key and keyless service, and says what each missing piece costs. Exit code 1 if no LLM works
 - [x] Another LLM when Lehmus is out of reach (no VPN): `LLM_MODEL`, `LLM_API_BASE`, `LLM_API_KEY` (any LiteLLM
-  model). Untested: the prompts were tuned on GPT OSS 120B
+  model). Untested: the prompts were tuned on Qwen3.8-27B
 - [x] README "Plan your own trip (live)": install, `.env` (required, recommended and optional keys, with what is
   lost without each), the setup check, starting, asking, how it behaves, troubleshooting
 
@@ -561,6 +570,30 @@ Goal: fix every finding of `reports/stress-test-2026-11-19/REPORT.md` (33 live c
   sets `price_eur` = fare x travellers (`tests/test_web_fares.py`). Demo re-recorded (52 tool calls, both review
   loops approved in round 2), UI replay, `run.test.ts` and `docs/DEMO.md` updated
 
+## Phase 13 — Fewer agents  *(2026-11-25)*
+Goal: drop agents whose work is code, or that duplicate another agent (14 LLM agents -> 10, plus the culture
+researcher used as a tool; 7 workflow agents -> 5).
+
+- [x] Comparers replaced by code (`agents/summaries.py`). The two comparer agents called no tools and only
+  sorted and copied options; code already overrode their main pick (`recommended`) and the review measured the
+  plan against the code's choice. `transport_team` and `stay_team` are now plain parallel teams whose after-agent
+  callbacks write `transport_summary` and `stay_summary`: cheapest, fastest and ranked by `leg_cost`; best value
+  = cheapest stay rated 4/5 or better that is not a hostel; liteAPI ratings halved to the 0-5 scale. No option is
+  dropped any more (the comparer had left unpriced ferries out of the Åland run)
+- [x] Planner and reviser merged into `itinerary_writer` (`agents/itinerary_writer.py`). Both had the same inputs,
+  rules, output shape and output key. The writer drafts when no plan has been reviewed yet and revises after a
+  critique; the task picks the instruction and the tools (`WriterTools`: forecast, clustering and cost for a
+  draft, `extra_sights_researcher` for a revision; with all four, a draft researched more sights in the first
+  recording attempt)
+- [x] Loop order is now writer -> critic (`agents/review_loop.py`), so every plan is reviewed, the last one too.
+  The critic's code-enforced APPROVED verdict ends the loop (`escalate`), which removed `exit_loop`, its gate and
+  the "forced by code" exit. The critic scores each round's plan (`remember_best_plan`); without approval the loop
+  ends with the best reviewed plan, then drops unfixed ungrounded places and items too late to leave. Max 4
+  rounds: the draft and up to three revisions, all reviewed (at most 8 LLM calls; before: 7, with the last of
+  three revisions never reviewed). With 3 rounds only two revisions were left, and the first re-recording ended
+  with a closed-at-lunch restaurant that round 3 found but nothing could fix any more
+- [x] Tests, `scripts/evaluate.py`, the UI agent graph and review panel updated; demo re-recorded
+
 ---
 
 ## Decisions log
@@ -568,11 +601,11 @@ Record choices made during the build (model switch, transfer vs AgentTool, hotel
 
 | Date | Decision | Why |
 | --- | --- | --- |
-| 2026-11-17 | LLM is **GPT OSS 120B** (`azsydsttjnlbfjbgqnwd`) on Lehmus AI, as in the spec | Native `tool_calls` work, both raw and through LiteLLM. Fallbacks on the same key: Gemma4 26B MoE (`wnofibsjlomanbprgbdp`, ~3× faster, also passes all spikes), Qwen3.8-27B, Gemma4 31B, Qwen3.6-35B-A3B |
+| 2026-12-03 | LLM is **Qwen3.8-27B** on Lehmus AI (model id `Qwen3.8-27B`); the course's earlier Lehmus model is being retired | Required by the lecturer. Native `tool_calls` work through LiteLLM. Other models on the same key: Gemma4 26B MoE (`wnofibsjlomanbprgbdp`, ~3× faster, passed all spikes), Gemma4 31B, Qwen3.6-35B-A3B. The demo's recorded LLM answers (`cache/demo/llm`) were deleted; the demo is re-recorded with Qwen |
 | 2026-11-17 | Env vars are `LEHMUS_API_BASE/KEY/MODEL_ID` instead of the spec's `UNI_*` | Matches the provider's name; `config.py` reads them |
 | 2026-11-17 | Concierge → pipeline uses plain `transfer_to_agent` with the `SequentialAgent` as a sub-agent | Works in ADK 2.14.1; no `AgentTool` fallback needed |
-| 2026-11-17 | Use ADK's built-in `google.adk.tools.exit_loop` | It sets `escalate` and `skip_summarization`, so the reviser's previous `itinerary` output is kept |
-| 2026-11-17 | Always use UTF-8 for text I/O (`encoding="utf-8"` on every file write; `sys.stdout.reconfigure(encoding="utf-8")` in scripts) | GPT OSS emits typographic Unicode (‑,  , —). Windows defaults to cp1252 and crashes on it |
+| 2026-11-17 | Use ADK's built-in `google.adk.tools.exit_loop` (replaced 2026-11-25: the critic's code-enforced verdict escalates) | It sets `escalate` and `skip_summarization`, so the reviser's previous `itinerary` output is kept |
+| 2026-11-17 | Always use UTF-8 for text I/O (`encoding="utf-8"` on every file write; `sys.stdout.reconfigure(encoding="utf-8")` in scripts) | The LLM emits typographic Unicode (‑,  , —). Windows defaults to cp1252 and crashes on it |
 | 2026-11-17 | `TripBrief` dates are `datetime.date` (ISO strings in and out); added optional `origin_lat/lon`, `destination_lat/lon`, `destination_country`; models reject unknown fields | Validates dates early (end after start); the concierge stores the geocoded coordinates once so research tools need no extra lookups; unknown fields catch model typos |
 | 2026-11-17 | The cache lives in its own module (`_cache.py`), apart from `_http.py`; secrets (`apikey`, `key`, `token`, …) are left out of cache keys and files; headers are never stored | MCP and fast-flights reuse the same cache; fixtures are safe to commit and work with anyone's key |
 | 2026-11-17 | No shared `httpx.AsyncClient` or `asyncio.Lock`; one client per request, and a rate limiter built on a thread lock plus `asyncio.sleep` | Both would be tied to one event loop, and pytest creates a loop per test. At our request volume, a client per request costs nothing noticeable |
@@ -593,7 +626,7 @@ Record choices made during the build (model switch, transfer vs AgentTool, hotel
 | 2026-11-17 | Research agents: factories, `include_contents="none"`, temperature 0.2, JSON object output checked by `agents/output.py` (schema + URL grounding) | One agent instance per parent; no cross-talk between parallel branches; parse-and-validate makes "grounded" testable instead of eyeballed |
 | 2026-11-17 | Dishes from Wikivoyage + Wikidata (`local_dishes`); sight hours/fees from OSM via QLever (`find_sight_hours`); web search stays the fallback for fares, ticket prices and ratings | Deep research found no free, card-less, ToS-clean API for ferry/rail fares (Tallink, Viking Line, VR, CP have none; Ferryhopper MCP has no Baltic results; Virail answered 2 of 9 test searches) or restaurant ratings (Google needs billing; Tripadvisor's free API closed 31 Aug 2026; Yelp and Foursquare are paid) |
 | 2026-11-17 | Keep `SequentialAgent` / `ParallelAgent` (deprecated in ADK 2.x in favour of `Workflow`) | ADK: "Workflow cannot yet be used as an LlmAgent sub-agent", and the concierge transfers to the pipeline as its sub-agent. The warning is filtered in `pytest.ini` |
-| 2026-11-17 | Concierge confirmation and the plan's travel times / ticket texts / links are enforced by callbacks, not only by prompts | GPT OSS skipped the confirmation, copied a different flight's times, turned unknown tickets into "free" and rewrote URLs despite explicit rules. Code that checks or rebuilds these is reliable and testable offline |
+| 2026-11-17 | Concierge confirmation and the plan's travel times / ticket texts / links are enforced by callbacks, not only by prompts | The LLM skipped the confirmation, copied a different flight's times, turned unknown tickets into "free" and rewrote URLs despite explicit rules. Code that checks or rebuilds these is reliable and testable offline |
 | 2026-11-17 | `cluster_by_distance` uses agglomerative (centroid-linkage) clustering with a size cap instead of k-means | Farthest-point seeding makes every outlying sight its own day; merging the closest groups keeps neighbours like Belém Tower and Jerónimos together and splits the dense centre instead |
 | 2026-11-17 | Food and local transport costs are typical per-tier figures inside `calculate_trip_cost`, listed as assumptions | No free source gives daily food costs; keeping the numbers in one tool (not in model output) makes them consistent and visible in the guide |
 | 2026-11-17 | The guide reaches the concierge through its instruction; the pipeline's events are removed from its prompt | ADK shows every agent's tool calls and results to the root agent in later turns (tens of KB); the guide text is what follow-up questions need |
@@ -643,7 +676,7 @@ Record choices made during the build (model switch, transfer vs AgentTool, hotel
 | 2026-11-19 | The pipeline's "reviewed plan" message is kept in the concierge's prompt as its own turn (`hide_pipeline_events`) | Twice the concierge answered "looks good" with "the revised plan will be ready shortly": with its last turn being the save, it could not tell that the plan had been shown |
 | 2026-11-19 | A workflow agent's own final message finishes everything below it in the UI reducer | A skipped research team posts one message; its searchers, already drawn as started, stayed "thinking" |
 | 2026-11-19 | A4: day-shape findings that are a matter of taste (empty morning, two meals close together, placeholder meal, empty afternoon) move from must_fix to a "decide" list; the plan critic fixes or declines each one (DECLINED, "Day <n> <issue>: <reason>") | Project owner's decision after the evaluation: code kept the last word on taste, so "what does the critic add?" had no good answer |
-| 2026-11-19 | Guards so the critic cannot make an obvious fault: a finding it leaves out, or declines with a stock phrase (under 6 words, "fine", "minor", ...), must be fixed; obvious cases stay must_fix with an "obvious" reason (a late start although that day's own planned sights open in the morning; two meals under 2 hours apart); every decline and refused decline is logged in review_log | Live runs showed GPT OSS approving lunch-first days without a word; making silence count as "fix it" and keeping the reorder-only case in code removes that fault while leaving real choices to the critic |
+| 2026-11-19 | Guards so the critic cannot make an obvious fault: a finding it leaves out, or declines with a stock phrase (under 6 words, "fine", "minor", ...), must be fixed; obvious cases stay must_fix with an "obvious" reason (a late start although that day's own planned sights open in the morning; two meals under 2 hours apart); every decline and refused decline is logged in review_log | Live runs showed the LLM approving lunch-first days without a word; making silence count as "fix it" and keeping the reorder-only case in code removes that fault while leaving real choices to the critic |
 | 2026-11-19 | `before_day_start` / `after_day_end` stay must_fix (REVIEW.md listed them as taste) | They enforce hours the travellers stated, a hard requirement like "no flights", not a matter of taste |
 | 2026-11-19 | Declined findings do not count in keep_best_plan's score or in the guide's "Still to check"; the code-only ablation declines nothing | The critic's decision stands everywhere; the ablation stays the strict pre-A4 baseline |
 | 2026-11-19 | The UI reducer clears a loop's escalation when the loop starts again | In a session with two plans, the first loop's exit_loop stopped the second loop's rounds in the UI |
@@ -659,3 +692,9 @@ Record choices made during the build (model switch, transfer vs AgentTool, hotel
 | 2026-11-20 | Hostel prices are not multiplied for 2+ guests | Checked in Google Hotels: the price for 2 guests is the nightly total for both beds; a note says it may be dorm beds |
 | 2026-11-20 | The concierge chats in the user's language; the guide and code-built messages stay English | Smallest change that fixes the Finnish run; translating the code-built guide parts is out of scope |
 | 2026-11-20 | The guide writer's own final text is held back; one message built in code is shown | Its text leaked absolute local paths and raw JSON in most stress runs |
+| 2026-11-25 | Transport and stay summaries are built in code; the two comparer agents are gone | Sorting and filtering options needs no LLM; code was already overriding the comparer's pick, and code cannot alter or drop an option |
+| 2026-11-25 | One `itinerary_writer` drafts and revises; the loop runs writer -> critic and ends on the critic's approval | Planner and reviser shared inputs, rules and output; the new order reviews every plan, and the loop exit no longer depends on the model calling `exit_loop` |
+| 2026-12-03 | `save_trip_brief` also saves on its first call when the concierge's previous message, which the user answered, showed the destination, origin, both dates, the travellers and the budget (`_summary_shows`) | Qwen3.8-27B writes the summary itself and calls the tool only after the user's yes, so every user confirmed twice and the scripted runs went one message out of step. A detail missing from that message still asks for confirmation, so nothing unseen is saved |
+| 2026-12-03 | A research agent's answer wrapped in one of its own fields is unwrapped first (`_common.unwrap_output`) | A live Qwen Riga run wrote `{"outbound": [{"outbound": [...], "return": [...]}]}`: no bus fare was priced or ranked and `fare_per_person_eur` reached the plan, which failed the schema |
+| 2026-12-03 | The demo was recorded again with Qwen3.8-27B and has 7 messages ("Yes, please do that." removed) | Qwen acts on a clear change request at once (`request_replan` + save in the same turn) instead of asking first, so the old message 7 became the approval and message 8 had nothing to do |
+| 2026-12-03 | A transport option without an arrival time is not usable (`review_checks.usable_options`) | A live Qwen Tokyo run (stress 05b): the ground searcher wrote a Trans-Siberian "option" with no arrival and 0 minutes that it called impractical itself; with no arrival it lost no trip time, so code recommended it over every flight and kept a must-fix on the (correct) flight for four rounds. Test: `test_an_option_without_an_arrival_time_is_never_recommended` |

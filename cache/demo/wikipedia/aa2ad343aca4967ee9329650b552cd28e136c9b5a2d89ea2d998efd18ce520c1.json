@@ -1,0 +1,41 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "list": "search",
+   "srsearch": "Torre de Belém, Lisbon",
+   "srlimit": 1,
+   "format": "json",
+   "formatversion": 2
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306597.1552138,
+ "response": {
+  "batchcomplete": true,
+  "continue": {
+   "sroffset": 1,
+   "continue": "-||"
+  },
+  "query": {
+   "searchinfo": {
+    "totalhits": 401
+   },
+   "search": [
+    {
+     "ns": 0,
+     "title": "Belém, Lisbon",
+     "pageid": 1633120,
+     "size": 25360,
+     "wordcount": 2932,
+     "snippet": "<span class=\"searchmatch\">Belém</span> (locally [bɨˈlɐ̃j]) is a freguesia (civil parish) and district of <span class=\"searchmatch\">Lisbon</span>, the capital of Portugal. <span class=\"searchmatch\">Belém</span> is located in western <span class=\"searchmatch\">Lisbon</span>, to the west",
+     "timestamp": "2026-11-15T09:01:31Z"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tokyo
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-1@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270405T155500
+DTEND:20270405T165500
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/bcbdmy7pvu
+URL:https://kiwi.com/u/bcbdmy7pvu
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-2@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270406T212000
+DTEND:20270406T222000
+SUMMARY:Arrive in Tokyo
+DESCRIPTION:Day 2. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/bcbdmy7pvu
+URL:https://kiwi.com/u/bcbdmy7pvu
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-3@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270407T093000
+DTEND:20270407T110000
+SUMMARY:Shinjuku Gyoen National Garden
+DESCRIPTION:Day 3. Top cherry-blossom site — Japanese/English/French gard
+ ens\, teahouse and greenhouse in peak sakura season. https://en.wikivoyage
+ .org/wiki/Tokyo/Shinjuku
+GEO:35.687258;139.713791
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-4@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270407T113000
+DTEND:20270407T130000
+SUMMARY:Tokyo Metropolitan Government Building
+DESCRIPTION:Day 3. Free twin 45th-floor observation decks with sweeping vie
+ ws over the blossoming city. https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+GEO:35.689510;139.691710
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-5@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270407T130000
+DTEND:20270407T140000
+SUMMARY:Pasutakan
+DESCRIPTION:Day 3. Okonomiyaki cooked at your table in the Mylord complex a
+ bove Shinjuku station (around ¥1200). https://en.wikivoyage.org/wiki/Toky
+ o/Shinjuku
+GEO:35.689434;139.699630
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-6@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270407T140000
+DTEND:20270407T153000
+SUMMARY:Suga Shrine
+DESCRIPTION:Day 3. The stone staircase background of the film 'Your Name' 
+ — a quick free anime pilgrimage stop in central Shinjuku. https://en.wik
+ ivoyage.org/wiki/Tokyo/Shinjuku
+GEO:35.685468;139.722457
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-7@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270407T190000
+DTEND:20270407T200000
+SUMMARY:Torafugu-Tei
+DESCRIPTION:Day 3. Kabukichō fugu specialist\; set dinners around ¥5\,000
+  featuring blowfish prepared five or six ways\, fresh from the tank. https
+ ://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+GEO:35.696384;139.704814
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-8@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270408T093000
+DTEND:20270408T110000
+SUMMARY:Meiji Shrine
+DESCRIPTION:Day 4. Tokyo's grandest Shinto shrine\, reached via a forest pa
+ th and giant torii — a tranquil temple highlight beside Harajuku. https:
+ //en.wikivoyage.org/wiki/Tokyo/Harajuku
+GEO:35.676111;139.699167
+URL:https://en.wikivoyage.org/wiki/Tokyo/Harajuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-9@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270408T113000
+DTEND:20270408T130000
+SUMMARY:Yoyogi Park
+DESCRIPTION:Day 4. Classic hanami spot beside Meiji Shrine\; blossom-viewin
+ g picnics under the trees and Harajuku's Sunday youth-fashion scene. https
+ ://en.wikivoyage.org/wiki/Tokyo/Harajuku
+GEO:35.670100;139.699100
+URL:https://en.wikivoyage.org/wiki/Tokyo/Harajuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-10@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270408T130000
+DTEND:20270408T140000
+SUMMARY:Khao San
+DESCRIPTION:Day 4. Packed\, hectic Thai street-stall-style food near the My
+ lord arcade — a quick non-Japanese lunch after the Harajuku morning\, ba
+ ck in Shinjuku (open 10:00-22:00). https://en.wikivoyage.org/wiki/Tokyo/Sh
+ injuku
+GEO:35.688970;139.699200
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-11@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270408T190000
+DTEND:20270408T200000
+SUMMARY:Juttoku
+DESCRIPTION:Day 4. Izakaya with an excellent sake selection\; order small p
+ lates and sake by the glass (open until midnight). https://en.wikivoyage.o
+ rg/wiki/Tokyo/Shinjuku
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-12@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270409T093000
+DTEND:20270409T110000
+SUMMARY:Chidorigafuchi Moat
+DESCRIPTION:Day 5. One of Tokyo's most prominent cherry-blossom sites along
+  the Imperial Palace moat\; drift the blossoms in a small rowboat (~¥500/
+ 30 min). https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+GEO:35.694210;139.747940
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-13@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270409T130000
+DTEND:20270409T140000
+SUMMARY:Suzuya
+DESCRIPTION:Day 5. Tonkatsu institution in Shinjuku\; order the green-tea t
+ onkatsu or katsudon (¥1000-2000). https://en.wikivoyage.org/wiki/Tokyo/Sh
+ injuku
+GEO:35.693918;139.700963
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-14@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270409T170000
+DTEND:20270409T180000
+SUMMARY:Kurukuru Wanko
+DESCRIPTION:Day 5. Kaiten wanko soba — small one-bowl servings rotate at 
+ a standing counter\, all-you-can-eat for ¥3\,800 over 40 minutes\; last e
+ ntry 18:30\, so an early evening seating. https://en.wikivoyage.org/wiki/T
+ okyo/Shinjuku
+GEO:35.694800;139.701200
+URL:https://en.wikivoyage.org/wiki/Tokyo/Shinjuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-15@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270410T093000
+DTEND:20270410T103000
+SUMMARY:Kaminarimon (Thunder Gate)
+DESCRIPTION:Day 6. Iconic Asakusa entrance with its big swinging lantern an
+ d guardian gods Raijin and Fūjin\, start of Nakamise-dōri. https://en.wi
+ kivoyage.org/wiki/Tokyo/Asakusa
+GEO:35.711120;139.796370
+URL:https://en.wikivoyage.org/wiki/Tokyo/Asakusa
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-16@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270410T103000
+DTEND:20270410T120000
+SUMMARY:Sensō-ji (Asakusa Kannon)
+DESCRIPTION:Day 6. Tokyo's oldest Buddhist temple and the world's most-visi
+ ted religious site\, with its Gojūnotō pagoda and main hall. https://en.
+ wikivoyage.org/wiki/Tokyo/Asakusa
+GEO:35.714700;139.796725
+URL:https://en.wikivoyage.org/wiki/Tokyo/Asakusa
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-17@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270410T120000
+DTEND:20270410T133000
+SUMMARY:Edo Tokyo Museum
+DESCRIPTION:Day 6. Indoor rainy-day pick — detailed Edo/Tokyo history wit
+ h a large scale model of 19th-century Edo. Asakusa→Kanda: JR Yamanote li
+ ne\, ~15 min. https://www.openstreetmap.org/way/76187056
+GEO:35.696443;139.796076
+URL:https://www.openstreetmap.org/way/76187056
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-18@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270410T140000
+DTEND:20270410T153000
+SUMMARY:Ghibli Museum
+DESCRIPTION:Day 6. Rainy-day indoor anime highlight in Mitaka\; Catbus repl
+ ica\, rooftop garden and theater — tickets are timed\, book well in adva
+ nce. Kanda→Shinjuku→Mitaka: JR Chūō line\, ~25 min. Eat a light snac
+ k at the museum shop or nearby\, as no researched restaurant is listed for
+  this slot. https://en.wikipedia.org/wiki/Ghibli_Museum
+GEO:35.696233;139.570431
+URL:https://en.wikipedia.org/wiki/Ghibli_Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-19@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270410T183000
+DTEND:20270410T193000
+SUMMARY:Sushisay Main Store
+DESCRIPTION:Day 6. Tsukiji sushi shop over 120 years old\; order nigiri and
+  sashimi (open 08:30-20:00 Sat) — the day's only restaurant\, doubling a
+ s lunch+dinner. Mitaka→Shinjuku→Tsukiji: JR then subway\, ~25 min. htt
+ ps://en.wikivoyage.org/wiki/Tokyo/Chuo
+GEO:35.664870;139.770288
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chuo
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-20@trip-planner
+DTSTAMP:20261203T174308Z
+DTSTART:20270411T021000
+DTEND:20270411T031000
+SUMMARY:Depart from Tokyo
+DESCRIPTION:Day 7. Flight with Peach Aviation\, China Southern Airlines\; s
+ ee Getting there and back. https://kiwi.com/u/kux4juxzd6
+URL:https://kiwi.com/u/kux4juxzd6
+END:VEVENT
+END:VCALENDAR

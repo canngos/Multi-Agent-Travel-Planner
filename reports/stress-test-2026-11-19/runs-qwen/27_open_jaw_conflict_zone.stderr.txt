@@ -1,0 +1,219 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T15:57:20.919Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T15:57:20.920Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T15:57:20.921Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T15:57:20.927Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Kyiv, Ukraine",
+    "checkin": "2027-06-10",
+    "checkout": "2027-06-12",
+    "adults": 2,
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:57:20.927Z] [INFO] Geocoding location via Photon: {
+  "location": "Kyiv, Ukraine"
+}
+[2026-12-03T15:57:21.352Z] [INFO] Photon selected feature: {
+  "location": "Kyiv, Ukraine",
+  "type": "state",
+  "name": "Київська область",
+  "country": "Україна",
+  "hasExtent": true
+}
+[2026-12-03T15:57:21.352Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Kyiv, Ukraine",
+  "coords": {
+    "sw_lat": "48.5849829",
+    "ne_lat": "52.1468036",
+    "sw_lng": "28.5441795",
+    "ne_lng": "32.8843958",
+    "displayName": "Київська область"
+  }
+}
+[2026-12-03T15:57:21.353Z] [INFO] Performing Airbnb search: {
+  "location": "Kyiv, Ukraine",
+  "checkin": "2027-06-10",
+  "checkout": "2027-06-12",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:57:22.273Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:57:22.273Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1346ms",
+  "success": true
+}
+[2026-12-03T15:57:32.015Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Podil, Kyiv, Ukraine",
+    "checkin": "2027-06-10",
+    "checkout": "2027-06-12",
+    "adults": 2,
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T15:57:32.015Z] [INFO] Geocoding location via Photon: {
+  "location": "Podil, Kyiv, Ukraine"
+}
+[2026-12-03T15:57:32.236Z] [INFO] Photon selected feature: {
+  "location": "Podil, Kyiv, Ukraine",
+  "type": "district",
+  "name": "Поділ",
+  "country": "Україна",
+  "hasExtent": false
+}
+[2026-12-03T15:57:32.236Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Podil, Kyiv, Ukraine"
+}
+[2026-12-03T15:57:32.410Z] [INFO] Nominatim fallback succeeded: {
+  "location": "Podil, Kyiv, Ukraine",
+  "extent": [
+    30.496624,
+    50.489128,
+    30.536624,
+    50.449128
+  ]
+}
+[2026-12-03T15:57:32.410Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Podil, Kyiv, Ukraine",
+  "coords": {
+    "sw_lat": "50.3491280",
+    "ne_lat": "50.5891280",
+    "sw_lng": "30.3966240",
+    "ne_lng": "30.6366240",
+    "displayName": "Поділ"
+  }
+}
+[2026-12-03T15:57:32.411Z] [INFO] Performing Airbnb search: {
+  "location": "Podil, Kyiv, Ukraine",
+  "checkin": "2027-06-10",
+  "checkout": "2027-06-12",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:57:33.432Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:57:33.433Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1418ms",
+  "success": true
+}
+[2026-12-03T15:58:10.223Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Podil, Kyiv, Ukraine",
+    "checkin": "2027-06-10",
+    "checkout": "2027-06-12",
+    "adults": 2,
+    "propertyType": "entire_home",
+    "maxPrice": 100
+  }
+}
+[2026-12-03T15:58:10.223Z] [INFO] Geocoding location via Photon: {
+  "location": "Podil, Kyiv, Ukraine"
+}
+[2026-12-03T15:58:10.538Z] [INFO] Photon selected feature: {
+  "location": "Podil, Kyiv, Ukraine",
+  "type": "district",
+  "name": "Поділ",
+  "country": "Україна",
+  "hasExtent": false
+}
+[2026-12-03T15:58:10.538Z] [INFO] Falling back to Nominatim for geocoding: {
+  "location": "Podil, Kyiv, Ukraine"
+}
+[2026-12-03T15:58:10.646Z] [INFO] Nominatim fallback succeeded: {
+  "location": "Podil, Kyiv, Ukraine",
+  "extent": [
+    30.496624,
+    50.489128,
+    30.536624,
+    50.449128
+  ]
+}
+[2026-12-03T15:58:10.646Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Podil, Kyiv, Ukraine",
+  "coords": {
+    "sw_lat": "50.3491280",
+    "ne_lat": "50.5891280",
+    "sw_lng": "30.3966240",
+    "ne_lng": "30.6366240",
+    "displayName": "Поділ"
+  }
+}
+[2026-12-03T15:58:10.646Z] [INFO] Performing Airbnb search: {
+  "location": "Podil, Kyiv, Ukraine",
+  "checkin": "2027-06-10",
+  "checkout": "2027-06-12",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:58:11.864Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:58:11.864Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1641ms",
+  "success": true
+}
+[2026-12-03T15:58:26.627Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Khreshchatyk, Kyiv, Ukraine",
+    "checkin": "2027-06-10",
+    "checkout": "2027-06-12",
+    "adults": 2,
+    "propertyType": "entire_home",
+    "maxPrice": 120
+  }
+}
+[2026-12-03T15:58:26.627Z] [INFO] Geocoding location via Photon: {
+  "location": "Khreshchatyk, Kyiv, Ukraine"
+}
+[2026-12-03T15:58:26.826Z] [INFO] Photon selected feature: {
+  "location": "Khreshchatyk, Kyiv, Ukraine",
+  "type": "street",
+  "name": "вулиця Хрещатик",
+  "country": "Україна",
+  "hasExtent": true
+}
+[2026-12-03T15:58:26.826Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Khreshchatyk, Kyiv, Ukraine",
+  "coords": {
+    "sw_lat": "50.3503578",
+    "ne_lat": "50.5512295",
+    "sw_lng": "30.4246071",
+    "ne_lng": "30.6258163",
+    "displayName": "вулиця Хрещатик"
+  }
+}
+[2026-12-03T15:58:26.826Z] [INFO] Performing Airbnb search: {
+  "location": "Khreshchatyk, Kyiv, Ukraine",
+  "checkin": "2027-06-10",
+  "checkout": "2027-06-12",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:58:28.122Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:58:28.123Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1496ms",
+  "success": true
+}

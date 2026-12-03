@@ -1,0 +1,13 @@
+
+>>> USER: 10 days in Italy: Rome, Florence and Venice, 2 adults from Helsinki, 1-10 May 2027, mid budget 4000 euros.
+[  11.4s] <<< CONCIERGE:
+I can plan one trip from your origin to a single destination city — I can't build a multi-city route like Rome → Florence → Venice, since the return always goes straight back to Helsinki.
+
+Would you like to:
+- **Pick one city** (Rome, Florence or Venice) for the full 1–10 May trip, or
+- **Plan one city as a round trip from Helsinki** (e.g. Florence), and I'll note that any onward legs would need to be booked separately?
+
+Which would you prefer?
+
+
+=== done in 11.4 s, 0 tool calls, errors=[]

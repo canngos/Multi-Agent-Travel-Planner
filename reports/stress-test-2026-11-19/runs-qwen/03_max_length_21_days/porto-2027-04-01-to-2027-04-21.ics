@@ -1,0 +1,761 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Porto
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-1@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270401T131000
+DTEND:20270401T141000
+SUMMARY:Arrive in Porto
+DESCRIPTION:Day 1. Flight with Norwegian Air Sweden\, Vueling\; see Getting
+  there and back. https://kiwi.com/u/5sx4muyuq2
+URL:https://kiwi.com/u/5sx4muyuq2
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-2@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270401T150000
+DTEND:20270401T160000
+SUMMARY:São Bento Railway Station
+DESCRIPTION:Day 1. See the ~20\,000 azulejo tiles by Jorge Colaço in the w
+ aiting room. https://en.wikipedia.org/wiki/S%C3%A3o_Bento_railway_station
+GEO:41.145500;-8.609700
+URL:https://en.wikipedia.org/wiki/S%C3%A3o_Bento_railway_station
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-3@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270401T160000
+DTEND:20270401T173000
+SUMMARY:Livraria Lello
+DESCRIPTION:Day 1. Famous spiral staircase and Art Nouveau interior\; ticke
+ t can offset book purchases. https://en.wikipedia.org/wiki/Livraria_Lello
+GEO:41.146800;-8.614900
+URL:https://en.wikipedia.org/wiki/Livraria_Lello
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-4@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270401T173000
+DTEND:20270401T190000
+SUMMARY:Vila Nova de Gaia (Port wine cellars day trip)
+DESCRIPTION:Day 1. Cross to the Gaia side and join an evening Port tasting 
+ at the lodges (wine is a top interest). https://en.wikivoyage.org/wiki/Por
+ to
+GEO:41.129200;-8.605700
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-5@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270401T203000
+DTEND:20270401T213000
+SUMMARY:Antiqvvm
+DESCRIPTION:Day 1. Park-setting fine dining with river views\, à la carte 
+ (open Tue-Sat 12:30-23:00). http://www.antiqvvm.pt/
+GEO:41.147700;-8.628300
+URL:http://www.antiqvvm.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-6@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270402T093000
+DTEND:20270402T110000
+SUMMARY:Torre dos Clérigos (Clérigos Tower)
+DESCRIPTION:Day 2. Climb 226 steps of the Baroque bell tower for panoramic 
+ views (includes small exhibition). http://www.torredosclerigos.pt/en/
+GEO:41.145700;-8.614600
+URL:http://www.torredosclerigos.pt/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-7@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270402T123000
+DTEND:20270402T133000
+SUMMARY:Taberna Folias de Baco
+DESCRIPTION:Day 2. Cozy tavern for wine and authentic food\, ~€20 per per
+ son. http://www.tabernafoliasdebaco.com/
+GEO:41.145221;-8.613713
+URL:http://www.tabernafoliasdebaco.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-8@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270402T150000
+DTEND:20270402T163000
+SUMMARY:Centro Português de Fotografia (Portuguese Photography Centre)
+DESCRIPTION:Day 2. Free-entry photography museum in a beautiful central bui
+ lding (open Fr 10:00-18:00). https://cpf.pt/
+GEO:41.144700;-8.615900
+URL:https://cpf.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-9@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270402T193000
+DTEND:20270402T203000
+SUMMARY:Cervejaria Brasão Aliados
+DESCRIPTION:Day 2. Regional classics such as moelas estufadas or mexilhões
+ \, ~€15-30. https://www.brasao.pt/
+GEO:41.149167;-8.611778
+URL:https://www.brasao.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-10@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270403T093000
+DTEND:20270403T110000
+SUMMARY:Palácio da Bolsa (Stock Exchange Palace)
+DESCRIPTION:Day 3. See the Arab Room and the Port wine tasting room. https:
+ //en.wikipedia.org/wiki/Pal%C3%A1cio_da_Bolsa
+GEO:41.141400;-8.615700
+URL:https://en.wikipedia.org/wiki/Pal%C3%A1cio_da_Bolsa
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-11@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270403T123000
+DTEND:20270403T133000
+SUMMARY:Taberna do Doutor
+DESCRIPTION:Day 3. Great francesinha and sardines. https://taberna-do-douto
+ r.negocio.site/
+GEO:41.150942;-8.606059
+URL:https://taberna-do-doutor.negocio.site/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-12@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270403T160000
+DTEND:20270403T170000
+SUMMARY:Afternoon walk around the Baixa and Ribeira
+DESCRIPTION:Day 3. Free stroll through the tiled Baixa quarter (no repeat o
+ f the Day-1 Gaia cellar).
+GEO:41.140300;-8.613100
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-13@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270403T193000
+DTEND:20270403T203000
+SUMMARY:Casa Das Tortas
+DESCRIPTION:Day 3. Homemade Portuguese food and pastries\, billed as having
+  the best francesinha. https://en.wikivoyage.org/wiki/Porto
+GEO:41.146725;-8.605219
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-14@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270404T100000
+DTEND:20270404T113000
+SUMMARY:Sé do Porto (Porto Cathedral)
+DESCRIPTION:Day 4. 13th-century Romanesque cathedral with views over the ci
+ ty\; combined ticket covers the Bishop's Palace. https://en.wikipedia.org/
+ wiki/Porto_Cathedral
+GEO:41.142800;-8.611200
+URL:https://en.wikipedia.org/wiki/Porto_Cathedral
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-15@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270404T123000
+DTEND:20270404T133000
+SUMMARY:Laurear
+DESCRIPTION:Day 4. Cozy authentic Portuguese food\; arrive early to secure 
+ a table. https://en.wikivoyage.org/wiki/Porto
+GEO:41.147333;-8.612572
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-16@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270404T153000
+DTEND:20270404T170000
+SUMMARY:Ribeira (Porto riverfront & historic centre)
+DESCRIPTION:Day 4. Stroll the UNESCO riverside quarter and its bridges to G
+ aia. https://en.wikivoyage.org/wiki/Porto
+GEO:41.140300;-8.613100
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-17@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270404T193000
+DTEND:20270404T203000
+SUMMARY:Dinner near Gaia
+DESCRIPTION:Day 4. O Comercial is closed on Sundays and no other researched
+  place is in range\; explicit casual walk-in by the river.
+GEO:41.129200;-8.605700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-18@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270405T093000
+DTEND:20270405T110000
+SUMMARY:Igreja de São Francisco
+DESCRIPTION:Day 5. Porto's foremost Gothic monument\, richly Baroque inside
+ \, next to the Palácio da Bolsa. https://en.wikipedia.org/wiki/Church_of_
+ S%C3%A3o_Francisco_(Porto)
+GEO:41.141000;-8.616000
+URL:https://en.wikipedia.org/wiki/Church_of_S%C3%A3o_Francisco_(Porto)
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-19@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270405T130000
+DTEND:20270405T140000
+SUMMARY:Maus Hábitos
+DESCRIPTION:Day 5. Vegetarian lunch\, set weekly menu ~€9 (open Mon-Fri 1
+ 2:00-15:00). http://www.maushabitos.com/restaurant/
+GEO:41.146670;-8.605811
+URL:http://www.maushabitos.com/restaurant/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-20@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270405T160000
+DTEND:20270405T173000
+SUMMARY:Teleférico de Gaia
+DESCRIPTION:Day 5. Cable car across the Douro with views of the river and t
+ he Port cellars below\; drops you on the Gaia side. https://gaiacablecar.c
+ om/
+GEO:41.137600;-8.612900
+URL:https://gaiacablecar.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-21@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270405T193000
+DTEND:20270405T203000
+SUMMARY:O Comercial
+DESCRIPTION:Day 5. Contemporary Portuguese cuisine in the Palácio da Bolsa
+  with a Douro-facing window\; Monday dinner 19:30-22:30 (high tier). https
+ ://ocomercial.com
+GEO:41.140800;-8.615000
+URL:https://ocomercial.com
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-22@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270406T100000
+DTEND:20270406T113000
+SUMMARY:Museu do Vinho do Porto (Porto Wine Museum)
+DESCRIPTION:Day 6. Indoor Port-wine history museum\, ideal on the rainy Tue
+ sday (open Tu-Su 10:00-17:30). https://www.cm-porto.pt/cultura/museus-e-ar
+ quivos/museu-do-vinho-do-porto
+GEO:41.140100;-8.615300
+URL:https://www.cm-porto.pt/cultura/museus-e-arquivos/museu-do-vinho-do-por
+ to
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-23@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270406T123000
+DTEND:20270406T133000
+SUMMARY:Estrela do Oriente
+DESCRIPTION:Day 6. Homemade food with grilled salmon and sardines (moved ea
+ rlier so the rainy afternoon stays indoors). https://en.wikivoyage.org/wik
+ i/Porto
+GEO:41.149239;-8.603434
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-24@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270406T140000
+DTEND:20270406T150000
+SUMMARY:Indoor afternoon: Rua de Santa Catarina arcades and shops
+DESCRIPTION:Day 6. Free indoor browsing under the covered arcades to ride o
+ ut the rain.
+GEO:41.147000;-8.610500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-25@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270406T193000
+DTEND:20270406T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 6. Intentional casual tasca walk-in (no researched restaura
+ nt in range left unused).
+GEO:41.149200;-8.611800
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-26@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270407T110000
+DTEND:20270407T123000
+SUMMARY:Port Wine Institute (Instituto dos Vinhos do Porto)
+DESCRIPTION:Day 7. Small exhibition on Port certification plus a sample\; g
+ uided tasting available (open Mon-Fri 11:00-19:00). http://www.ivp.pt/
+GEO:41.142000;-8.615500
+URL:http://www.ivp.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-27@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270407T133000
+DTEND:20270407T141500
+SUMMARY:Confeitaria e Pastelaria Moura
+DESCRIPTION:Day 7. Snack and pastries on Rua de Santa Catarina (open Mo-Fr 
+ 08:00-19:30). https://confeitariamoura.pt/
+GEO:41.148340;-8.609670
+URL:https://confeitariamoura.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-28@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270407T193000
+DTEND:20270407T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 7. Intentional casual tasca walk-in (no researched restaura
+ nt in range left unused).
+GEO:41.148340;-8.609670
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-29@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270408T093000
+DTEND:20270408T110000
+SUMMARY:Mercado do Bolhão
+DESCRIPTION:Day 8. Emblematic refurbished neoclassical market\; free entry\
+ , browse the stalls (open Mo-Sa 08:00-20:00). https://mercadobolhao.pt/
+GEO:41.149200;-8.607100
+URL:https://mercadobolhao.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-30@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270408T123000
+DTEND:20270408T131500
+SUMMARY:Chafariz da Trindade
+DESCRIPTION:Day 8. Old-school café by São Bento for an espresso and pastr
+ y (open Mo-Sa 07:00-02:00). https://www.openstreetmap.org/node/2904182462
+GEO:41.150628;-8.609833
+URL:https://www.openstreetmap.org/node/2904182462
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-31@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270408T193000
+DTEND:20270408T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 8. Intentional casual tasca walk-in (no researched restaura
+ nt in range left unused).
+GEO:41.150628;-8.609833
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-32@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270409T100000
+DTEND:20270409T113000
+SUMMARY:Mosteiro da Serra do Pilar
+DESCRIPTION:Day 9. Gaia-side monastery on a Douro outcrop with a circular c
+ hurch and cloister (open Apr-Oct Tu-Su 10:00-18:30). https://en.wikipedia.
+ org/wiki/Monastery_of_Serra_do_Pilar
+GEO:41.138400;-8.607900
+URL:https://en.wikipedia.org/wiki/Monastery_of_Serra_do_Pilar
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-33@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270409T133000
+DTEND:20270409T143000
+SUMMARY:Lunch near Gaia
+DESCRIPTION:Day 9. You are already on the Gaia side\; explicit casual walk-
+ in by the river.
+GEO:41.138400;-8.607900
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-34@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270409T160000
+DTEND:20270409T170000
+SUMMARY:Douro riverside walk back to Porto
+DESCRIPTION:Day 9. Afternoon riverside stroll along the Gaia quays\, crossi
+ ng back to Porto for dinner (no repeat cellar).
+GEO:41.134000;-8.610000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-35@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270409T200000
+DTEND:20270409T210000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 9. Back in Porto for an explicit casual tasca walk-in.
+GEO:41.144000;-8.612000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-36@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270410T100000
+DTEND:20270410T113000
+SUMMARY:Museu Nacional Soares dos Reis
+DESCRIPTION:Day 10. Porto's national museum of art and decorative arts\, a 
+ major indoor stop (open We-Su 10:00-18:00\; Tu 14:00-18:00). http://www.mu
+ seusoaresdosreis.gov.pt/en-GB/Museum/ContentList.aspx
+GEO:41.148500;-8.621800
+URL:http://www.museusoaresdosreis.gov.pt/en-GB/Museum/ContentList.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-37@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270410T133000
+DTEND:20270410T143000
+SUMMARY:Galeria de Paris Restaurante Bar
+DESCRIPTION:Day 10. Long-established mid-range restaurant-bar in the Baixa.
+  https://en.wikivoyage.org/wiki/Porto
+GEO:41.147100;-8.614300
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-38@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270410T160000
+DTEND:20270410T173000
+SUMMARY:Jardins do Palácio de Cristal (Pavilhão Rosa Mota)
+DESCRIPTION:Day 10. Large park of gardens and fountains for a free afternoo
+ n stroll (open Apr-Sep 08:00-21:00). https://en.wikivoyage.org/wiki/Porto
+GEO:41.146900;-8.626000
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-39@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270410T193000
+DTEND:20270410T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 10. Intentional casual tasca walk-in (no researched restaur
+ ant in range left unused).
+GEO:41.146900;-8.626000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-40@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270411T100000
+DTEND:20270411T113000
+SUMMARY:Fundação de Serralves
+DESCRIPTION:Day 11. Full day at the museum\, park and Art Deco villa — th
+ e park alone fills the afternoon (open Su 10:00-20:00). http://www.serralv
+ es.pt/en/
+GEO:41.159300;-8.659400
+URL:http://www.serralves.pt/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-41@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270411T130000
+DTEND:20270411T140000
+SUMMARY:Lunch at the Serralves restaurant
+DESCRIPTION:Day 11. In-park restaurant meal (no researched restaurant in ra
+ nge for this Sunday).
+GEO:41.159300;-8.659400
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-42@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270411T180000
+DTEND:20270411T190000
+SUMMARY:Tea and light dinner at Serralves
+DESCRIPTION:Day 11. Use the Serralves tea house and restaurant\; no researc
+ hed restaurant in range for this Sunday.
+GEO:41.159300;-8.659400
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-43@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270412T093000
+DTEND:20270412T110000
+SUMMARY:Casa da Música
+DESCRIPTION:Day 12. Rem Koolhaas/OMA concert hall\; guided tour in English 
+ at set times (open Mo-Su 09:30-18:00). https://www.casadamusica.com/en/
+GEO:41.158900;-8.630800
+URL:https://www.casadamusica.com/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-44@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270412T123000
+DTEND:20270412T133000
+SUMMARY:Lunch near the centre
+DESCRIPTION:Day 12. Antiqvvm is closed on Mondays\; explicit casual walk-in
+  (no researched restaurant open at lunch in range).
+GEO:41.158900;-8.630800
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-45@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270412T193000
+DTEND:20270412T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 12. Antiqvvm closed Mondays\; explicit casual tasca walk-in
+  (no other researched place in range).
+GEO:41.146900;-8.626000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-46@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270413T093000
+DTEND:20270413T103000
+SUMMARY:Indoor morning: Rua de Santa Catarina arcades and cafés
+DESCRIPTION:Day 13. The museum repeat was dropped (closed until 14:00 on Tu
+ esdays)\; a free indoor morning under the covered arcades to ride out the 
+ drizzle.
+GEO:41.147000;-8.610500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-47@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270413T123000
+DTEND:20270413T131500
+SUMMARY:Confeitaria e Pastelaria Moura
+DESCRIPTION:Day 13. Light café lunch on Rua de Santa Catarina (open Mo-Fr 
+ 08:00-19:30). https://confeitariamoura.pt/
+GEO:41.148340;-8.609670
+URL:https://confeitariamoura.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-48@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270413T150000
+DTEND:20270413T160000
+SUMMARY:Rainy indoor afternoon: Rua de Santa Catarina and cafés
+DESCRIPTION:Day 13. Free indoor walk and people-watching to ride out the dr
+ izzle (no new ticketed sight left unused).
+GEO:41.147000;-8.610500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-49@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270413T193000
+DTEND:20270413T203000
+SUMMARY:Dinner near the centre
+DESCRIPTION:Day 13. Casual centre tasca walk-in (the far riverside dinner w
+ as swapped to keep dinner within the centre).
+GEO:41.147000;-8.610500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-50@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270414T100000
+DTEND:20270414T104500
+SUMMARY:Padaria Cristo Rei
+DESCRIPTION:Day 14. Bakery-café for pastéis de nata and a light local bre
+ akfast/café (open Mo-Sa 07:30-19:00). https://www.cristorei.com.pt
+GEO:41.150226;-8.608071
+URL:https://www.cristorei.com.pt
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-51@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270414T193000
+DTEND:20270414T203000
+SUMMARY:Dinner near Gaia
+DESCRIPTION:Day 14. Intentional casual walk-in by the river (no researched 
+ restaurant in range left unused).
+GEO:41.129200;-8.605700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-52@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270415T103000
+DTEND:20270415T111500
+SUMMARY:Café Piolho
+DESCRIPTION:Day 15. Historic café facing the university for a coffee and p
+ eople-watching (the Sé repeat was dropped). http://www.cafepiolho.com/
+GEO:41.146900;-8.616600
+URL:http://www.cafepiolho.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-53@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270415T193000
+DTEND:20270415T203000
+SUMMARY:Dinner near Gaia
+DESCRIPTION:Day 15. Intentional casual walk-in by the river (no researched 
+ restaurant in range left unused).
+GEO:41.129200;-8.605700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-54@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270416T100000
+DTEND:20270416T110000
+SUMMARY:Walk from the Airbnb to the Douro and back
+DESCRIPTION:Day 16. The Bolhão repeat was dropped\; a light riverside walk
+  from the Airbnb down to the Douro and back (the rest of the day is delibe
+ rately light).
+GEO:41.144000;-8.612000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-55@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270416T130000
+DTEND:20270416T140000
+SUMMARY:Light lunch by the Douro
+DESCRIPTION:Day 16. Casual light lunch by the river (the Chafariz repeat wa
+ s dropped).
+GEO:41.144000;-8.612000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-56@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270416T193000
+DTEND:20270416T203000
+SUMMARY:Pedro Lemos
+DESCRIPTION:Day 16. Michelin-starred tasting menu with rooftop terrace (ope
+ n Mon-Fri 19:00-23:00)\; take the metro/ride out to the Gaia-side dinner 
+ — the ~5 km trip is deliberate for this otherwise light riverside day. h
+ ttps://en.wikivoyage.org/wiki/Porto
+GEO:41.150200;-8.672100
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-57@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270417T130000
+DTEND:20270417T140000
+SUMMARY:Light lunch by the river
+DESCRIPTION:Day 17. Casual light lunch (the Confeitaria repeat was dropped)
+ .
+GEO:41.144000;-8.612000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-58@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270417T193000
+DTEND:20270417T203000
+SUMMARY:Dinner near Gaia
+DESCRIPTION:Day 17. Intentional casual walk-in (no researched restaurant in
+  range left unused).
+GEO:41.129200;-8.605700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-59@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270418T093000
+DTEND:20270418T110000
+SUMMARY:Foz do Douro (oceanfront\, surf & sunset)
+DESCRIPTION:Day 18. Ride/cycle along the river to the beach\, surf or relax
+  at the mouth of the Douro\; come back at sunset by the 'She Changes' monu
+ ment. https://en.wikivoyage.org/wiki/Porto
+GEO:41.173400;-8.688700
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-60@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270418T133000
+DTEND:20270418T143000
+SUMMARY:Lunch near Foz
+DESCRIPTION:Day 18. No researched restaurant in Foz\; casual seafood walk-i
+ n by the seafront.
+GEO:41.173400;-8.688700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-61@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270418T193000
+DTEND:20270418T203000
+SUMMARY:Dinner near Foz
+DESCRIPTION:Day 18. Pedro Lemos is closed on Sundays\; no researched dinner
+  in Foz — casual walk-in.
+GEO:41.173400;-8.688700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-62@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270419T100000
+DTEND:20270419T113000
+SUMMARY:Amarante (historic town day trip)
+DESCRIPTION:Day 19. Old bridges\, tiled churches and the São Gonçalo Sanc
+ tuary (azulejo interest). https://en.wikivoyage.org/wiki/Porto
+GEO:41.270000;-8.080500
+URL:https://en.wikivoyage.org/wiki/Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-63@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270419T133000
+DTEND:20270419T143000
+SUMMARY:Lunch near Amarante
+DESCRIPTION:Day 19. No researched restaurant in Amarante\; casual walk-in i
+ n the town centre.
+GEO:41.270000;-8.080500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-64@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270419T200000
+DTEND:20270419T210000
+SUMMARY:Dinner back in the centre
+DESCRIPTION:Day 19. Explicit casual tasca walk-in after the day trip (the P
+ edro Lemos repeat was dropped).
+GEO:41.145500;-8.610000
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-65@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270420T100000
+DTEND:20270420T110000
+SUMMARY:Farewalk of the Baixa/Ribeira tiles
+DESCRIPTION:Day 20. The Photography Centre repeat was dropped\; a relaxed f
+ ree farewell walk of the Baixa and Ribeira azulejos.
+GEO:41.140300;-8.613100
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-66@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270420T133000
+DTEND:20270420T143000
+SUMMARY:Tasca do Nuno
+DESCRIPTION:Day 20. Family tasca by the Clérigos area for the dish of the 
+ day\, ~€8-15. https://globaltripdiaries.com/where-to-eat-in-porto
+GEO:41.150637;-8.609880
+URL:https://globaltripdiaries.com/where-to-eat-in-porto
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-67@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270420T190000
+DTEND:20270420T200000
+SUMMARY:Euskalduna Studio
+DESCRIPTION:Day 20. Farewell chef's-table degustation\, '10 moments and som
+ e surprises' (open Mon-Sat 19:00-23:00\, closed Sun). http://www.euskaldun
+ astudio.pt
+GEO:41.147400;-8.600900
+URL:http://www.euskaldunastudio.pt
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-68@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270421T093000
+DTEND:20270421T103000
+SUMMARY:Indoor browse of Rua de Santa Catarina shops
+DESCRIPTION:Day 21. The Bolhão repeat was dropped\; a free indoor browse o
+ f the covered Rua de Santa Catarina arcades to ride out the rainy departur
+ e morning.
+GEO:41.147000;-8.610500
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-69@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270421T123000
+DTEND:20270421T133000
+SUMMARY:Lunch near the centre
+DESCRIPTION:Day 21. Light café lunch en route to the airport\; no unused r
+ esearched restaurant in range.
+GEO:41.158700;-8.608700
+END:VEVENT
+BEGIN:VEVENT
+UID:porto-2027-04-01-to-2027-04-21-70@trip-planner
+DTSTAMP:20261203T182409Z
+DTSTART:20270421T170000
+DTEND:20270421T180000
+SUMMARY:Depart from Porto
+DESCRIPTION:Day 21. Flight with Vueling\, Norwegian Air Sweden\; see Gettin
+ g there and back. https://kiwi.com/u/ptychwvsm3
+URL:https://kiwi.com/u/ptychwvsm3
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+{
+ "request": {
+  "tool": "airbnb_listing_details",
+  "args": {
+   "adults": 2,
+   "checkin": "2027-05-10",
+   "checkout": "2027-05-14",
+   "id": "9152658"
+  }
+ },
+ "saved_at": 1796307784.8744986,
+ "response": {
+  "status": "ok",
+  "count": 1,
+  "results": [
+   {
+    "listingUrl": "https://www.airbnb.com/rooms/9152658?check_in=2027-05-10&check_out=2027-05-14&adults=2&children=0&infants=0&pets=0",
+    "details": [
+     {
+      "id": "LOCATION_DEFAULT"
+     },
+     {
+      "id": "POLICIES_DEFAULT"
+     },
+     {
+      "id": "HIGHLIGHTS_DEFAULT"
+     },
+     {
+      "id": "DESCRIPTION_DEFAULT"
+     },
+     {
+      "id": "AMENITIES_DEFAULT",
+      "title": "What this place offers",
+      "seeAllAmenitiesGroups": {
+       "Bathroom": "Bathtub, Hair dryer, Shampoo, Conditioner, Body soap, Bidet, Hot water, Shower gel",
+       "Bedroom and laundry": "Essentials (Towels, bed sheets, soap, and toilet paper), Hangers, Bed linens, Extra pillows and blankets",
+       "Home safety": "Fire extinguisher, First aid kit",
+       "Internet and office": "Wifi",
+       "Kitchen and dining": "Kitchen (Space where guests can cook their own meals), Refrigerator, Microwave, Cooking basics (Pots and pans, oil, salt and pepper), Dishes and silverware (Plates, bowls, cups, cutlery, and other utensils), Stove, Oven",
+       "Location features": "Private entrance (Separate street or building entrance)",
+       "Outdoor": "Backyard (An open space on the property usually covered in grass)",
+       "Not included": "TV, Washer, Dryer, Air conditioning, Smoke alarm (This place may not have a smoke detector. Reach out to the host with any questions.), Carbon monoxide alarm (This place may not have a carbon monoxide detector. Reach out to the host with any questions.), Heating"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

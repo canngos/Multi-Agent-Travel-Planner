@@ -1,0 +1,198 @@
+{
+ "agents": {
+  "concierge": {
+   "tool_calls": 5,
+   "prompt_tokens": 42502,
+   "output_tokens": 909,
+   "llm_calls": 7,
+   "first_s": 10.1,
+   "last_s": 1627.5
+  },
+  "planning_pipeline": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 69.7,
+   "last_s": 1514.4
+  },
+  "flight_searcher": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 69.7,
+   "last_s": 69.7
+  },
+  "food_agent": {
+   "tool_calls": 6,
+   "prompt_tokens": 68265,
+   "output_tokens": 2826,
+   "llm_calls": 7,
+   "first_s": 90.4,
+   "last_s": 609.2
+  },
+  "airbnb_searcher": {
+   "tool_calls": 4,
+   "prompt_tokens": 44069,
+   "output_tokens": 2497,
+   "llm_calls": 5,
+   "first_s": 103.1,
+   "last_s": 546.7
+  },
+  "hotel_searcher": {
+   "tool_calls": 2,
+   "prompt_tokens": 17677,
+   "output_tokens": 4400,
+   "llm_calls": 3,
+   "first_s": 116.3,
+   "last_s": 641.4
+  },
+  "culture_agent": {
+   "tool_calls": 11,
+   "prompt_tokens": 165133,
+   "output_tokens": 3494,
+   "llm_calls": 8,
+   "first_s": 127.6,
+   "last_s": 679.8
+  },
+  "ground_searcher": {
+   "tool_calls": 4,
+   "prompt_tokens": 26463,
+   "output_tokens": 1817,
+   "llm_calls": 5,
+   "first_s": 127.6,
+   "last_s": 398.2
+  },
+  "transport_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 398.2,
+   "last_s": 398.2
+  },
+  "stay_team": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 641.4,
+   "last_s": 641.4
+  },
+  "review_loop": {
+   "tool_calls": 0,
+   "prompt_tokens": 0,
+   "output_tokens": 0,
+   "llm_calls": 0,
+   "first_s": 679.9,
+   "last_s": 679.9
+  },
+  "itinerary_writer": {
+   "tool_calls": 7,
+   "prompt_tokens": 218466,
+   "output_tokens": 18554,
+   "llm_calls": 10,
+   "first_s": 679.9,
+   "last_s": 1499.9
+  },
+  "plan_critic": {
+   "tool_calls": 5,
+   "prompt_tokens": 158402,
+   "output_tokens": 1659,
+   "llm_calls": 8,
+   "first_s": 959.2,
+   "last_s": 1514.4
+  },
+  "guide_writer": {
+   "tool_calls": 3,
+   "prompt_tokens": 66266,
+   "output_tokens": 4589,
+   "llm_calls": 3,
+   "first_s": 1610.9,
+   "last_s": 1623.2
+  }
+ },
+ "turns": [
+  {
+   "turn": 0,
+   "message": "We'd like a cheap 3-day trip to Tallinn for two, we like old towns and simple local food.",
+   "seconds": 10.2,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 1,
+   "message": "From Helsinki, 12-14 May 2027, we'd take the ferry. Total budget about 450 euros.",
+   "seconds": 23.0,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  },
+  {
+   "turn": 2,
+   "message": "Yes, please go ahead.",
+   "seconds": 1481.3,
+   "agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "flight_searcher",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic",
+    "planning_pipeline",
+    "review_loop",
+    "stay_team",
+    "transport_team"
+   ],
+   "llm_agents": [
+    "airbnb_searcher",
+    "concierge",
+    "culture_agent",
+    "food_agent",
+    "ground_searcher",
+    "hotel_searcher",
+    "itinerary_writer",
+    "plan_critic"
+   ]
+  },
+  {
+   "turn": 3,
+   "message": "Looks good, please write the guide.",
+   "seconds": 108.8,
+   "agents": [
+    "concierge",
+    "guide_writer"
+   ],
+   "llm_agents": [
+    "concierge",
+    "guide_writer"
+   ]
+  },
+  {
+   "turn": 4,
+   "message": "Which ferry do we take and how much does it cost?",
+   "seconds": 4.2,
+   "agents": [
+    "concierge"
+   ],
+   "llm_agents": [
+    "concierge"
+   ]
+  }
+ ],
+ "seconds": 1627.5,
+ "tool_calls": 47,
+ "demo": false,
+ "llm_cache_misses": 0
+}

@@ -1,0 +1,220 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Barcelona
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-1@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270603T120000
+DTEND:20270603T130000
+SUMMARY:Arrive in Barcelona
+DESCRIPTION:Day 1. Flight with SAS\; see Getting there and back. https://ki
+ wi.com/u/svugxppz7b
+URL:https://kiwi.com/u/svugxppz7b
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-2@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270603T140000
+DTEND:20270603T150000
+SUMMARY:Passeig del Born
+DESCRIPTION:Day 1. Broad medieval avenue from Santa Maria del Mar to El Bor
+ n\; a first stroll through the old harbour quarter. https://en.wikivoyage.
+ org/wiki/Barcelona/Ciutat_Vella
+GEO:41.384232;2.182438
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-3@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270603T150000
+DTEND:20270603T163000
+SUMMARY:Carrer Montcada / Gothic Quarter (Barri Gòtic)
+DESCRIPTION:Day 1. Wander the winding medieval streets\, hidden squares and
+  Gothic houses around Carrer Montcada. https://en.wikivoyage.org/wiki/Barc
+ elona/Ciutat_Vella
+GEO:41.384830;2.181310
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-4@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270603T193000
+DTEND:20270603T203000
+SUMMARY:El Xampanyet
+DESCRIPTION:Day 1. Evening tapas dinner near the Cathedral: Spanish small p
+ lates alongside cava\; open from 19:00\, so this is the day's dinner rathe
+ r than an early lunch. https://www.openstreetmap.org/node/1192709211
+GEO:41.384509;2.181675
+URL:https://www.openstreetmap.org/node/1192709211
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-5@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270604T093000
+DTEND:20270604T110000
+SUMMARY:Barcelona Cathedral (Santa Eulàlia)
+DESCRIPTION:Day 2. Gothic cathedral open 09:30\; see the cloister and the '
+ Well of the Geese' — fully indoors\, ideal for the rain. https://en.wiki
+ voyage.org/wiki/Barcelona/Ciutat_Vella
+GEO:41.383889;2.176389
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-6@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270604T110000
+DTEND:20270604T123000
+SUMMARY:Palau Güell
+DESCRIPTION:Day 2. Gaudí's early mansion for Eusebi Güell with its cave-l
+ ike vaulted basement and rooftop\; usually quieter than his later works 
+ — kept to ~2.5 h to fit the visit to Palau de la Música before it close
+ s. https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+GEO:41.378889;2.173861
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-7@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270604T140000
+DTEND:20270604T150000
+SUMMARY:Los Caracoles
+DESCRIPTION:Day 2. Lunch at the snail-restaurant near the Raval: spit-grill
+ ed chickens\, seafood and roasted meats. https://en.wikivoyage.org/wiki/Ba
+ rcelona/Ciutat_Vella
+GEO:41.379650;2.176492
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-8@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270604T150000
+DTEND:20270604T163000
+SUMMARY:Palau de la Música Catalana
+DESCRIPTION:Day 2. Domènech i Montaner's modernist concert hall — a UNES
+ CO masterpiece of colour\, light and sculptural detail\; entered last at 1
+ 5:00 because it closes 15:30 on Fridays. https://en.wikivoyage.org/wiki/Ba
+ rcelona/Ciutat_Vella
+GEO:41.387585;2.175226
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-9@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270604T193000
+DTEND:20270604T203000
+SUMMARY:Taller de Tapas
+DESCRIPTION:Day 2. Evening tapas dinner in the Gothic Quarter/Eixample edge
+ : graze through a board of Spanish small plates\; Bar Pinotxo was not poss
+ ible as it closes at 16:00. https://www.openstreetmap.org/node/364838793
+GEO:41.383672;2.180639
+URL:https://www.openstreetmap.org/node/364838793
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-10@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270605T093000
+DTEND:20270605T110000
+SUMMARY:Casa Batlló
+DESCRIPTION:Day 3. Gaudí's bone-like 'dragon' house on the Block of Discor
+ d — no straight lines\, dragon-scale roof and sculpted balconies. https:
+ //en.wikivoyage.org/wiki/Barcelona/Eixample
+GEO:41.391638;2.164770
+URL:https://en.wikivoyage.org/wiki/Barcelona/Eixample
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-11@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270605T120000
+DTEND:20270605T133000
+SUMMARY:La Pedrera (Casa Milà)
+DESCRIPTION:Day 3. Gaudí's rough undulating stone façade and spectacular 
+ sculpted roof terrace with views to the Sagrada Família. https://en.wikiv
+ oyage.org/wiki/Barcelona/Eixample
+GEO:41.395278;2.161667
+URL:https://en.wikivoyage.org/wiki/Barcelona/Eixample
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-12@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270605T150000
+DTEND:20270605T160000
+SUMMARY:Can Xurrades
+DESCRIPTION:Day 3. Mid-century break in Gràcia: traditional Catalan meat d
+ ishes such as Ous Estrellats plus a strong Catalan wine list. https://en.w
+ ikivoyage.org/wiki/Barcelona/Gr%C3%A0cia
+GEO:41.399497;2.155753
+URL:https://en.wikivoyage.org/wiki/Barcelona/Gr%C3%A0cia
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-13@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270605T170000
+DTEND:20270605T183000
+SUMMARY:Santa Maria del Mar
+DESCRIPTION:Day 3. Finest Catalan Gothic church\, open till 20:30\; its pur
+ e\, light-filled nave contrasts with the plain exterior. https://en.wikivo
+ yage.org/wiki/Barcelona/Ciutat_Vella
+GEO:41.383611;2.181944
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-14@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270605T193000
+DTEND:20270605T203000
+SUMMARY:7 Portes
+DESCRIPTION:Day 3. One of Barcelona's oldest restaurants — a splurge dinn
+ er of Paella Parellada and traditional Catalan dishes. https://en.wikivoya
+ ge.org/wiki/Barcelona/Ciutat_Vella
+GEO:41.382238;2.183442
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-15@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270606T093000
+DTEND:20270606T110000
+SUMMARY:Sagrada Família
+DESCRIPTION:Day 4. Gaudí's unfinished basilica: the forest of tree-branch 
+ columns inside and the carved Nativity and Passion façades — allow ~2.5
+  h. https://en.wikivoyage.org/wiki/Barcelona/Eixample
+GEO:41.403608;2.174442
+URL:https://en.wikivoyage.org/wiki/Barcelona/Eixample
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-16@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270606T120000
+DTEND:20270606T124500
+SUMMARY:Sucre Cremat - Autèntica Crema Catalana
+DESCRIPTION:Day 4. Late-morning sweet stop for authentic crema catalana bef
+ ore the final morning in the old town. https://www.openstreetmap.org/node/
+ 4101996852
+GEO:41.383057;2.181936
+URL:https://www.openstreetmap.org/node/4101996852
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-17@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270606T130000
+DTEND:20270606T143000
+SUMMARY:Picasso Museum
+DESCRIPTION:Day 4. Picasso's early Barcelona years in five medieval palaces
+  on Carrer Montcada\, open till 20:00 on Sunday\; finish the architecture-
+ and-art trip here. https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+GEO:41.385040;2.181030
+URL:https://en.wikivoyage.org/wiki/Barcelona/Ciutat_Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:barcelona-2027-06-03-to-2027-06-06-18@trip-planner
+DTSTAMP:20261203T161700Z
+DTSTART:20270606T190000
+DTEND:20270606T200000
+SUMMARY:Depart from Barcelona
+DESCRIPTION:Day 4. Flight with Vueling\, Norwegian Air Sweden\; see Getting
+  there and back. https://kiwi.com/u/dpjxxumsfp
+URL:https://kiwi.com/u/dpjxxumsfp
+END:VEVENT
+END:VCALENDAR

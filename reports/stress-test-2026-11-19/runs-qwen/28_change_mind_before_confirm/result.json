@@ -1,0 +1,231 @@
+{
+ "id": "28_change_mind_before_confirm",
+ "title": "Changes destination and dates twice before confirming",
+ "turns": [
+  {
+   "user": "3 days in Madrid, 2 adults from Helsinki, 3-5 June 2027, mid budget 1500 euros.",
+   "seconds": 10.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Great — that's almost everything. Shall I confirm the trip as:\n\n**Madrid, Spain · 3–5 June 2027 (3 days)**\n- From: Helsinki\n- 2 adults\n- Mid budget, 1,500 EUR total\n\nAnything you'd like to add — interests (history, food, museums…), a preferred day start time, or a slower/fuller pace? Or just say \"confirm\" and I'll start planning."
+    }
+   ]
+  },
+  {
+   "user": "Actually, make it Seville instead.",
+   "seconds": 17.6,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "No problem — here's the updated trip for your confirmation:\n\n**Seville, Spain · 3–5 June 2027 (3 days, 2 nights)**\n- From: Helsinki\n- 2 adults\n- Mid budget, 1,500 EUR total\n\nShall I go ahead and start planning?"
+    }
+   ]
+  },
+  {
+   "user": "Hmm no, Valencia, and 4 days: 3-6 June. Budget 1800.",
+   "seconds": 18.4,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Got it — updated trip:\n\n**Valencia, Spain · 3–6 June 2027 (4 days, 3 nights)**\n- From: Helsinki\n- 2 adults\n- Mid budget, 1,800 EUR total\n\nShall I go ahead and start planning?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 633.4,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Valencia (2027-06-03 to 2027-06-06)**\n\n- **Outbound:** Finnair, Wizz Air Malta flight 2027-06-03 07:30-16:15, 303 EUR\n- **Return:** Lufthansa flight 2027-06-06 18:00-01:35 (+1 day, 6 h 35 min), 406 EUR\n- **Stay:** Room with private bathroom in VLC (la Raïosa), 285 EUR in total\n\n- **Day 1 (Thu 2027-06-03):** 16:15 Arrive in Valencia · 17:00 Catedral de Santa Maria de València · 20:30 Bodega La Rentaora\n- **Day 2 (Fri 2027-06-04):** 09:30 L'Umbracle · 10:30 L'Oceanogràfic · 13:00 Alquería del Pou · 16:00 Museu de les Ciències Príncep Felip · 18:30 Ciutat de les Arts i les Ciències · 20:30 Taberna Comer Beber Amar\n- **Day 3 (Sat 2027-06-05):** 10:00 Museu Nacional de Ceràmica · 13:30 Restaurante Navarro · 16:00 Llotja de la Seda · 17:15 Església de Sant Nicolau · 18:00 Micalet · 20:30 Tasca Ángel\n- **Day 4 (Sun 2027-06-06):** 09:00 Monestir de Sant Miquel dels Reis · 10:00 Torres de Serranos · 11:30 Mercat de Colón · 18:00 Depart from Valencia\n\nEstimated total: 1620 EUR (budget 1800 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 97.5,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: valencia-2027-06-03-to-2027-06-06.md (and valencia-2027-06-03-to-2027-06-06.html, best opened in a browser), the calendar valencia-2027-06-03-to-2027-06-06.ics, the map valencia-2027-06-03-to-2027-06-06.geojson in the output folder.\nTransport: out Finnair, Wizz Air Malta flight 3 Jun 07:30; back Lufthansa flight 6 Jun 18:00.\nStay: Room with private bathroom in VLC (€285 in total).\nEstimated total: €1620, within your €1800 budget.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 05 Jun 2027, 3 days and 2 nights.",
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 03 Jun - 06 Jun 2027, 4 days and 3 nights.",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 53,
+ "agents": {
+  "concierge": {
+   "events": 15,
+   "tool_calls": 7,
+   "first": 10.942781899939291,
+   "last": 681.9416195999365
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 61.923386099981144,
+   "last": 680.432538199937
+  },
+  "food_agent": {
+   "events": 11,
+   "tool_calls": 5,
+   "first": 66.15253399999347,
+   "last": 194.46892729995307
+  },
+  "airbnb_searcher": {
+   "events": 9,
+   "tool_calls": 4,
+   "first": 67.96654439996928,
+   "last": 157.9794366999995
+  },
+  "flight_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 73.47514779993799,
+   "last": 184.1005431000376
+  },
+  "culture_agent": {
+   "events": 9,
+   "tool_calls": 8,
+   "first": 77.84337270003743,
+   "last": 189.3214636000339
+  },
+  "ground_searcher": {
+   "events": 14,
+   "tool_calls": 6,
+   "first": 77.9967120999936,
+   "last": 150.13407309993636
+  },
+  "hotel_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 78.0636590999784,
+   "last": 157.7527763999533
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 157.9828488000203,
+   "last": 157.9828488000203
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 184.1576267000055,
+   "last": 184.1576267000055
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 194.4826456999872,
+   "last": 194.4826456999872
+  },
+  "itinerary_writer": {
+   "events": 31,
+   "tool_calls": 11,
+   "first": 194.48283079999965,
+   "last": 668.7592971000122
+  },
+  "plan_critic": {
+   "events": 15,
+   "tool_calls": 3,
+   "first": 354.5235699999612,
+   "last": 680.4320207999554
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 763.9319477999816,
+   "last": 777.9367209000047
+  }
+ },
+ "seconds": 778.0,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Valencia",
+  "start_date": "2027-06-03",
+  "end_date": "2027-06-06",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 1800.0,
+  "interests": [],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 39.46971,
+  "destination_lon": -0.37634,
+  "destination_country": "Spain",
+  "nights": 3,
+  "days": 4
+ },
+ "plan_status": "approved",
+ "cost_total": 1620.4,
+ "n_days": 4,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 4,
+   "issue": "far_meal",
+   "detail": "'Mercat de Colón' is 2.3 km from the day's sights.",
+   "alternatives": [
+    {
+     "name": "Central Bar",
+     "kind": "restaurant",
+     "km": 1.9,
+     "hours": "Mon-Sat 06:30-15:30",
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "Bar Ricardo",
+     "kind": "restaurant",
+     "km": 2.2,
+     "hours": "Tue-Sat 08:00-00:00; closed public holidays",
+     "ticket_eur": null,
+     "budget_tier": "mid"
+    },
+    {
+     "name": "El Rubio",
+     "kind": "restaurant",
+     "km": 2.2,
+     "hours": null,
+     "ticket_eur": null,
+     "budget_tier": "low"
+    }
+   ]
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 16307
+ }
+}

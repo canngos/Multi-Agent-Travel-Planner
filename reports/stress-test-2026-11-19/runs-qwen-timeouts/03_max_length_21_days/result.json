@@ -1,0 +1,308 @@
+{
+ "id": "03_max_length_21_days",
+ "title": "21-day trip to Porto (the stated maximum)",
+ "turns": [
+  {
+   "user": "I want to spend 21 days in Porto, from 1 April 2027 to 21 April 2027, alone, from Helsinki. Mid budget, about 3000 euros. Wine, azulejos, surfing.",
+   "seconds": 17.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I can collect all of those details, but one thing won't work: the planning service is best set up for trips of 2–10 days (3, 5 or 7 are typical), so a single 21-day brief is too long for it.\n\nCould you pick how you'd like to handle that? For example:\n- Trim the trip to 10 days (e.g. 1–10 April 2027), or\n- Split it into two shorter Porto trips back to back (e.g. 1–10 and 11–21 April 2027) and I'll plan them one at a time.\n\nEverything else I have: Porto (Portugal), 1–21 April 2027, solo, from Helsinki, mid budget around 3,000 EUR, interests in wine, azulejos and surfing. Just let me know the dates you'd like and I'll set it up."
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 3600.0,
+   "replies": []
+  }
+ ],
+ "errors": [
+  "TIMEOUT after 3600s on turn: Yes, that's right, go ahead."
+ ],
+ "tool_errors": [
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <?xml version=\"1.0\" enco",
+  "airbnb_searcher: airbnb_search -> error Airbnb found 18 listings, none within 15 km of the centre; search again with a central neighbourhood of Baixa, e.g. '<neighbourhood>, Baixa'",
+  "food_agent: find_restaurants -> error Overpass unavailable (overpass-api.de: HTTP 502: # 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a | maps.mail.ru: HTTP 504: <html>\r\n<head><title>504",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 52,
+ "agents": {
+  "concierge": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 17.270592499990016,
+   "last": 46.382374400040135
+  },
+  "planning_pipeline": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 46.383457500021905,
+   "last": 46.383457500021905
+  },
+  "food_agent": {
+   "events": 15,
+   "tool_calls": 9,
+   "first": 58.359735700068995,
+   "last": 433.6196275000693
+  },
+  "airbnb_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 60.063213099958375,
+   "last": 348.8327714999905
+  },
+  "culture_agent": {
+   "events": 30,
+   "tool_calls": 14,
+   "first": 60.19132730003912,
+   "last": 479.77242389996536
+  },
+  "flight_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 60.25500570004806,
+   "last": 326.08875540003646
+  },
+  "ground_searcher": {
+   "events": 12,
+   "tool_calls": 5,
+   "first": 66.19363900006283,
+   "last": 347.3705693000229
+  },
+  "hotel_searcher": {
+   "events": 5,
+   "tool_calls": 2,
+   "first": 66.9732653000392,
+   "last": 320.21098970004823
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 347.37154039996676,
+   "last": 347.37154039996676
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 348.8362216000678,
+   "last": 348.8362216000678
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 479.77283559995703,
+   "last": 479.77283559995703
+  },
+  "itinerary_writer": {
+   "events": 28,
+   "tool_calls": 12,
+   "first": 479.7729834000347,
+   "last": 3186.142504699994
+  },
+  "plan_critic": {
+   "events": 7,
+   "tool_calls": 2,
+   "first": 867.1264959999826,
+   "last": 1143.583043599967
+  }
+ },
+ "seconds": 3617.3,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Porto",
+  "start_date": "2027-04-01",
+  "end_date": "2027-04-10",
+  "travellers": 1,
+  "budget_tier": "mid",
+  "total_budget_eur": 3000.0,
+  "interests": [
+   "wine",
+   "azulejos",
+   "surfing"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 41.15022,
+  "destination_lon": -8.61035,
+  "destination_country": "Portugal",
+  "nights": 9,
+  "days": 10
+ },
+ "plan_status": null,
+ "cost_total": 1844.5,
+ "n_days": 10,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ]
+ ],
+ "final_must_fix": [
+  {
+   "day": 3,
+   "issue": "repeated_place",
+   "detail": "'Ribeira (historic riverside quarter)' is also on day 1: use each place once."
+  }
+ ],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "missing_meal",
+   "detail": "No lunch planned.",
+   "alternatives": []
+  },
+  {
+   "day": 2,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:00-20:00.",
+   "alternatives": [
+    {
+     "name": "Casa da Música",
+     "kind": "sight",
+     "km": 2.3,
+     "hours": "Mo-Su 09:30-18:00",
+     "ticket_eur": 10.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "issue": "thin_day",
+   "detail": "Only 1 sight(s) on a full day.",
+   "alternatives": []
+  },
+  {
+   "day": 5,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:30-20:00.",
+   "alternatives": []
+  },
+  {
+   "day": 5,
+   "issue": "long_walk",
+   "detail": "8.7 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 5,
+   "issue": "far_meal",
+   "detail": "'Casa Da Foz' is 2.9 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 5,
+   "issue": "far_meal",
+   "detail": "'Pedro Lemos' is 2.9 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 6,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:30-20:00.",
+   "alternatives": [
+    {
+     "name": "Casa da Música",
+     "kind": "sight",
+     "km": 1.8,
+     "hours": "Mo-Su 09:30-18:00",
+     "ticket_eur": 10.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "issue": "thin_day",
+   "detail": "Only 1 sight(s) on a full day.",
+   "alternatives": [
+    {
+     "name": "Casa da Música",
+     "kind": "sight",
+     "km": 2.1,
+     "hours": "Mo-Su 09:30-18:00",
+     "ticket_eur": 10.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 15:00-20:00.",
+   "alternatives": [
+    {
+     "name": "Casa da Música",
+     "kind": "sight",
+     "km": 2.1,
+     "hours": "Mo-Su 09:30-18:00",
+     "ticket_eur": 10.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "issue": "thin_day",
+   "detail": "Only 1 sight(s) on a full day.",
+   "alternatives": []
+  },
+  {
+   "day": 8,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 09:30-14:00.",
+   "alternatives": []
+  },
+  {
+   "day": 8,
+   "issue": "empty_gap",
+   "detail": "Nothing planned 14:00-20:00.",
+   "alternatives": []
+  },
+  {
+   "day": 8,
+   "issue": "long_walk",
+   "detail": "9.1 km straight-line between the day's stops: regroup or add a metro/tram note."
+  },
+  {
+   "day": 8,
+   "issue": "far_meal",
+   "detail": "'Café Piolho / Âncora d'Ouro' is 8.1 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 8,
+   "issue": "far_meal",
+   "detail": "'Antiqvvm' is 7.2 km from the day's sights.",
+   "alternatives": []
+  },
+  {
+   "day": 9,
+   "issue": "thin_day",
+   "detail": "Only 1 sight(s) on a full day.",
+   "alternatives": [
+    {
+     "name": "Casa da Música",
+     "kind": "sight",
+     "km": 2.4,
+     "hours": "Mo-Su 09:30-18:00",
+     "ticket_eur": 10.0,
+     "budget_tier": null
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "issue": "missing_meal",
+   "detail": "No dinner planned.",
+   "alternatives": []
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": []
+ }
+}

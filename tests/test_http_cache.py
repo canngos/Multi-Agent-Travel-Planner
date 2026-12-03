@@ -173,7 +173,7 @@ async def test_cached_helper_for_non_http_producers(tmp_cache, monkeypatch):
 
 
 def test_unicode_round_trip(tmp_cache):
-    """GPT OSS output contains characters that Windows cp1252 cannot encode."""
+    """LLM output contains characters that Windows cp1252 cannot encode."""
     _cache.write("u", {"k": 1}, {"text": "horse‑drawn\u202fTram 28 — São Jorge"})
     assert _cache.read("u", {"k": 1}) == (True, {"text": "horse‑drawn\u202fTram 28 — São Jorge"})
 

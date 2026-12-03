@@ -1,0 +1,41 @@
+{
+ "id": "19_vague_destination",
+ "title": "No destination: 'somewhere warm and cheap'",
+ "turns": [
+  {
+   "user": "Somewhere warm and cheap in February, for a week, two of us from Helsinki. You choose.",
+   "seconds": 14.7,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I can't pick the destination for you — the service plans one trip to a city you choose, and it can't compare prices before the trip brief is saved.\n\nCould you pick a warm, budget-friendly city? If you give me the city, plus your exact dates in February, I'll take it from there (I'll also note: two travellers, departing from Helsinki, one week)."
+    }
+   ]
+  },
+  {
+   "user": "I really don't know, just pick the best one for us.",
+   "seconds": 11.9,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I get it, but I'm not allowed to choose the destination — nobody searches prices before the trip brief is saved, so \"best for us\" would just be a guess from me.\n\nPick any warm, cheap city you're drawn to (Tunis, Cairo, Marrakech, Istanbul, Bali, etc.), and give me your exact dates in February. The rest — transport, stay, sights, food and the day-by-day guide — I'll handle for the two of you from Helsinki."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 14.73889809998218,
+   "last": 26.59577730007004
+  }
+ },
+ "seconds": 26.6,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}

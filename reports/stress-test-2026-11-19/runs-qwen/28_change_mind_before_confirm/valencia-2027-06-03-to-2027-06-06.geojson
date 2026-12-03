@@ -1,0 +1,343 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.38725,
+     39.45782
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Room with private bathroom in VLC",
+    "url": "https://www.airbnb.com/rooms/834742930494145993?check_in=2027-06-03&check_out=2027-06-06&adults=2"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37506,
+     39.4756
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Catedral de Santa Maria de València",
+    "url": "https://catedraldevalencia.es/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.38025,
+     39.47779
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-06-03",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Bodega La Rentaora",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3538,
+     39.4552
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "L'Umbracle",
+    "url": "http://www.cac.es/umbracle/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3472,
+     39.4531
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "L'Oceanogràfic",
+    "url": "https://www.oceanografic.org/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.35334,
+     39.45048
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Alquería del Pou",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3516,
+     39.4558
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Museu de les Ciències Príncep Felip",
+    "url": "http://www.cac.es/en/museu-de-les-ciencies.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.35,
+     39.4542
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "18:30",
+    "kind": "sight",
+    "name": "Ciutat de les Arts i les Ciències",
+    "url": "https://en.wikipedia.org/wiki/City_of_Arts_and_Sciences"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.35779,
+     39.46335
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-06-04",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Taberna Comer Beber Amar",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37481,
+     39.47255
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Museu Nacional de Ceràmica",
+    "url": "http://www.mecd.gob.es/mnceramica/en/home.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37803,
+     39.46931
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Restaurante Navarro",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37843,
+     39.47441
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Llotja de la Seda",
+    "url": "https://en.wikipedia.org/wiki/Lonja_de_la_Seda"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37881,
+     39.47613
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "17:15",
+    "kind": "sight",
+    "name": "Església de Sant Nicolau",
+    "url": "http://sannicolasvalencia.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3756,
+     39.47529
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "18:00",
+    "kind": "sight",
+    "name": "Micalet",
+    "url": "http://www.catedraldevalencia.es/en/miguelete-torre.php"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37766,
+     39.47486
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-06-05",
+    "time": "20:30",
+    "kind": "restaurant",
+    "name": "Tasca Ángel",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.36909,
+     39.49931
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "09:00",
+    "kind": "sight",
+    "name": "Monestir de Sant Miquel dels Reis",
+    "url": "https://bv.gva.es/va/visites"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.37601,
+     39.4792
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Torres de Serranos",
+    "url": "https://www.openstreetmap.org/way/9281502"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.3684,
+     39.4689
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 4,
+    "date": "2027-06-06",
+    "time": "11:30",
+    "kind": "cafe",
+    "name": "Mercat de Colón",
+    "url": "https://en.wikivoyage.org/wiki/Valencia"
+   }
+  }
+ ]
+}

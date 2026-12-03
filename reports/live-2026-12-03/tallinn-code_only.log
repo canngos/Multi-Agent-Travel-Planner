@@ -1,0 +1,166 @@
+App "run_trip" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+
+>>> YOU: We'd like a cheap 3-day trip to Tallinn for two, we like old towns and simple local food.
+[  23.3s] CONCIERGE:
+Great choice! To put the trip together, I just need the dates — when would you like to go (e.g. 15–17 May 2027)?
+
+>>> YOU: From Helsinki, 12-14 May 2027, we'd take the ferry. Total budget about 450 euros.
+[  43.9s] concierge            calls geocode_place({"name": "Tallinn"})
+[  43.9s] concierge            calls geocode_place({"name": "Helsinki"})
+[ 105.3s] concierge            calls save_trip_brief({"destination": "Tallinn", "start_date": "2027-05-12", "end_date": "2027-05-14", "origin": "Helsinki)
+[ 105.3s] concierge              -> save_trip_brief: needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they con
+[ 146.5s] CONCIERGE:
+Here's your trip at a glance:
+
+- **Destination:** Tallinn, Estonia — 12–14 May 2027 (3 days, 2 nights)
+- **From:** Helsinki, by ferry (no flights, trains or buses)
+- **Travellers:** 2
+- **Budget:** low, about 450 EUR total
+- **Interests:** old town, simple local food
+
+Does this look right?
+
+>>> YOU: Yes, please go ahead.
+[ 203.6s] concierge            calls save_trip_brief({"destination": "Tallinn", "start_date": "2027-05-12", "end_date": "2027-05-14", "origin": "Helsinki)
+[ 226.1s] food_agent           calls local_dishes({"country": "Estonia"})
+[ 226.1s] food_agent           calls wikivoyage_section({"page": "Tallinn", "section": "Eat"})
+[ 226.9s] airbnb_searcher      calls airbnb_search({"location": "Tallinn, Estonia", "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2})
+[ 228.5s] hotel_searcher       calls search_google_hotels({"area": "Tallinn", "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2, "sort_by": "lowe)
+[ 230.6s] culture_agent        calls find_sights({"lat": 59.43724, "lon": 24.75727, "interests": ["old town", "local food"], "radius_km": 3, "limit":)
+[ 234.9s] ground_searcher      calls plan_public_transport({"from_lat": 60.16662, "from_lon": 24.94354, "to_lat": 59.43724, "to_lon": 24.75727, "depart_date": )
+[ 261.7s] food_agent           calls find_restaurants({"lat": 59.43724, "lon": 24.75727, "radius_m": 800, "limit": 20})
+[ 262.7s] culture_agent        calls wikivoyage_section({"page": "Tallinn", "section": "See"})
+[ 265.7s] airbnb_searcher      calls airbnb_search({"location": "Vanalinn, Tallinn, Estonia", "checkin": "2027-05-12", "checkout": "2027-05-14", "adult)
+[ 268.9s] hotel_searcher       calls search_hotel_rates({"lat": 59.43724, "lon": 24.75727, "checkin": "2027-05-12", "checkout": "2027-05-14", "adults": 2, ")
+[ 281.2s] ground_searcher      calls plan_public_transport({"depart_date": "2027-05-14", "depart_time": "07:00", "from_lat": 59.43724, "from_lon": 24.75727, "m)
+[ 300.1s] food_agent           calls web_search({"query": "placeholder"})
+[ 303.8s] culture_agent        calls find_sight_hours({"lat": 59.43724, "lon": 24.75727, "radius_km": 6, "limit": 60})
+[ 311.7s] airbnb_searcher      calls airbnb_search({"location": "Nõmme, Tallinn, Estonia", "checkin": "2027-05-12", "checkout": "2027-05-14", "adults":)
+[2026-12-03T15:18:50.275Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T15:18:50.276Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T15:18:50.276Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T15:18:50.284Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Nõmme, Tallinn, Estonia",
+    "checkin": "2027-05-12",
+    "checkout": "2027-05-14",
+    "adults": 2
+  }
+}
+[2026-12-03T15:18:50.284Z] [INFO] Geocoding location via Photon: {
+  "location": "Nõmme, Tallinn, Estonia"
+}
+[2026-12-03T15:18:50.598Z] [INFO] Photon selected feature: {
+  "location": "Nõmme, Tallinn, Estonia",
+  "type": "district",
+  "name": "Nõmme",
+  "country": "Eesti",
+  "hasExtent": true
+}
+[2026-12-03T15:18:50.598Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Nõmme, Tallinn, Estonia",
+  "coords": {
+    "sw_lat": "59.2518076",
+    "ne_lat": "59.4951915",
+    "sw_lng": "24.5108839",
+    "ne_lng": "24.8735620",
+    "displayName": "Nõmme"
+  }
+}
+[2026-12-03T15:18:50.599Z] [INFO] Performing Airbnb search: {
+  "location": "Nõmme, Tallinn, Estonia",
+  "checkin": "2027-05-12",
+  "checkout": "2027-05-14",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T15:18:51.498Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T15:18:51.498Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1214ms",
+  "success": true
+}
+[ 323.8s] ground_searcher      calls web_search({"query": "Tallink Helsinki Tallinn ferry ticket price per person", "max_results": 5})
+[ 364.6s] culture_agent        calls wiki_summary({"title": "Toompea Castle, Tallinn"})
+[ 377.6s] ground_searcher      calls web_search({"max_results": 5, "query": "Viking Line Tallinn Helsinki ferry ticket price per person"})
+[ 417.7s] culture_agent        calls wiki_summary({"title": "St. Olaf's Church, Tallinn"})
+[ 452.8s] culture_agent        calls web_search({"query": "Tallinn town hall tower opening hours ticket price 2025", "max_results": 5})
+[ 472.2s] culture_agent        calls web_search({"query": "Toompea castle ticket price Tallinn Fat Margaret ticket price 2025", "max_results": 5})
+[ 491.8s] culture_agent        calls web_search({"query": "Tallinn May 2027 events festival", "max_results": 5})
+[ 645.7s] itinerary_writer     calls get_forecast({"lat": 59.43724, "lon": 24.75727, "start_date": "2027-05-12", "end_date": "2027-05-14"})
+[ 696.4s] itinerary_writer     calls cluster_by_distance({"places": [{"name": "Town Hall Square (Raekoja plats)", "lat": 59.43738, "lon": 24.74553}, {"name":)
+[ 718.1s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 52, "stay_total_eur": 62, "activities_total_eur": 54.6, "days": 3, "travelle)
+[ 734.0s] itinerary_writer     calls get_forecast({"lat": 59.43724, "lon": 24.75727, "start_date": "2027-05-12", "end_date": "2027-05-14"})
+[ 998.6s] itinerary_writer     calls get_forecast({"lat": 59.43724, "lon": 24.75727, "start_date": "2027-05-12", "end_date": "2027-05-14"})
+[1007.7s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 52, "stay_total_eur": 62, "activities_total_eur": 94.9, "days": 3, "travelle)
+[1023.4s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 52, "stay_total_eur": 62, "activities_total_eur": 94.9, "days": 3, "travelle)
+[1031.7s] itinerary_writer     calls calculate_trip_cost({"activities_total_eur": 75.9, "budget_tier": "low", "days": 3, "extra_food_eur": 30, "stay_total_eu)
+[1194.2s] itinerary_writer     calls get_forecast({"lat": 59.43724, "lon": 24.75727, "start_date": "2027-05-12", "end_date": "2027-05-14"})
+[1207.0s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 52, "stay_total_eur": 62, "activities_total_eur": 59.4, "days": 3, "travelle)
+[1457.7s] itinerary_writer     calls calculate_trip_cost({"transport_total_eur": 52, "stay_total_eur": 62, "activities_total_eur": 29.7, "days": 3, "travelle)
+
+>>> YOU: Looks good, please write the guide.
+[1654.4s] concierge            calls approve_plan({})
+[1949.5s] guide_writer         calls save_guide({"filename_slug": "tallinn-2027-05-12-to-2027-05-14", "markdown_text": "# Tallinn trip guide: 2027-0)
+[1967.7s] guide_writer         calls export_calendar({})
+[1967.7s] guide_writer         calls export_map_stops({})
+[1988.7s] GUIDE_WRITER:
+Your trip guide is ready: tallinn-2027-05-12-to-2027-05-14.md (and tallinn-2027-05-12-to-2027-05-14.html, best opened in a browser), the calendar tallinn-2027-05-12-to-2027-05-14.ics, the map tallinn-2027-05-12-to-2027-05-14.geojson in the output folder.
+Transport: out Tallink Grupp AS ferry 12 May 10:05; back Viking Line ferry 14 May 10:28.
+Stay: Old Town Munkenhof Guesthouse (€62 in total).
+Estimated total: €443, within your €450 budget.
+The guide ends with a few points to check before booking.
+
+Days in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. "we wake up early, start at 07:00", "we stay out late" or "a more relaxed pace, please"), tell me: I will keep the research and only plan the days again, which is quicker.
+
+>>> YOU: Which ferry do we take and how much does it cost?
+[2004.3s] CONCIERGE:
+You take two different ferries:
+
+- **Outbound (Wed 12 May):** Tallink Grupp AS, 10:05 → 12:45 — €18 for both of you
+- **Return (Fri 14 May):** Viking Line, 10:28 → 13:37 — €34 for both of you
+
+So **€52 in total** for the ferries. Note that these are web estimates on typical timetables (the 2027 dates are beyond the published schedule), so it's worth checking the real times and fares before booking.
+
+--- 2004 s, 40 tool calls. Agent timeline (first -> last event):
+   concierge               23.3s ->  2004.3s
+   planning_pipeline      203.6s ->  1652.9s
+   flight_searcher        203.6s ->   203.6s
+   food_agent             226.1s ->   588.2s
+   airbnb_searcher        226.9s ->   562.1s
+   hotel_searcher         228.5s ->   510.4s
+   culture_agent          230.6s ->   635.3s
+   ground_searcher        234.9s ->   547.9s
+   transport_team         547.9s ->   547.9s
+   stay_team              562.1s ->   562.1s
+   review_loop            635.4s ->  1652.9s
+   itinerary_writer       635.4s ->  1652.9s
+   plan_critic            974.8s ->  1652.9s
+   guide_writer          1949.5s ->  1988.7s
+LLM cache misses: 0
+
+itinerary: 3 days, cost total 443.4 EUR; review rounds: [(1, 'REVISE'), (2, 'REVISE'), (3, 'REVISE'), (4, 'REVISE')]
+guide: C:\Users\canba\Desktop\university\AI-Engineering\Multi-Agent-Travel-Planner\reports\live-2026-12-03\tallinn-2027-05-12-to-2027-05-14.md
+PASS  itinerary is valid JSON in the shared schema
+PASS  itinerary has 3 days
+PASS  every itinerary link came from research or tool results
+PASS  guide saved as .md and .html
+PASS  every guide link came from research or tool results
+PASS  review loop ran (approved, or stopped after 4 rounds)
+FAIL  final plan has no must-fix problems (code check)
+PASS  the concierge answered the follow-up question
+PASS  the user approved the reviewed plan before the guide was written
+
+FAIL

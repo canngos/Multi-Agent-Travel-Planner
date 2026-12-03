@@ -1,0 +1,343 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7856871,
+     52.3289726
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "Corendon Amsterdam Schiphol Airport, a Tribute Portfolio Hotel",
+    "url": "https://www.booking.com/searchresults.html?ss=Corendon+Amsterdam+Schiphol+Airport%2C+a+Tribute+Portfolio+Hotel%2C+Amsterdam&checkin=2027-07-14&checkout=2027-07-17&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88616,
+     52.37757
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-07-14",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "The Pancake Bakery",
+    "url": "http://www.pancake.nl/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.912111,
+     52.373853
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-07-14",
+    "time": "13:45",
+    "kind": "sight",
+    "name": "NEMO Science Museum",
+    "url": "https://www.nemosciencemuseum.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.90125,
+     52.369369
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-07-14",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Rembrandt House Museum (Het Rembrandthuis)",
+    "url": "https://www.rembrandthuis.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.888703,
+     52.368661
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-07-14",
+    "time": "18:00",
+    "kind": "restaurant",
+    "name": "Café Luxembourg",
+    "url": "https://www.luxembourg.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.886241,
+     52.367882
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Museum Het Grachtenhuis (Museum of the Canals)",
+    "url": "http://www.hetgrachtenhuis.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.883934,
+     52.374542
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "11:15",
+    "kind": "sight",
+    "name": "Westerkerk",
+    "url": "http://www.westerkerk.nl/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88318,
+     52.3705
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Pancakes! Amsterdam",
+    "url": "http://www.pancakesamsterdam.com/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88404,
+     52.375147
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "14:00",
+    "kind": "sight",
+    "name": "Anne Frank House",
+    "url": "http://www.annefrank.org/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.891692,
+     52.373923
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "15:15",
+    "kind": "sight",
+    "name": "Nieuwe Kerk (New Church)",
+    "url": "https://www.nieuwekerk.nl/en/exhibitions/the-roof-of-amsterdam"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.883282,
+     52.378022
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-07-15",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Kinnaree",
+    "url": "http://www.restaurantkinnaree.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.881111,
+     52.358333
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 3,
+    "date": "2027-07-16",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Van Gogh Museum",
+    "url": "https://www.vangoghmuseum.nl/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.89183,
+     52.36169
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-07-16",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Holtkamp",
+    "url": "https://en.wikivoyage.org/wiki/Amsterdam/Canal_District"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.885325,
+     52.359969
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-07-16",
+    "time": "13:30",
+    "kind": "sight",
+    "name": "Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88473,
+     52.36354
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-07-16",
+    "time": "18:30",
+    "kind": "restaurant",
+    "name": "De Blauwe Hollander",
+    "url": "http://www.deblauwehollander.nl"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.866389,
+     52.366944
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 4,
+    "date": "2027-07-17",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Cycling in Amsterdam (city bike rental)",
+    "url": "https://www.yellowbike.nl/en/cycling-routes-amsterdam"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.866389,
+     52.356944
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-07-17",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Vondelpark",
+    "url": "https://en.wikipedia.org/wiki/Vondelpark"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8788,
+     52.3693
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 4,
+    "date": "2027-07-17",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Burgermeester",
+    "url": "http://www.burgermeester.eu/"
+   }
+  }
+ ]
+}

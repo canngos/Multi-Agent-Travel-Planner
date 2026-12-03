@@ -1,0 +1,81 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74532,
+     59.43699
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "13:30",
+    "kind": "sight",
+    "name": "Town Hall (Tallinna raekoda)",
+    "url": "http://raekoda.tallinn.ee/town-hall"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74285,
+     59.4372
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "14:15",
+    "kind": "restaurant",
+    "name": "Aed (Von Krahli Aed)",
+    "url": "http://www.vonkrahl.ee/en/von-krahli-aed/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74786,
+     59.44136
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "St. Olaf's Church (Oleviste kirik)",
+    "url": "https://www.tallinn-trip.com/guides/st-olaf-church-tower"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74269,
+     59.43591
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-15",
+    "time": "16:45",
+    "kind": "sight",
+    "name": "St. Nicholas Church",
+    "url": "https://nigulistemuuseum.ekm.ee/en/st-nicholas-church/"
+   }
+  }
+ ]
+}

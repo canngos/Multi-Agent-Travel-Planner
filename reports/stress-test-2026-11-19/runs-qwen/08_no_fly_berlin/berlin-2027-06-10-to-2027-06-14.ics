@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Berlin
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-1@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270610T100600
+DTEND:20270610T110600
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Bus with UAB Kautra\; see Getting there and back. https:
+ //www.autobusubilietai.lt
+URL:https://www.autobusubilietai.lt
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-2@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270611T140200
+DTEND:20270611T150200
+SUMMARY:Arrive in Berlin
+DESCRIPTION:Day 2. Bus with UAB Kautra\; see Getting there and back. https:
+ //www.autobusubilietai.lt
+URL:https://www.autobusubilietai.lt
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-3@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270611T160000
+DTEND:20270611T170000
+SUMMARY:Chay Viet
+DESCRIPTION:Day 2. Quick arrival lunch in Mitte — vegetarian Vietnamese m
+ ains from €6.90\, lunch from €5.90 incl. dessert\; a short walk from U
+  Hausvogteiplatz that the day's ~5 km walk already covers. https://en.wiki
+ voyage.org/wiki/Berlin/Mitte
+GEO:52.534200;13.397960
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-4@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270611T173000
+DTEND:20270611T190000
+SUMMARY:Tränenpalast (Palace of Tears)
+DESCRIPTION:Day 2. Free Cold War museum at Friedrichstraße\; open Fri unti
+ l 19:00\, so keep it under 1.5 h. http://www.hdg.de/traenenpalast/
+GEO:52.520800;13.386900
+URL:http://www.hdg.de/traenenpalast/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-5@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270611T200000
+DTEND:20270611T210000
+SUMMARY:Witty's Currywurst
+DESCRIPTION:Day 2. Late pre-club dinner on the way to the club — organic 
+ currywurst and fries\, the quintessential Berlin must-try on a budget. htt
+ ps://en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.520242;13.388122
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-6@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270611T213000
+DTEND:20270611T230000
+SUMMARY:Berghain / Panorama Bar
+DESCRIPTION:Day 2. The flagship techno night — house/disco upstairs at Pa
+ norama\; entry from €25 is cash and not guaranteed by door policy. https
+ ://europenightlife.com/germany/berlin/best-clubs-in-berlin
+GEO:52.504479;13.431772
+URL:https://europenightlife.com/germany/berlin/best-clubs-in-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-7@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270612T103000
+DTEND:20270612T120000
+SUMMARY:Neues Museum
+DESCRIPTION:Day 3. Rainy day\, so head straight to the indoor island museum
+ s — the Egyptian collection and the Nefertiti bust (opens 10:00 on Satur
+ day\, so start a half hour in). https://en.wikipedia.org/wiki/Neues%20Muse
+ um
+GEO:52.520170;13.397730
+URL:https://en.wikipedia.org/wiki/Neues%20Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-8@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270612T124500
+DTEND:20270612T140000
+SUMMARY:Altes Museum
+DESCRIPTION:Day 3. Schinkel's domed rotunda and the 'New Antiquities in the
+  Old Museum' show\, next door on the island (open until 18:00 on Saturday)
+ . https://en.wikipedia.org/wiki/Altes%20Museum
+GEO:52.519453;13.398785
+URL:https://en.wikipedia.org/wiki/Altes%20Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-9@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270612T140000
+DTEND:20270612T150000
+SUMMARY:Die Berliner Republik
+DESCRIPTION:Day 3. Mid-range German lunch on Friedrichstraße near the isla
+ nd\; open daily. https://en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.521336;13.385531
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-10@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270612T153000
+DTEND:20270612T170000
+SUMMARY:Humboldt Forum (Berlin Palace)
+DESCRIPTION:Day 3. Rebuilt Stadtschloss museum of non-European collections\
+ ; open Sat 10:30-18:30. https://en.wikipedia.org/wiki/Humboldt_Forum
+GEO:52.517032;13.401227
+URL:https://en.wikipedia.org/wiki/Humboldt_Forum
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-11@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270612T190000
+DTEND:20270612T200000
+SUMMARY:Ständige Vertretung
+DESCRIPTION:Day 3. Rhenish beer-hall dinner — order the tarte flambée (F
+ lammekuchen)\; open daily 10:30-01:00. https://www.staev.de/berlin-mitte.h
+ tml
+GEO:52.521200;13.385500
+URL:https://www.staev.de/berlin-mitte.html
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-12@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T100000
+DTEND:20270613T113000
+SUMMARY:German Historical Museum (Zeughaus)
+DESCRIPTION:Day 4. Germany's largest history museum\, open daily 10:00-18:0
+ 0 — allow ~2 h from its 10:00 opening. http://www.dhm.de/en.html
+GEO:52.517748;13.397023
+URL:http://www.dhm.de/en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-13@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T120000
+DTEND:20270613T133000
+SUMMARY:Fernsehturm (TV Tower)
+DESCRIPTION:Day 4. Berlin's tallest building and 360° viewing platform at 
+ 203 m\; open Sun 09:00-00:00 in summer — use the U2/S8 or a taxi from he
+ re to Kopps. http://www.tv-turm.de/en
+GEO:52.520833;13.409444
+URL:http://www.tv-turm.de/en
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-14@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T133000
+DTEND:20270613T143000
+SUMMARY:Kopps
+DESCRIPTION:Day 4. Upmarket vegan German brunch/lunch near Alexanderplatz\;
+  weekend brunch runs from 09:30. http://www.kopps-berlin.de/
+GEO:52.528810;13.397400
+URL:http://www.kopps-berlin.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-15@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T153000
+DTEND:20270613T170000
+SUMMARY:Memorial to the Murdered Jews of Europe
+DESCRIPTION:Day 4. Short\, quiet walk-and-stand among the 2\,711 concrete s
+ telae (memorial open 24 h\; free)\; take the U2/S8 or a taxi from here onw
+ ard for the club night. http://www.stiftung-denkmal.de/en
+GEO:52.513938;13.378624
+URL:http://www.stiftung-denkmal.de/en
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-16@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T173000
+DTEND:20270613T190000
+SUMMARY:Tresor
+DESCRIPTION:Day 4. Raw-techno institution in a former boiler-room vault\; m
+ ore open door policy than Berghain\, entry from €18 (web estimate)\; the
+  listed club nights are Wed/Fri/Sat\, so the Sunday visit is best-effort. 
+ https://europenightlife.com/germany/berlin/best-clubs-in-berlin
+GEO:52.505638;13.421719
+URL:https://europenightlife.com/germany/berlin/best-clubs-in-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-17@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270613T213000
+DTEND:20270613T223000
+SUMMARY:Curry Wolf am Brandenburger Tor
+DESCRIPTION:Day 4. Post-club meal: an iconic currywurst-and-fries stand by 
+ the gate to wash down the night out. https://curry-wolf.de/de/currywurst-s
+ tandorte/brandenburger-tor
+GEO:52.517550;13.383400
+URL:https://curry-wolf.de/de/currywurst-standorte/brandenburger-tor
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-06-10-to-2027-06-14-18@trip-planner
+DTSTAMP:20261203T155506Z
+DTSTART:20270614T094200
+DTEND:20270614T104200
+SUMMARY:Depart from Berlin
+DESCRIPTION:Day 5. Bus with FlixBus-eu\; see Getting there and back. https:
+ //global.flixbus.com
+URL:https://global.flixbus.com
+END:VEVENT
+END:VCALENDAR

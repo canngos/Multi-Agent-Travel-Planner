@@ -1,0 +1,324 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.353893,
+     48.2326525
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "ibis Styles Wien City",
+    "url": "https://www.booking.com/searchresults.html?ss=ibis+Styles+Wien+City%2C+Vienna&checkin=2027-05-06&checkout=2027-05-09&group_adults=2&no_rooms=1"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.365952,
+     48.204384
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Burggarten",
+    "url": "https://en.wikipedia.org/wiki/Burggarten"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.366446,
+     48.20546
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "12:30",
+    "kind": "sight",
+    "name": "Schmetterlinghaus (Butterfly House, Palm House)",
+    "url": "http://www.schmetterlinghaus.at/en/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.366645,
+     48.205095
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "14:30",
+    "kind": "restaurant",
+    "name": "Palmenhaus",
+    "url": "http://www.palmenhaus.at/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.361786,
+     48.208035
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "16:30",
+    "kind": "sight",
+    "name": "Volksgarten",
+    "url": "https://en.wikipedia.org/wiki/Volksgarten,_Vienna"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.36678,
+     48.206164
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "17:30",
+    "kind": "sight",
+    "name": "Prunksaal (State Hall, Austrian National Library)",
+    "url": "https://www.onb.ac.at/en/museums/state-hall/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.369108,
+     48.205553
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 1,
+    "date": "2027-05-06",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Reinthaler Gasthaus",
+    "url": "https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.374951,
+     48.208208
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-05-07",
+    "time": "10:00",
+    "kind": "sight",
+    "name": "Mozarthaus Vienna (Figaro House)",
+    "url": "http://www.mozarthausvienna.at/en/VISIT/Opening-hours-prices"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.373155,
+     48.203792
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-05-07",
+    "time": "12:00",
+    "kind": "sight",
+    "name": "Haus der Musik (House of Music)",
+    "url": "https://www.hdm.at/en/visit"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.376916,
+     48.208693
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-05-07",
+    "time": "14:30",
+    "kind": "restaurant",
+    "name": "Inigo",
+    "url": "http://inigo.at/restaurant/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.379677,
+     48.204769
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-05-07",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Stadtpark (City Park)",
+    "url": "https://en.wikipedia.org/wiki/Stadtpark,_Vienna"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.368674,
+     48.211837
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2027-05-07",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Brezl-Gwölb",
+    "url": "http://www.brezl.at"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.380278,
+     48.194167
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-05-08",
+    "time": "10:30",
+    "kind": "sight",
+    "name": "Belvedere (Upper Belvedere, Austrian Gallery)",
+    "url": "https://belvederetickets.com"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.374494,
+     48.209199
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-05-08",
+    "time": "14:00",
+    "kind": "restaurant",
+    "name": "Figlmüller",
+    "url": "https://en.wikivoyage.org/wiki/Vienna/Innere_Stadt"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.361796,
+     48.20379
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-05-08",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Kunsthistorisches Museum (Museum of Fine Arts)",
+    "url": "https://en.wikipedia.org/wiki/Kunsthistorisches_Museum"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.378724,
+     48.207607
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 3,
+    "date": "2027-05-08",
+    "time": "19:30",
+    "kind": "restaurant",
+    "name": "Plachutta",
+    "url": "https://www.plachutta-wollzeile.at/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.311865,
+     48.184516
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 4,
+    "date": "2027-05-09",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Schönbrunn Palace & Gardens",
+    "url": "https://www.schoenbrunn.at/en/tickets-and-prices/all-tickets-tours"
+   }
+  }
+ ]
+}

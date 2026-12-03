@@ -1,0 +1,29 @@
+{
+ "id": "09_own_car_stockholm",
+ "title": "Own car from Turku to Stockholm (car ferry)",
+ "turns": [
+  {
+   "user": "I'll drive my own car from Turku to Stockholm, 3 days, 7-9 May 2027, two adults, mid budget 900 euros. Design, food, archipelago.",
+   "seconds": 4.2,
+   "replies": []
+  }
+ ],
+ "errors": [
+  "concierge: InternalServerError litellm.InternalServerError: InternalServerError: OpenAIException - Connection error.",
+  "EXCEPTION on turn \"I'll drive my own car from Turku to Stockholm, 3 days, 7-9 M\": InternalServerError: litellm.InternalServerError: InternalServerError: OpenAIException - Connection error."
+ ],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 4.220113500021398,
+   "last": 4.220113500021398
+  }
+ },
+ "seconds": 4.2,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}

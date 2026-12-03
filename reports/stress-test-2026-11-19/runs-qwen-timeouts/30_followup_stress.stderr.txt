@@ -1,0 +1,102 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T16:19:42.221Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T16:19:42.222Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T16:19:42.224Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T16:19:42.230Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Riga, Latvia",
+    "checkin": "2027-05-13",
+    "checkout": "2027-05-15",
+    "adults": 2
+  }
+}
+[2026-12-03T16:19:42.230Z] [INFO] Geocoding location via Photon: {
+  "location": "Riga, Latvia"
+}
+[2026-12-03T16:19:43.756Z] [INFO] Photon selected feature: {
+  "location": "Riga, Latvia",
+  "type": "city",
+  "name": "Rīga",
+  "country": "Latvija",
+  "hasExtent": true
+}
+[2026-12-03T16:19:43.756Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Riga, Latvia",
+  "coords": {
+    "sw_lat": "56.7573462",
+    "ne_lat": "57.1861068",
+    "sw_lng": "23.8325504",
+    "ne_lng": "24.4245042",
+    "displayName": "Rīga"
+  }
+}
+[2026-12-03T16:19:43.756Z] [INFO] Performing Airbnb search: {
+  "location": "Riga, Latvia",
+  "checkin": "2027-05-13",
+  "checkout": "2027-05-15",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T16:19:44.782Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T16:19:44.782Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "2552ms",
+  "success": true
+}
+[2026-12-03T16:20:22.623Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "location": "Old Riga, Riga, Latvia",
+    "checkin": "2027-05-13",
+    "checkout": "2027-05-15",
+    "adults": 2
+  }
+}
+[2026-12-03T16:20:22.623Z] [INFO] Geocoding location via Photon: {
+  "location": "Old Riga, Riga, Latvia"
+}
+[2026-12-03T16:20:23.323Z] [INFO] Photon selected feature: {
+  "location": "Old Riga, Riga, Latvia",
+  "type": "district",
+  "name": "Vecrīga",
+  "country": "Latvija",
+  "hasExtent": true
+}
+[2026-12-03T16:20:23.323Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Old Riga, Riga, Latvia",
+  "coords": {
+    "sw_lat": "56.8416291",
+    "ne_lat": "57.0533058",
+    "sw_lng": "23.9942676",
+    "ne_lng": "24.2153995",
+    "displayName": "Vecrīga"
+  }
+}
+[2026-12-03T16:20:23.323Z] [INFO] Performing Airbnb search: {
+  "location": "Old Riga, Riga, Latvia",
+  "checkin": "2027-05-13",
+  "checkout": "2027-05-15",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T16:20:24.324Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T16:20:24.324Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1701ms",
+  "success": true
+}
+tool geocode_place failed: No place found for 'Milda, Riga'. Ask the user to rephrase or add the country.

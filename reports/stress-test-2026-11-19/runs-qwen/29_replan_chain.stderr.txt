@@ -1,0 +1,86 @@
+App "stress" can transfer between agents but has no context_cache_config. Every transfer swaps the system instruction and the tool set, so the request prefix changes and the whole prompt is re-sent uncached after each transfer. Set context_cache_config on the app to give each agent its own cache.
+[2026-12-03T17:47:06.742Z] [INFO] Airbnb MCP Server starting: {
+  "version": "0.3.0",
+  "ignoreRobotsTxt": true,
+  "disableGeocoding": false,
+  "nodeVersion": "v25.2.1",
+  "platform": "win32"
+}
+[2026-12-03T17:47:06.743Z] [INFO] Skipping robots.txt fetch (ignored by configuration)
+[2026-12-03T17:47:06.743Z] [INFO] Airbnb MCP Server running on stdio: {
+  "version": "0.3.0",
+  "robotsRespected": false
+}
+[2026-12-03T17:47:06.750Z] [INFO] Tool call received: {
+  "tool": "airbnb_search",
+  "arguments": {
+    "adults": 2,
+    "checkin": "2027-05-17",
+    "checkout": "2027-05-19",
+    "location": "Stare Miasto, Krakow",
+    "propertyType": "entire_home"
+  }
+}
+[2026-12-03T17:47:06.750Z] [INFO] Geocoding location via Photon: {
+  "location": "Stare Miasto, Krakow"
+}
+[2026-12-03T17:47:07.134Z] [INFO] Photon selected feature: {
+  "location": "Stare Miasto, Krakow",
+  "type": "district",
+  "name": "Stare Miasto",
+  "country": "Polska",
+  "hasExtent": true
+}
+[2026-12-03T17:47:07.134Z] [INFO] Geocoded successfully (with 25% padding): {
+  "location": "Stare Miasto, Krakow",
+  "coords": {
+    "sw_lat": "49.9448324",
+    "ne_lat": "50.1809769",
+    "sw_lng": "19.8237653",
+    "ne_lng": "20.0601668",
+    "displayName": "Stare Miasto"
+  }
+}
+[2026-12-03T17:47:07.134Z] [INFO] Performing Airbnb search: {
+  "location": "Stare Miasto, Krakow",
+  "checkin": "2027-05-17",
+  "checkout": "2027-05-19",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T17:47:08.208Z] [INFO] Search completed successfully: {
+  "resultCount": 18
+}
+[2026-12-03T17:47:08.208Z] [INFO] Tool call completed: {
+  "tool": "airbnb_search",
+  "duration": "1458ms",
+  "success": true
+}
+[2026-12-03T17:47:25.386Z] [INFO] Tool call received: {
+  "tool": "airbnb_listing_details",
+  "arguments": {
+    "id": "1136351",
+    "checkin": "2027-05-17",
+    "checkout": "2027-05-19",
+    "adults": 2
+  }
+}
+[2026-12-03T17:47:25.387Z] [INFO] Fetching listing details: {
+  "id": "1136351",
+  "checkin": "2027-05-17",
+  "checkout": "2027-05-19",
+  "adults": 2,
+  "children": 0
+}
+[2026-12-03T17:47:26.117Z] [INFO] Listing details fetched successfully: {
+  "id": "1136351",
+  "sectionsFound": 5,
+  "recoveredFromPdpPresentation": [
+    "AMENITIES_DEFAULT"
+  ]
+}
+[2026-12-03T17:47:26.117Z] [INFO] Tool call completed: {
+  "tool": "airbnb_listing_details",
+  "duration": "731ms",
+  "success": true
+}

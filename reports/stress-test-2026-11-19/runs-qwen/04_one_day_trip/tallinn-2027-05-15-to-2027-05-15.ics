@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tallinn
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-1@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T132500
+DTEND:20270515T134500
+SUMMARY:Arrive in Tallinn
+DESCRIPTION:Day 1. Ferry with Viking Line\; see Getting there and back. htt
+ ps://www.vikingline.com/find-your-trip/trips-for-individuals/
+URL:https://www.vikingline.com/find-your-trip/trips-for-individuals/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-2@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T134500
+DTEND:20270515T143000
+SUMMARY:St. Mary's Cathedral (Toomkirik)
+DESCRIPTION:Day 1. Tallinn's oldest church (1229)\, first stop on Toompea 
+ — Toompea Castle is closed to the public on Saturdays\, but its medieval
+  walls and courtyards can be admired on the short walk here. http://toomki
+ rik.ee
+GEO:59.436970;24.739110
+URL:http://toomkirik.ee
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-3@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T143000
+DTEND:20270515T150000
+SUMMARY:Alexander Nevsky Cathedral
+DESCRIPTION:Day 1. Onion-domed Russian Orthodox church built 1894-1900\, a 
+ free landmark next to Toompea's crest. https://nevskysobor.ee/
+GEO:59.435720;24.739310
+URL:https://nevskysobor.ee/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-4@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T150000
+DTEND:20270515T154500
+SUMMARY:Kiek in de Kök
+DESCRIPTION:Day 1. Descend into the Lower Town to the 15th-century artiller
+ y tower and its tunnel-museum\, open until 18:00 in May. https://linnamuus
+ eum.ee/kiek-de-kok/
+GEO:59.434701;24.741266
+URL:https://linnamuuseum.ee/kiek-de-kok/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-5@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T154500
+DTEND:20270515T164500
+SUMMARY:Aed
+DESCRIPTION:Day 1. Lunch in a converted 17th-century apothecary courtyard i
+ n the Old Town\; organic Estonian plates\, lower-than-tourist prices and f
+ ull vegan options. http://www.vonkrahl.ee/en/von-krahli-aed/
+GEO:59.437200;24.742850
+URL:http://www.vonkrahl.ee/en/von-krahli-aed/
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-6@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T170000
+DTEND:20270515T183000
+SUMMARY:Town Hall (Tallinna Raekoda)
+DESCRIPTION:Day 1. Oldest town hall in the Baltics\; climb the 64 m spire (
+ tower open 11:00-18:00) for the classic Old Town panorama\, then head stra
+ ight out for the port. http://raekoda.tallinn.ee/town-hall
+GEO:59.436990;24.745320
+URL:http://raekoda.tallinn.ee/town-hall
+END:VEVENT
+BEGIN:VEVENT
+UID:tallinn-2027-05-15-to-2027-05-15-7@trip-planner
+DTSTAMP:20261203T150647Z
+DTSTART:20270515T191400
+DTEND:20270515T201400
+SUMMARY:Depart from Tallinn
+DESCRIPTION:Day 1. Ferry with Tallink Grupp AS\; see Getting there and back
+ . https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+URL:https://en.tallink.com/book-a-cruise?voyageType=SHUTTLE
+END:VEVENT
+END:VCALENDAR

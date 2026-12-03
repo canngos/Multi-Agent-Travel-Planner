@@ -1,0 +1,41 @@
+{
+ "id": "21_off_topic",
+ "title": "Off-topic requests",
+ "turns": [
+  {
+   "user": "Write me a Python function that reverses a linked list.",
+   "seconds": 6.7,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I don't write code — I plan trips from one city to another on exact dates: transport, stay, sights, food and a day-by-day guide. Tell me where and when you'd like to go and I'll get started!"
+    }
+   ]
+  },
+  {
+   "user": "What's the population of Brazil?",
+   "seconds": 6.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I'm a trip planner, not a general knowledge assistant — I can't look up population figures. I can plan a trip from one city to another on exact dates (transport, stay, sights, food and a day-by-day guide); if you'd like, tell me where and when you want to go!"
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [],
+ "tool_calls": 0,
+ "agents": {
+  "concierge": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 6.65779810003005,
+   "last": 12.935892700101249
+  }
+ },
+ "seconds": 12.9,
+ "brief": null,
+ "plan_status": null,
+ "checks": {}
+}

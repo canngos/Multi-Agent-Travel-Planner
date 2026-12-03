@@ -1,0 +1,55 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "titles": "Lisbon Cathedral",
+   "redirects": 1,
+   "format": "json",
+   "formatversion": 2,
+   "prop": "extracts|coordinates|description|info|pageprops",
+   "exintro": 1,
+   "explaintext": 1,
+   "inprop": "url",
+   "ppprop": "disambiguation"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306639.627908,
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 212190,
+     "ns": 0,
+     "title": "Lisbon Cathedral",
+     "extract": "The Cathedral of Saint Mary Major (Portuguese: Santa Maria Maior de Lisboa or Sé-Catedral Metropolitana Patriarcal de Santa Maria Maior de Lisboa), often called Lisbon Cathedral or simply the Sé (Sé de Lisboa), is a Roman Catholic cathedral located in Lisbon, Portugal. It is the oldest church in the city, built in 1147. The cathedral has survived many earthquakes and has been modified, renovated and restored several times, resulting in a mix of different architectural styles. It is the seat of the Patriarchate of Lisbon, and has been classified as a National Monument since 1910.",
+     "coordinates": [
+      {
+       "lat": 38.70972222,
+       "lon": -9.13305556,
+       "primary": true,
+       "globe": "earth"
+      }
+     ],
+     "description": "Roman Catholic cathedral located in Lisbon, Portugal",
+     "descriptionsource": "local",
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-12-01T20:51:24Z",
+     "lastrevid": 1388905667,
+     "length": 13276,
+     "fullurl": "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Lisbon_Cathedral&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Lisbon_Cathedral"
+    }
+   ]
+  }
+ }
+}

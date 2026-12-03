@@ -1,0 +1,362 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4309187,
+     52.4986075
+    ]
+   },
+   "properties": {
+    "kind": "stay",
+    "name": "36Rooms",
+    "url": "https://www.booking.com/searchresults.html?ss=36Rooms%2C+Berlin&checkin=2027-04-20&checkout=2027-04-23&group_adults=14&no_rooms=7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3869,
+     52.5208
+    ]
+   },
+   "properties": {
+    "order": 1,
+    "day": 1,
+    "date": "2027-04-20",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Tränenpalast (Palace of Tears)",
+    "url": "https://www.hdg.de/en/traenenpalast"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.388122,
+     52.520242
+    ]
+   },
+   "properties": {
+    "order": 2,
+    "day": 1,
+    "date": "2027-04-20",
+    "time": "13:30",
+    "kind": "restaurant",
+    "name": "Witty's Currywurst",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.39707,
+     52.5177
+    ]
+   },
+   "properties": {
+    "order": 3,
+    "day": 1,
+    "date": "2027-04-20",
+    "time": "15:00",
+    "kind": "sight",
+    "name": "German Historical Museum (Deutsches Historisches Museum)",
+    "url": "http://www.dhm.de/en.html"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.395556,
+     52.5175
+    ]
+   },
+   "properties": {
+    "order": 4,
+    "day": 1,
+    "date": "2027-04-20",
+    "time": "17:30",
+    "kind": "sight",
+    "name": "Neue Wache (Central Memorial)",
+    "url": "https://en.wikipedia.org/wiki/Neue%20Wache"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3723,
+     52.50674
+    ]
+   },
+   "properties": {
+    "order": 5,
+    "day": 1,
+    "date": "2027-04-20",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Weilands",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.413992,
+     52.540368
+    ]
+   },
+   "properties": {
+    "order": 6,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "Museum in der Kulturbrauerei",
+    "url": "http://www.hdg.de/museum-in-der-kulturbrauerei/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.39796,
+     52.5342
+    ]
+   },
+   "properties": {
+    "order": 7,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "12:30",
+    "kind": "restaurant",
+    "name": "Chay Viet",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.376106,
+     52.518593
+    ]
+   },
+   "properties": {
+    "order": 8,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Reichstag Building (with glass dome)",
+    "url": "https://en.wikipedia.org/wiki/Reichstag_building"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.377722,
+     52.516272
+    ]
+   },
+   "properties": {
+    "order": 9,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "16:00",
+    "kind": "sight",
+    "name": "Brandenburg Gate",
+    "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.378624,
+     52.513938
+    ]
+   },
+   "properties": {
+    "order": 10,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "17:00",
+    "kind": "sight",
+    "name": "Memorial to the Murdered Jews of Europe",
+    "url": "https://en.wikipedia.org/wiki/Memorial_to_the_Murdered_Jews_of_Europe"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.38817,
+     52.52645
+    ]
+   },
+   "properties": {
+    "order": 11,
+    "day": 2,
+    "date": "2027-04-21",
+    "time": "19:00",
+    "kind": "restaurant",
+    "name": "Dada Falafel",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.444722,
+     52.503056
+    ]
+   },
+   "properties": {
+    "order": 12,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "09:30",
+    "kind": "sight",
+    "name": "East Side Gallery",
+    "url": "https://en.wikipedia.org/wiki/East_Side_Gallery"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.44556,
+     52.50194
+    ]
+   },
+   "properties": {
+    "order": 13,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "11:00",
+    "kind": "sight",
+    "name": "Oberbaum Bridge",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/East_Central"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3806124,
+     52.5047999
+    ]
+   },
+   "properties": {
+    "order": 14,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "13:00",
+    "kind": "restaurant",
+    "name": "Stadtklause",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.39027,
+     52.5075
+    ]
+   },
+   "properties": {
+    "order": 15,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "14:30",
+    "kind": "sight",
+    "name": "Checkpoint Charlie",
+    "url": "https://en.wikipedia.org/wiki/Checkpoint_Charlie"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3828,
+     52.5069
+    ]
+   },
+   "properties": {
+    "order": 16,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "15:30",
+    "kind": "sight",
+    "name": "Topography of Terror",
+    "url": "https://www.topographie.de/en/topography-of-terror/"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.385719,
+     52.5075543
+    ]
+   },
+   "properties": {
+    "order": 17,
+    "day": 3,
+    "date": "2027-04-22",
+    "time": "18:00",
+    "kind": "restaurant",
+    "name": "Curry at the Wall Berlin Mitte",
+    "url": "https://en.wikivoyage.org/wiki/Berlin/Mitte"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.385531,
+     52.521336
+    ]
+   },
+   "properties": {
+    "order": 18,
+    "day": 4,
+    "date": "2027-04-23",
+    "time": "10:00",
+    "kind": "restaurant",
+    "name": "Die Berliner Republik",
+    "url": "http://www.die-berliner-republik.de/"
+   }
+  }
+ ]
+}

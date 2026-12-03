@@ -1,0 +1,200 @@
+{
+ "id": "04_one_day_trip",
+ "title": "Same-day Tallinn trip (1 day)",
+ "turns": [
+  {
+   "user": "A day trip to Tallinn from Helsinki on 15 May 2027, two of us, back the same evening. Budget 150 euros. Old town and a nice lunch.",
+   "seconds": 14.1,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "I'll set this up as a day trip (out and back on 15 May 2027, no hotel). One quick check: is the 150 euros the total for both of you, or per person?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 26.5,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "Here's the plan I'll pass to the team:\n\n- **Destination:** Tallinn, Estonia\n- **Dates:** 15 May 2027, a day trip (1 day, no night) — out and back the same evening\n- **Origin:** Helsinki\n- **Travellers:** 2\n- **Budget:** 150 EUR total for the group\n- **Interests:** Old town and a nice lunch\n\nDoes that look right?"
+    }
+   ]
+  },
+  {
+   "user": "Yes, that's right, go ahead.",
+   "seconds": 1906.0,
+   "replies": [
+    {
+     "author": "planning_pipeline",
+     "text": "**Your reviewed plan for Tallinn (2027-05-15 to 2027-05-15)**\n\n- **Outbound:** Viking Line ferry 2027-05-15 10:13-13:25, 38 EUR\n- **Return:** Tallink Grupp AS ferry 2027-05-15 19:14-21:56, 70 EUR\n- **Stay:** none, a day trip (back the same evening)\n\n- **Day 1 (Sat 2027-05-15):** 13:25 Arrive in Tallinn · 13:45 St. Mary's Cathedral (Toomkirik) · 14:30 Alexander Nevsky Cathedral · 15:00 Kiek in de Kök · 15:45 Aed · 17:00 Town Hall (Tallinna Raekoda) · 19:14 Depart from Tallinn\n\nEstimated total: 234 EUR (budget 150 EUR).\n\nReply \"looks good\" and I will write the full trip guide, or tell me what to change (e.g. a cheaper hotel, more museums, a slower pace, start the days earlier)."
+    }
+   ]
+  },
+  {
+   "user": "Looks good, please write the guide.",
+   "seconds": 162.0,
+   "replies": [
+    {
+     "author": "guide_writer",
+     "text": "Your trip guide is ready: tallinn-2027-05-15-to-2027-05-15.md (and tallinn-2027-05-15-to-2027-05-15.html, best opened in a browser), the calendar tallinn-2027-05-15-to-2027-05-15.ics, the map tallinn-2027-05-15-to-2027-05-15.geojson in the output folder.\nTransport: out Viking Line ferry 15 May 10:13; back Tallink Grupp AS ferry 15 May 19:14.\nEstimated total: €234, €84 over your €150 budget.\nThe guide ends with a few points to check before booking.\n\nDays in this plan start around 09:30 and end by 22:00, at a balanced pace (the defaults). If you would like a different rhythm (e.g. \"we wake up early, start at 07:00\", \"we stay out late\" or \"a more relaxed pace, please\"), tell me: I will keep the research and only plan the days again, which is quicker."
+    }
+   ]
+  },
+  {
+   "user": "What time is the last ferry back?",
+   "seconds": 24.3,
+   "replies": [
+    {
+     "author": "concierge",
+     "text": "The guide lists the ferry in Tallinn that returns to Helsinki as departing **19:14 and arriving 21:56** (Tallink Grupp AS, ~2 h 42 min). It doesn't specify whether that is the last ferry of the day, only that it is the chosen return."
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "tool_errors": [
+  "concierge: save_trip_brief -> needs_confirmation Not saved yet. Show the user a short summary of these details and ask them to confirm. When they confirm in their next message, call save_trip_brief again with exactly the same arguments. In the summary write: 15 May 2027, a day trip (1 day, no night).",
+  "itinerary_writer: calculate_trip_cost -> error Tool budget used up (7 calls): call no more tools. Write your final answer now from the results you have, and say in \"notes\" what is missing."
+ ],
+ "tool_calls": 47,
+ "agents": {
+  "concierge": {
+   "events": 11,
+   "tool_calls": 5,
+   "first": 14.078288099961355,
+   "last": 2132.803361200029
+  },
+  "planning_pipeline": {
+   "events": 2,
+   "tool_calls": 0,
+   "first": 68.92716139997356,
+   "last": 1946.548548599938
+  },
+  "stay_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 68.95091260003392,
+   "last": 68.95091260003392
+  },
+  "food_agent": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 86.8586159000406,
+   "last": 568.158285100013
+  },
+  "flight_searcher": {
+   "events": 7,
+   "tool_calls": 3,
+   "first": 105.42766229994595,
+   "last": 500.53805770003237
+  },
+  "culture_agent": {
+   "events": 14,
+   "tool_calls": 9,
+   "first": 106.72199180000462,
+   "last": 896.210995899979
+  },
+  "ground_searcher": {
+   "events": 10,
+   "tool_calls": 4,
+   "first": 116.82691399997566,
+   "last": 819.0338335999986
+  },
+  "transport_team": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 819.0348323000362,
+   "last": 819.0348323000362
+  },
+  "review_loop": {
+   "events": 1,
+   "tool_calls": 0,
+   "first": 896.2114529999672,
+   "last": 896.2114529999672
+  },
+  "itinerary_writer": {
+   "events": 35,
+   "tool_calls": 13,
+   "first": 896.2115937999915,
+   "last": 1757.6246712999418
+  },
+  "plan_critic": {
+   "events": 23,
+   "tool_calls": 7,
+   "first": 1263.090891800006,
+   "last": 1946.5480834000045
+  },
+  "guide_writer": {
+   "events": 5,
+   "tool_calls": 3,
+   "first": 2075.8527919999324,
+   "last": 2108.5204279000172
+  }
+ },
+ "seconds": 2132.8,
+ "brief": {
+  "origin": "Helsinki",
+  "destination": "Tallinn",
+  "start_date": "2027-05-15",
+  "end_date": "2027-05-15",
+  "travellers": 2,
+  "budget_tier": "mid",
+  "total_budget_eur": 150.0,
+  "interests": [
+   "old town",
+   "lunch"
+  ],
+  "origin_lat": 60.16662,
+  "origin_lon": 24.94354,
+  "destination_lat": 59.43724,
+  "destination_lon": 24.75727,
+  "destination_country": "Estonia",
+  "nights": 0,
+  "days": 1
+ },
+ "plan_status": "approved",
+ "cost_total": 234.0,
+ "n_days": 1,
+ "review": [
+  [
+   1,
+   "REVISE"
+  ],
+  [
+   2,
+   "REVISE"
+  ],
+  [
+   3,
+   "APPROVED"
+  ]
+ ],
+ "final_must_fix": [],
+ "final_should_fix": [
+  {
+   "day": 1,
+   "issue": "packed_day",
+   "detail": "Only 30 min between 'Alexander Nevsky Cathedral' and 'Kiek in de Kök' (at least 45 min): move the later one, but never against a must-fix point such as the time to leave or opening hours."
+  },
+  {
+   "day": null,
+   "issue": "over_budget",
+   "detail": "Total €234 is €84 over the €150 budget. Food and local transport are fixed typical costs, not options. The budget cannot be met: all cheaper options together save at most €10. Keep the plan and say so in notes."
+  }
+ ],
+ "checks": {
+  "schema_ok": true,
+  "schema_problems": [],
+  "days_match": true,
+  "ungrounded": [],
+  "guide_files": {
+   "markdown": true,
+   "html": true,
+   "calendar": true,
+   "map": true
+  },
+  "guide_len": 10263
+ }
+}

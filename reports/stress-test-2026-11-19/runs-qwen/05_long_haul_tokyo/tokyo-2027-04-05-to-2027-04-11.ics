@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Tokyo
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-1@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270405T202500
+DTEND:20270405T212500
+SUMMARY:Depart from Helsinki
+DESCRIPTION:Day 1. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/v5rvxybgn8
+URL:https://kiwi.com/u/v5rvxybgn8
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-2@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270406T205500
+DTEND:20270406T215500
+SUMMARY:Arrive in Tokyo
+DESCRIPTION:Day 2. Flight with Finnair\, China Eastern Airlines\; see Getti
+ ng there and back. https://kiwi.com/u/v5rvxybgn8
+URL:https://kiwi.com/u/v5rvxybgn8
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-3@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270407T093000
+DTEND:20270407T110000
+SUMMARY:Ueno Park
+DESCRIPTION:Day 3. Tokyo's classic hanami ground\; the Saigō statue by the
+  JR entrance is the canonical meeting point — late April means tail-end 
+ bloom\, so early morning is best. https://en.wikivoyage.org/wiki/Tokyo/Uen
+ o
+GEO:35.715244;139.770573
+URL:https://en.wikivoyage.org/wiki/Tokyo/Ueno
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-4@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270407T110000
+DTEND:20270407T123000
+SUMMARY:Sensō-ji (Kaminarimon & Kannon-dō)
+DESCRIPTION:Day 3. Tokyo's oldest established Buddhist temple in Asakusa\; 
+ Kaminarimon's giant lantern and Kannon-dō are the highlight — a 20-min 
+ walk or one metro stop from Ueno\; 1 h visit on a drizzly day. https://en.
+ wikivoyage.org/wiki/Tokyo/Asakusa
+GEO:35.714722;139.796750
+URL:https://en.wikivoyage.org/wiki/Tokyo/Asakusa
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-5@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270407T123000
+DTEND:20270407T133000
+SUMMARY:Lunch near Asakusa
+DESCRIPTION:Day 3. Nakamise-dōri snack street runs from Kaminarimon to Sen
+ sō-ji\; pick a teishoku counter for a quick break between temple and muse
+ um.
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-6@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270407T140000
+DTEND:20270407T153000
+SUMMARY:Tokyo National Museum
+DESCRIPTION:Day 3. Japan's largest museum — Buddhist statues\, ukiyo-e pr
+ ints\, swords\, and the Hōryū-ji Treasures gallery\; solid 2-3 h visit o
+ n a drizzly day. Metro from Asakusa to Ueno ~15 min. http://www.tnm.jp
+GEO:35.718997;139.776333
+URL:http://www.tnm.jp
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-7@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270407T183000
+DTEND:20270407T193000
+SUMMARY:Gonpachi
+DESCRIPTION:Day 3. Trendy Shibuya-area soba + sushi bar\; dinner after the 
+ museum — JR Yamanote Ueno → Shibuya ~25 min\, then 10 min walk to the 
+ restaurant (the far-meal compromise\, no closer researched dinner for Day 
+ 3). https://gonpachi.jp/shibuya/
+GEO:35.657475;139.695534
+URL:https://gonpachi.jp/shibuya/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-8@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270408T100000
+DTEND:20270408T113000
+SUMMARY:Akihabara (Electric Town)
+DESCRIPTION:Day 4. Anime\, manga\, video-game and electronics district — 
+ shopfronts\, arcades\, maid cafés\; runs on turn-up\, no booking needed. 
+ Metro from Akasaka ~20 min\; shops open ~10:00 so the visit is timed at op
+ ening. https://en.wikipedia.org/wiki/Akihabara
+GEO:35.698333;139.773056
+URL:https://en.wikipedia.org/wiki/Akihabara
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-9@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270408T123000
+DTEND:20270408T133000
+SUMMARY:Nataraj
+DESCRIPTION:Day 4. Excellent Indian vegetarian in Ginza with a lunch buffet
+ \; a good change of pace in a Japan-heavy week. Ginza-line Akihabara → G
+ inza ~10 min. https://nataraj.co.jp/en/
+GEO:35.670067;139.766735
+URL:https://nataraj.co.jp/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-10@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270408T150000
+DTEND:20270408T163000
+SUMMARY:Kanda Shrine
+DESCRIPTION:Day 4. 8th-century shrine rebuilt after the 1923 Great Kantō E
+ arthquake\; free\, 1 h visit\, walkable from Akihabara (~15 min). http://w
+ ww.kandamyoujin.or.jp
+GEO:35.701944;139.767778
+URL:http://www.kandamyoujin.or.jp
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-11@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270408T183000
+DTEND:20270408T193000
+SUMMARY:Sushisay Main Store
+DESCRIPTION:Day 4. 120+-year-old sushi chain's flagship near Tsukiji\, open
+  Thu 08:30-14:30 & 17:00-20:00 — good mid-tier dinner option\; Ginza-lin
+ e Kanda → Ginza ~5 min plus 10 min walk to Tsukiji (kept over the closer
+  donburi alternative to preserve the sushi interest). http://www.tsukijisu
+ shisay.co.jp/store/honten.html
+GEO:35.664870;139.770288
+URL:http://www.tsukijisushisay.co.jp/store/honten.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-12@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270409T093000
+DTEND:20270409T110000
+SUMMARY:teamLab Borderless (Azabudai Hills)
+DESCRIPTION:Day 5. Immersive digital art\, ~2.5-3 h with timed entry\; the 
+ natural rainy-day anchor. Metro from Akasaka ~10 min. https://www.teamlab.
+ art/e/tokyo/
+GEO:35.662002;139.743418
+URL:https://www.teamlab.art/e/tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-13@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270409T120000
+DTEND:20270409T130000
+SUMMARY:Sushi Kanesaka
+DESCRIPTION:Day 5. Two-Michelin-star sushi counter in Ginza — lunch count
+ er runs 11:30-13:00\, ¥5\,000 per seat\; the chef selects seasonal ingred
+ ients. Azabudai → Ginza ~10 min by taxi/metro. http://www.sushi-kanesaka
+ .com/
+GEO:35.667988;139.762643
+URL:http://www.sushi-kanesaka.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-14@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270409T150000
+DTEND:20270409T163000
+SUMMARY:Tokyo Tower
+DESCRIPTION:Day 5. 333 m landmark\; main deck 150 m for 360° city views an
+ d late-bloom sakura framing\, a good indoor-ish stop in drizzle. Ginza →
+  Shiba-koen (Tokyo Tower base) ~15 min by metro. https://en.wikivoyage.org
+ /wiki/Tokyo
+GEO:35.658575;139.745444
+URL:https://en.wikivoyage.org/wiki/Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-15@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270409T183000
+DTEND:20270409T193000
+SUMMARY:Oshio Honten
+DESCRIPTION:Day 5. Original Tsukishima monja-yaki shop — try the mentaiko
+ -shiso monja (monjas from ¥1\,000\, serves two)\; cozy rainy-drizzle dinn
+ er\, swapped in from Day 6. Shiba-koen (Tokyo Tower) → Kiba ~15 min by m
+ etro. https://en.wikivoyage.org/wiki/Tokyo/Chuo
+GEO:35.662699;139.780291
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chuo
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-16@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270410T093000
+DTEND:20270410T110000
+SUMMARY:Meiji Shrine
+DESCRIPTION:Day 6. Tokyo's grandest Shinto shrine in a forested park\; the 
+ walk up is lovely in light rain and the shrine buildings give shelter. Met
+ ro from Shinjuku ~15 min. https://en.wikivoyage.org/wiki/Tokyo/Harajuku
+GEO:35.676111;139.699167
+URL:https://en.wikivoyage.org/wiki/Tokyo/Harajuku
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-17@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270410T120000
+DTEND:20270410T130000
+SUMMARY:Lunch near Harajuku / Takeshita-dōri
+DESCRIPTION:Day 6. Rainy Saturday — eat indoors on the shopping street (r
+ amen\, oden or izakaya counters are plentiful).
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-18@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270410T143000
+DTEND:20270410T160000
+SUMMARY:Sushizanmai
+DESCRIPTION:Day 6. Self-proclaimed 'King of Tuna' from Tsukiji\, open 24 h 
+ — a mid-tier sushi stop to soak off the rain\; rolls ¥100-500 or a ¥3\
+ ,000 set. (Moved here from Wed where Sushisay is closed.) http://www.kiyom
+ ura.co.jp/
+GEO:35.665921;139.770572
+URL:http://www.kiyomura.co.jp/
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-19@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270410T163000
+DTEND:20270410T180000
+SUMMARY:Imperial Palace (Chiyoda)
+DESCRIPTION:Day 6. East Gardens walk in the rain — open Sat 09:00-17:00 (
+ Mar 1-Apr 14\, entry to 16:30)\, free\; ~30-45 min stroll from Sushizanmai
+  via Marunouchi\, a 2.0 km link that fills the gap before dinner. https://
+ en.wikivoyage.org/wiki/Tokyo/Chiyoda
+GEO:35.682500;139.752100
+URL:https://en.wikivoyage.org/wiki/Tokyo/Chiyoda
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-20@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270410T190000
+DTEND:20270410T200000
+SUMMARY:Restaurant Kinoshita
+DESCRIPTION:Day 6. Highly regarded French restaurant in Shibuya\; dinner co
+ urses ¥3\,800-7\,000\, reservations mandatory — book well ahead. Saturd
+ ay 2027-04-10 is open per the hours string (closed Mondays and the third T
+ ue of the month)\; Shibuya is the day's end district\, so no far-meal conn
+ ector. (Moved from Fri\, when the hours string is read as closed.) http://
+ www.restaurant-kinoshita.com
+GEO:35.681875;139.693348
+URL:http://www.restaurant-kinoshita.com
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-2027-04-05-to-2027-04-11-21@trip-planner
+DTSTAMP:20261203T181217Z
+DTSTART:20270411T021000
+DTEND:20270411T031000
+SUMMARY:Depart from Tokyo
+DESCRIPTION:Day 7. Flight with Peach Aviation\, China Southern Airlines\; s
+ ee Getting there and back. https://kiwi.com/u/kux4juxzd6
+URL:https://kiwi.com/u/kux4juxzd6
+END:VEVENT
+END:VCALENDAR

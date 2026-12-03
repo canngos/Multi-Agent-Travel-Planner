@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trip planner course project//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Berlin
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-1@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T080500
+DTEND:20270420T090500
+SUMMARY:Arrive in Berlin
+DESCRIPTION:Day 1. Flight with Finnair\; see Getting there and back. https:
+ //kiwi.com/u/x3s9tgcpyu
+URL:https://kiwi.com/u/x3s9tgcpyu
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-2@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T110000
+DTEND:20270420T123000
+SUMMARY:Tränenpalast (Palace of Tears)
+DESCRIPTION:Day 1. Indoor border-checkpoint museum at Friedrichstraße — 
+ a fitting\, dry start on a rainy arrival day\; book the free guided tour f
+ or a group of 10+ in advance. https://www.hdg.de/en/traenenpalast
+GEO:52.520800;13.386900
+URL:https://www.hdg.de/en/traenenpalast
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-3@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T133000
+DTEND:20270420T143000
+SUMMARY:Witty's Currywurst
+DESCRIPTION:Day 1. Organic currywurst with Pommes\, Berlin's ~€3 local sp
+ eciality\, for the arrival-day lunch. https://en.wikivoyage.org/wiki/Berli
+ n/Mitte
+GEO:52.520242;13.388122
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-4@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T150000
+DTEND:20270420T163000
+SUMMARY:German Historical Museum (Deutsches Historisches Museum)
+DESCRIPTION:Day 1. National history museum in the Zeughaus\, free for the u
+ nder-18 students\; covers divided Germany indoors. http://www.dhm.de/en.ht
+ ml
+GEO:52.517700;13.397070
+URL:http://www.dhm.de/en.html
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-5@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T173000
+DTEND:20270420T190000
+SUMMARY:Neue Wache (Central Memorial)
+DESCRIPTION:Day 1. Short indoor stop at the Schinkel memorial with Käthe K
+ ollwitz's sculpture. https://en.wikipedia.org/wiki/Neue%20Wache
+GEO:52.517500;13.395556
+URL:https://en.wikipedia.org/wiki/Neue%20Wache
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-6@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270420T190000
+DTEND:20270420T200000
+SUMMARY:Weilands
+DESCRIPTION:Day 1. Sit-down dinner of German mains and light dishes from ~
+ €5\, a low/mid-budget table for all 14. https://en.wikivoyage.org/wiki/B
+ erlin/Mitte
+GEO:52.506740;13.372300
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-7@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T093000
+DTEND:20270421T110000
+SUMMARY:Museum in der Kulturbrauerei
+DESCRIPTION:Day 2. Indoor GDR daily-life exhibition in a restored Prenzlaue
+ r Berg brewery — a rainy-morning anchor (opens 10:00\; head in early and
+  let the group arrive as it opens). http://www.hdg.de/museum-in-der-kultur
+ brauerei/
+GEO:52.540368;13.413992
+URL:http://www.hdg.de/museum-in-der-kulturbrauerei/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-8@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T123000
+DTEND:20270421T133000
+SUMMARY:Chay Viet
+DESCRIPTION:Day 2. Family Vietnamese restaurant\, ~€5.90 lunch offer incl
+ . dessert\, for a cheap group meal back near Mitte. https://en.wikivoyage.
+ org/wiki/Berlin/Mitte
+GEO:52.534200;13.397960
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-9@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T143000
+DTEND:20270421T160000
+SUMMARY:Reichstag Building (with glass dome)
+DESCRIPTION:Day 2. Free glass dome (open to the public\, ~30-45 min climb) 
+ plus the historic Bundestag hall\; book the free visit in advance. https:/
+ /en.wikipedia.org/wiki/Reichstag_building
+GEO:52.518593;13.376106
+URL:https://en.wikipedia.org/wiki/Reichstag_building
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-10@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T160000
+DTEND:20270421T170000
+SUMMARY:Brandenburg Gate
+DESCRIPTION:Day 2. Photo stop at the reunification landmark beside the Holo
+ caust Memorial. https://en.wikipedia.org/wiki/Brandenburg_Gate
+GEO:52.516272;13.377722
+URL:https://en.wikipedia.org/wiki/Brandenburg_Gate
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-11@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T170000
+DTEND:20270421T183000
+SUMMARY:Memorial to the Murdered Jews of Europe
+DESCRIPTION:Day 2. Walk the 2\,711-stelae field\, then the free underground
+  Place of Information (open Tue-Sun 10:00-19:00). https://en.wikipedia.org
+ /wiki/Memorial_to_the_Murdered_Jews_of_Europe
+GEO:52.513938;13.378624
+URL:https://en.wikipedia.org/wiki/Memorial_to_the_Murdered_Jews_of_Europe
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-12@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270421T190000
+DTEND:20270421T200000
+SUMMARY:Dada Falafel
+DESCRIPTION:Day 2. Cheap vegetarian-friendly falafel from ~€3\; go as a g
+ roup as it is open 10:00-02:00. https://en.wikivoyage.org/wiki/Berlin/Mitt
+ e
+GEO:52.526450;13.388170
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-13@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T093000
+DTEND:20270422T110000
+SUMMARY:East Side Gallery
+DESCRIPTION:Day 3. Free 1\,316 m of painted Wall murals (1990)\, the day's 
+ centrepiece and open around the clock — a full outdoor Wall day on the d
+ ry day. https://en.wikipedia.org/wiki/East_Side_Gallery
+GEO:52.503056;13.444722
+URL:https://en.wikipedia.org/wiki/East_Side_Gallery
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-14@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T110000
+DTEND:20270422T123000
+SUMMARY:Oberbaum Bridge
+DESCRIPTION:Day 3. Iconic former border bridge right beside the Gallery\, ~
+ 30 min photo stop across the Spree. https://en.wikivoyage.org/wiki/Berlin/
+ East_Central
+GEO:52.501940;13.445560
+URL:https://en.wikivoyage.org/wiki/Berlin/East_Central
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-15@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T130000
+DTEND:20270422T140000
+SUMMARY:Stadtklause
+DESCRIPTION:Day 3. Walk west ~2 km into Mitte for a cheap group lunch (no u
+ nused restaurant is close to the Gallery\, so the day's meals are the ~2 k
+ m Mitte price of the re-sequenced Wall day). https://en.wikivoyage.org/wik
+ i/Berlin/Mitte
+GEO:52.504800;13.380612
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-16@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T143000
+DTEND:20270422T153000
+SUMMARY:Checkpoint Charlie
+DESCRIPTION:Day 3. The reconstructed Cold War guardhouse and crossing where
+  East and West met\; short walk from Mitte. https://en.wikipedia.org/wiki/
+ Checkpoint_Charlie
+GEO:52.507500;13.390270
+URL:https://en.wikipedia.org/wiki/Checkpoint_Charlie
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-17@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T153000
+DTEND:20270422T170000
+SUMMARY:Topography of Terror
+DESCRIPTION:Day 3. Indoor + open-air museum on the former Gestapo/SS HQ sit
+ e\, free\, open to 20:00 — a good indoor fallback if weather turns. http
+ s://www.topographie.de/en/topography-of-terror/
+GEO:52.506900;13.382800
+URL:https://www.topographie.de/en/topography-of-terror/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-18@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270422T180000
+DTEND:20270422T190000
+SUMMARY:Curry at the Wall Berlin Mitte
+DESCRIPTION:Day 3. Low-budget currywurst snack bar near the former Wall are
+ a for an easy group dinner (also ~2 km from the morning cluster). https://
+ en.wikivoyage.org/wiki/Berlin/Mitte
+GEO:52.507554;13.385719
+URL:https://en.wikivoyage.org/wiki/Berlin/Mitte
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-19@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270423T100000
+DTEND:20270423T110000
+SUMMARY:Die Berliner Republik
+DESCRIPTION:Day 4. Early sit-down German lunch in Mitte (mid-tier) so the g
+ roup is done by ~11:00\; no morning sight is planned to leave time to reac
+ h the airport in time. http://www.die-berliner-republik.de/
+GEO:52.521336;13.385531
+URL:http://www.die-berliner-republik.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-2027-04-20-to-2027-04-23-20@trip-planner
+DTSTAMP:20261203T183318Z
+DTSTART:20270423T182500
+DTEND:20270423T192500
+SUMMARY:Depart from Berlin
+DESCRIPTION:Day 4. Flight with Eurowings\; see Getting there and back. http
+ s://kiwi.com/u/vrsu22bzky
+URL:https://kiwi.com/u/vrsu22bzky
+END:VEVENT
+END:VCALENDAR
