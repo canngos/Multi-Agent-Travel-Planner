@@ -94,7 +94,7 @@ One command starts the planner and the UI together. It builds the UI on first st
 "Watch a recorded run" in the UI needs no API server at all. For UI development with hot reload, see
 [travel-planner-ui/README.md](travel-planner-ui/README.md).
 
-![Activity tab: the six research agents run in parallel, then the itinerary writer and plan critic in two review rounds, and the guide writer](docs/images/ui-activity.jpg)
+![Activity tab: the six research agents run in parallel, then the itinerary writer and plan critic in three review rounds, the guide writer, and the change that reran only the stay search](docs/images/ui-activity.jpg)
 
 ---
 
