@@ -12,7 +12,7 @@ guide:
 
 The planner never books anything. Every option comes with a link, and every price says where it came from.
 
-Built with [Google ADK](https://google.github.io/adk-docs/) on GPT OSS 120B (University of Oulu Lehmus API) for the
+Built with [Google ADK](https://google.github.io/adk-docs/) on Qwen3.8-27B (University of Oulu Lehmus API) for the
 AI Engineering course. See [PROJECT.md](PROJECT.md) for the specification and [PLAN.md](PLAN.md) for the build log
 and decisions.
 
@@ -119,7 +119,7 @@ fallback, so the planner still finishes, with less detail.
 
 | Setting | Needed | Without it |
 |---|---|---|
-| `LEHMUS_API_BASE`, `LEHMUS_API_KEY` (GPT OSS 120B; the model id is preset) | **required** | No planning. Lehmus works only on the University of Oulu network or VPN. Off the VPN, set `LLM_MODEL` and `LLM_API_KEY` for another provider, e.g. `openai/gpt-4.1-mini` through LiteLLM. Untested: the prompts were tuned on GPT OSS 120B |
+| `LEHMUS_API_BASE`, `LEHMUS_API_KEY` (Qwen3.8-27B; the model id is preset) | **required** | No planning. Lehmus works only on the University of Oulu network or VPN. Off the VPN, set `LLM_MODEL` and `LLM_API_KEY` for another provider, e.g. `openai/gpt-4.1-mini` through LiteLLM. Untested: the prompts were tuned on Qwen3.8-27B |
 | `CONTACT_EMAIL` | **required in practice** | Wikipedia, Wikivoyage and Nominatim block clients without a contact address (HTTP 403), so sights, dishes and geocoding get weaker |
 | `TAVILY_API_KEY` ([tavily.com](https://tavily.com), free 1,000/month) | recommended | No opening hours or ticket prices from the web; ferry and bus fares stay unknown |
 | `OPENTRIPMAP_API_KEY` ([dev.opentripmap.org](https://dev.opentripmap.org), free) | recommended | Sights come from Wikivoyage only |
@@ -138,7 +138,7 @@ It makes one tiny LLM request, checks every key and service, and says what each 
 "Ready" or "Not ready" (exit code 1), for example:
 
 ```
-[ok  ] LLM                          openai/azsydsttjnlbfjbgqnwd answered in 0.6 s ('OK')
+[ok  ] LLM                          openai/Qwen3.8-27B answered in 0.6 s ('OK')
 [warn] TAVILY_API_KEY               not set: no opening hours or ticket prices from the web, ...
 [ok  ] Kiwi.com MCP (flights)       reachable (HTTP 200)
 Ready, with 1 warning(s): the planner works, and the features above fall back as described.
@@ -294,7 +294,7 @@ every time it overrides an agent (`review_log`, `revision_log`, `replan_log`, `e
 | Verdict (and so the end of the loop) | critic | overrules the critic on facts (closed hours, invented places or prices, over budget with a cheaper option, wrong day count, a refused transport mode, items outside the hours the travellers stated) and stops rounds that cannot help; every override is logged with what the critic said |
 | Last chat message (rhythm offer) | code (`finish_guide`), a fixed sentence | |
 
-**Code guards around the model.** Live runs showed GPT OSS breaking prompt rules: it copied the wrong flight's
+**Code guards around the model.** Live runs showed the LLM breaking prompt rules: it copied the wrong flight's
 times, changed URLs, turned unknown prices into "free", and approved plans with closed museums. The rules that
 matter are therefore enforced in code, each with a regression test:
 
@@ -369,7 +369,7 @@ CRITIC_MODE=code_only RUN_LABEL=code_only .venv/Scripts/python scripts/run_trip.
 ```
 
 The demo column is the recorded Lisbon demo replayed: its times are replay times, and the state is the second
-plan's. The other columns are live runs of 2026-11-25 (GPT OSS 120B) with six conversations running at the same
+plan's. The other columns are live runs of 2026-11-25 (Lehmus LLM) with six conversations running at the same
 time, which is why they took 11 to 16 minutes (Tallinn alone took 7); the two "code only" runs ran next to the
 stress test and took 26 minutes. "code only" is the ablation: the
 critic's verdict and findings come from the code check alone, without the LLM critic.

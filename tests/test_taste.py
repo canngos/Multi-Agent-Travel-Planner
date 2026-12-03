@@ -39,7 +39,7 @@ def test_a_decline_with_a_reason_about_this_trip_is_the_critics_decision():
 
 
 def test_a_finding_the_critic_does_not_decide_must_be_fixed():
-    """The fault seen live: GPT OSS approved a weak day without a word about it."""
+    """The fault seen live: the LLM approved a weak day without a word about it."""
     state = _verdict("MUST FIX:\nnone\nSHOULD FIX:\nnone\nKEEP: a lovely plan.\nVERDICT: APPROVED")
     assert state["review_verdict"] == "REVISE" and state["review_log"][-1]["overridden"] is True
     assert "not fixed or declined with a reason" in state["critique"] and "12:30-19:30" in state["critique"]

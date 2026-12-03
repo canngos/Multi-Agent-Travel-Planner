@@ -153,7 +153,7 @@ taste issues into must-fix (`empty_morning`, `double_meal`, `placeholder_meal`, 
 option, wrong day count, hard requirements), which stay code-enforced must-fix, and **taste** (the day-shape
 issues above), where code reports and the **critic decides**. Log every case where the critic declines a taste
 issue, with its reason.
-**Trade-off:** live runs showed GPT OSS approving lunch-first days. That is why these became must-fix. Show
+**Trade-off:** live runs showed the LLM approving lunch-first days. That is why these became must-fix. Show
 the owner the A3 numbers before changing anything.
 
 ### A5. Skip agents that cannot help (small)

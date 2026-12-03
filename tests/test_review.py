@@ -269,7 +269,7 @@ def test_guard_revision_keeps_the_plan_safe():
 # ---------------------------------------------------------------- the loop with a scripted model
 
 class ScriptedLlm(BaseLlm):
-    """Stands in for GPT OSS: the writer drafts an over-budget plan, then either fixes it or repeats it; the critic
+    """Stands in for the LLM: the writer drafts an over-budget plan, then either fixes it or repeats it; the critic
     always 'approves' (code turns that into REVISE while the plan is over budget)."""
     model: str = "scripted"
     fixes: bool = False

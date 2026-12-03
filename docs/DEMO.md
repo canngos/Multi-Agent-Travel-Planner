@@ -52,7 +52,7 @@ Fallbacks:
 
 ## Questions to expect
 
-- **"Is the demo real?"** Yes. It is a recording of a live run (Lehmus GPT OSS 120B plus the real APIs). Demo
+- **"Is the demo real?"** Yes. It is a recording of a live run (the Lehmus LLM plus the real APIs). Demo
   mode replays the model's answers and the tool results, so the run is identical every time. Without `DEMO=1`
   the same code calls everything live.
 - **"What stops the model from inventing places or prices?"** Code checks. Links must come from tool results.

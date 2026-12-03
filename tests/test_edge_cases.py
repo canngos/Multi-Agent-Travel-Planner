@@ -981,7 +981,7 @@ async def test_a_tool_called_with_underscores_instead_of_hyphens_still_runs():
     from travel_planner.agents.retry import offer_retry_tool
     from travel_planner.tools import calculate_trip_cost
 
-    class Misnamed(BaseLlm):  # GPT OSS called "search_flight" for Kiwi's "search-flight"
+    class Misnamed(BaseLlm):  # the LLM called "search_flight" for Kiwi's "search-flight"
         model: str = "misnamed"
         replies: list = Field(default_factory=list)
 

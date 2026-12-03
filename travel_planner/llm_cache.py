@@ -82,7 +82,7 @@ def _spellings(path: Path) -> list[str]:
 def replay_delay(item: dict) -> float:
     """Seconds to wait before a replayed answer: DEMO_PACE x an estimated real latency (0 = instant, default).
 
-    The estimate uses the recorded token counts (GPT OSS on Lehmus: roughly 1 s overhead, ~80 output tokens/s,
+    The estimate uses the recorded token counts (the recorded model on Lehmus: roughly 1 s overhead, ~80 output tokens/s,
     ~4000 prompt tokens/s), so a paced replay shows agents working in parallel like the live run did.
     """
     try:

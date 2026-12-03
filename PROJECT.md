@@ -41,9 +41,9 @@ Python 3.11+ with Google ADK, connected to the university's OpenAI-compatible en
 | Layer | Choice |
 | --- | --- |
 | Agent framework | Google ADK, installed with `pip install "google-adk[mcp]"` |
-| LLM | University API, GPT OSS 120B (API model id `azsydsttjnlbfjbgqnwd`) |
-| LLM adapter | ADK `LiteLlm` wrapper, model string `openai/azsydsttjnlbfjbgqnwd` |
-| LLM fallback | Qwen3.8-27B on the same endpoint, if GPT OSS tool calls misbehave |
+| LLM | University API, Qwen3.8-27B (API model id `Qwen3.8-27B`) |
+| LLM adapter | ADK `LiteLlm` wrapper, model string `openai/Qwen3.8-27B` |
+| LLM fallback | Any LiteLLM model through `LLM_MODEL` / `LLM_API_KEY`, e.g. off the university network |
 | MCP clients | ADK `McpToolset`: `StreamableHTTPConnectionParams` for remote servers, `StdioConnectionParams` for `npx` servers |
 | HTTP calls | `httpx` (async) inside custom function tools |
 | Data models | Pydantic |
@@ -220,7 +220,7 @@ The real file is `.env.example` in the repository root; in short:
 # University LLM (Lehmus; not needed for the offline demo, DEMO=1)
 LEHMUS_API_BASE=https://api.lehmus-ai.oulu.fi/v1
 LEHMUS_API_KEY=
-LEHMUS_MODEL_ID=azsydsttjnlbfjbgqnwd
+LEHMUS_MODEL_ID=Qwen3.8-27B
 
 # Optional, instead of Lehmus: any LiteLLM model string with its key
 LLM_MODEL=
@@ -332,7 +332,7 @@ Instructions read state with ADK's `{key}` templating, e.g. `"Compare these opti
 
 | Risk | Likelihood | Mitigation |
 | --- | --- | --- |
-| GPT OSS tool calls fail or return malformed JSON through the university endpoint | Low–medium | Test in build step 1; switch to Qwen3.8-27B; keep tool schemas small and flat |
+| Qwen3.8-27B tool calls fail or return malformed JSON through the university endpoint | Low–medium | Test in build step 1; retry malformed calls; keep tool schemas small and flat |
 | Airbnb MCP or fast-flights breaks after a site change | Medium | Hotels still compared via liteAPI; Kiwi is the main flight source; deep links as last resort |
 | liteAPI sandbox prices are not real | Medium | Check after sign-up; if fake, use SerpApi Google Hotels as the hotel price source |
 | Free quota runs out during testing (SerpApi 250, Tavily 1,000) | Medium | Disk cache by request hash; small test trips; demo replays cached results |
@@ -403,4 +403,3 @@ Keep the cached responses from a rehearsal so the live demo cannot fail on a rat
 - [OpenTripMap API](https://dev.opentripmap.com)
 - [LiteLLM: OpenAI-compatible endpoints](https://docs.litellm.ai/docs/providers/openai_compatible)
 - [ADK: MCP tools](https://adk.dev/tools-custom/mcp-tools/deployment/)
-- [vLLM recipe for gpt-oss-120b (tool calling flags)](https://recipes.vllm.ai/openai/gpt-oss-120b)

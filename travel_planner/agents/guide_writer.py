@@ -408,7 +408,7 @@ def _slug(brief: dict) -> str:
 
 def _guide_from_reply(reply: str) -> str:
     """The guide in the reply: the reply itself, or the markdown_text of a save_guide call written as JSON text
-    (GPT OSS sometimes prints the tool call instead of making it; seen in a live Tallinn run)."""
+    (the LLM sometimes prints the tool call instead of making it; seen in a live Tallinn run)."""
     if '"markdown_text"' in reply:
         try:
             text = extract_json(reply).get("markdown_text")

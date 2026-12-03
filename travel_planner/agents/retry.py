@@ -1,4 +1,4 @@
-"""Retry after a malformed tool call (GPT OSS sometimes writes tool arguments that are not valid JSON).
+"""Retry after a malformed tool call (the LLM sometimes writes tool arguments that are not valid JSON).
 
 ADK's LiteLlm adapter drops such a call and marks the response MALFORMED_FUNCTION_CALL; the agent then ends
 without output (a live planner run ended this way and left no itinerary). These two callbacks give the model
@@ -37,7 +37,7 @@ _TOOL = FunctionTool(func=tool_call_failed)
 
 def offer_retry_tool(callback_context, llm_request):
     """Before-model callback: makes the hidden retry tool callable, and lets a tool be called with "_" for "-" or
-    the other way round (GPT OSS called Kiwi's "search-flight" as "search_flight"). Aliases are only added to
+    the other way round (the LLM called Kiwi's "search-flight" as "search_flight"). Aliases are only added to
     the lookup table, never declared to the model."""
     tools = llm_request.tools_dict
     for name, tool in list(tools.items()):
