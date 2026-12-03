@@ -1,0 +1,66 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "params": {},
+  "json": {
+   "query": "Castelo de São Jorge Lisboa Cathedral Panteão Nacional ticket price opening hours 2026",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": true
+  },
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306675.0691667,
+ "response": {
+  "query": "Castelo de São Jorge Lisboa Cathedral Panteão Nacional ticket price opening hours 2026",
+  "follow_up_questions": null,
+  "answer": "For Castelo de São Jorge in 2026, the sources indicate the following: the standard adult entry ticket costs €15, youth (13–25 years) €7.50, seniors (65+ years) €12.50, and children under 12 enter free. The castle is open daily from 9:00 AM to 9:00 PM (March–October) and 9:00 AM to 6:00 PM (November–February), closed on January 1, May 1, and December 24 and 25. The last entry is 30 minutes before closing. The Lisboa Card gives 15% discount and free entry for holders. The best times to visit are right at 9 AM opening or after 5 PM.",
+  "images": [],
+  "results": [
+   {
+    "url": "https://thebettervacation.com/sao-jorge-castle",
+    "title": "São Jorge Castle Lisbon 2026 – Tickets, Prices, Opening Hours & Visitor Guide",
+    "score": 0.7036513,
+    "content": "> Castelo de São Jorge (St George’s Castle) is Lisbon’s most iconic hilltop fortress, perched above the Alfama district with panoramic views over the city and the Tagus River. Originally built by the Moors in the 11th century and later expanded into a royal palace, it was declared a national monument in 1910. Adult entry costs €17; children under 12 enter free; Lisboa Card gives free entry. Open daily 9:00 am–9:00 pm (April–September) and 9:00 am–6:00 pm (October–March), closed 1 May and a [...] Buy This Ticket\n\n## Ticket Prices 2026\n\n> Standard adult entry to São Jorge Castle costs €17 in 2026. Youth aged 13–25 pay €8.50; seniors 65+ pay €14; children under 12 enter free. The Lisboa Card includes free entry to the castle. Private guided tours cost an additional €4.50 per person (booked in advance, entrance ticket not included). Scheduled guided tours and the Camera Obscura presentation are included in the standard ticket.\n\n### Standard Entry Ticket [...] - Adult (26–64 years): €17\n- Youth (13–25 years): €8.50\n- Senior (65+ years): €14\n- Child (under 12): Free\n- Lisboa Card holders: Free\n\nBuy This Ticket\n\nTip: The Lisboa Card includes free entry to São Jorge Castle alongside 50+ other Lisbon attractions and unlimited public transport. If you are visiting three or more paid attractions in Lisbon, the Lisboa Card typically pays for itself.",
+    "raw_content": null,
+    "id": "3cee85-00"
+   },
+   {
+    "url": "https://lisbontouristinformation.com/things-to-do/castelo-de-sao-jorge",
+    "title": "Castelo de Sao Jorge (São Jorge Castle) in Lisbon - 2026",
+    "score": 0.6955449,
+    "content": "Entrance: São Jorge Castle is open every day from 9:00 to 18:00 (November to February) or 9:00-21:00 (March to October).The castle is closed on January 1, May, December 24 and 25. Admission to São Jorge Castle is free for children aged 11 and under, for the accompanying person of disabled persons and Lisbon residents.\n Tickets: The regular ticket price is 10€. Since there are usually long queues at the ticket office onsite, we recommend buying online tickets. [...] The Castelo de São Jorge is situated on the peak of São Jorge Hill, Lisbon's highest hill, in the Alfama district.\n\nWhat are the Opening Hours of Castelo de Sao Jorge?\n\nCastelo de São Jorge is open every day. In the winter season (November to February), it is open from 9:00 to 18:00 and in summer (March to October) from 9:00 to 21:00. The castle is closed on January 1, May, December 24 and 25.\n\nHow to get to Castelo de Sao Jorge?",
+    "raw_content": null,
+    "id": "b911f9-01"
+   },
+   {
+    "url": "https://casaalmadalisbon.com/castelo-de-sao-jorge-a-visitors-guide-to-lisbons-hilltop-castle",
+    "title": "Castelo de São Jorge: Visitor Guide for 2026",
+    "score": 0.69357675,
+    "content": "- Ticket: €15 adult, €7.50 youth (13-25), €12.50 senior, under-13s free.\n- Family ticket: €27 for 2 adults + up to 2 under-18s.\n- Lisboa Card: 15% discount.\n- Hours (Mar-Oct): 9am-9pm. Last entry 8.30pm.\n- Hours (Nov-Feb): 9am-6pm. Last entry 5.30pm.\n- Closed: 1 Jan, 25 Dec.\n- Best time to arrive: 9am opening slot. Avoid 11am-3pm.\n- From Casa Almada: 10 min uphill walk via Rua de Santiago.\n- Alternative transport: Tram 28 to Portas do Sol + 5 min walk. Or 737 minibus from Praça da Figueira. [...] 9am every day except 1 January and 25 December. Closing time is 9pm in summer (March-October, last entry 8.30pm) and 6pm in winter (November-February, last entry 5.30pm). The 9am opening is the quietest slot of the day.\n\n### How long do you need at Castelo de São Jorge? [...] Ticket price: €15 adult full price, €7.50 youth (13-25), €12.50 senior (65+), under-13s free. A €27 family ticket covers 2 adults plus up to 2 children under 18. The Lisboa Card gives 15% off the entry. Tickets bookable online at castelodesaojorge.pt or at the gate.",
+    "raw_content": null,
+    "id": "74ff75-02"
+   },
+   {
+    "url": "https://yellowcabtttours.pt/pt/blog/sao-jorge-castle-lisbon",
+    "title": "Castelo de São Jorge Lisboa: ingressos, história, dicas",
+    "score": 0.68162084,
+    "content": "| O que é | O castelo medieval e antigo palácio real de Lisboa, no morro mais alto da cidade velha, acima da Alfama e da Baixa |\n---|\n| Ingressos 2026 | €17 adultos, €8,50 de 13 a 25 anos, €14 acima de 65, grátis até 12 anos e com o Lisboa Card |\n| Horário | Março–outubro 09:00–21:00, novembro–fevereiro 09:00–18:00; última entrada 30 minutos antes do fechamento |\n| Incluso | Muralhas, torres, jardins, museu, a Câmara Escura e a visita guiada “Discovering the Castle” |",
+    "raw_content": null,
+    "id": "a9e646-03"
+   },
+   {
+    "url": "https://www.lisbontourism.org/sao-jorge-castle",
+    "title": "São Jorge Castle Lisbon: Complete Visitor Guide (2026)",
+    "score": 0.68130285,
+    "content": "### Opening Hours\n\n March 1 – October 31: 9:00 AM – 9:00 PM (last entry 8:00 PM)\n November 1 – February 28: 9:00 AM – 6:00 PM (last entry 5:30 PM)\n Closed: January 1, May 1, December 24 and 25\n\n### Ticket Prices\n\n Adult: €15\n Youth (13–25): €7.50\n Senior (65+): €12.50 (ID required)\n Children under 12: Free\n Family pass (2 adults + 2 children): €30 [...] ## São Jorge Castle at a Glance\n\n Location: Atop Lisbon’s highest hill, between Alfama and Mouraria\n Founded: 5th century (Visigothic origins), rebuilt 9th century (Moors), captured 1147 by Portugal’s first king\n Hours: 9 AM – 9 PM (March–October) / 9 AM – 6 PM (November–February)\n Tickets: €15 adult, €7.50 youth, €12.50 senior, free under 12\n Time required: 90 minutes minimum, 2 hours comfortable\n Best time: Right at 9 AM opening or after 5 PM\n\n## Tickets, Hours & Practical Info (2026) [...] Plan 90 minutes to 2 hours. Add 30 minutes if you take the audio guide and walk the full archaeological site.\n\n### How much does São Jorge Castle cost?\n\n€15 adult, €7.50 youth, €12.50 senior, free under 12. Online tickets €17 with skip-the-line. Lisboa Card holders enter free.\n\n### What is the best time to visit São Jorge Castle?\n\nRight at 9 AM opening, or 5–7 PM in summer for sunset. Avoid 11 AM–3 PM peak. April–May and September–October are best for weather.",
+    "raw_content": null,
+    "id": "36b1ea-04"
+   }
+  ],
+  "response_time": 4.45,
+  "request_id": "ae30ac17-ffce-4fe7-8896-1ca41ef65b7a"
+ }
+}

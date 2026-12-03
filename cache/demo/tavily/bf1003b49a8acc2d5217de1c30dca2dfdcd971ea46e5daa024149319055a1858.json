@@ -1,0 +1,50 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "params": {},
+  "json": {
+   "query": "FlixBus Lisbon to Helsinki one-way ticket price",
+   "max_results": 3,
+   "search_depth": "basic",
+   "include_answer": true
+  },
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306464.2500238,
+ "response": {
+  "query": "FlixBus Lisbon to Helsinki one-way ticket price",
+  "follow_up_questions": null,
+  "answer": "The sources do not provide a definitive one-way ticket price for a FlixBus trip from Lisbon to Helsinki. However, they mention that the journey from Helsinki to Lisbon can cost as little as €205.45, and there are daily rides between Lisbon (Airport) and Helsinki starting from €198.95. The cheapest trip to Helsinki from various locations starts at $8.48. The specific price for Lisbon to Helsinki is not directly given in the sources.",
+  "images": [],
+  "results": [
+   {
+    "url": "https://global.flixbus.com/bus-routes/bus-helsinki-lisbon",
+    "title": "Bus Helsinki to Lisbon - Buy affordable tickets",
+    "content": "### Are weekend trips available from Helsinki to Lisbon?\n\n## Looking for bus tickets from Helsinki to Lisbon?\n\nLook no further, we’ve got all the details you need to plan your bus trip! The journey Helsinki to Lisbon takes as little as\n\n70 hours 40 minutesand can cost as little as\n\n205,45 €. The first bus leaves at\n\n14:55and the last bus leaves at\n\n22:30. FlixBus runs [...] 6 rideseach day between Helsinki and Lisbon and when travelling with FlixBus, you can expect free Wifi, power sockets and a guaranteed seat for your journey. [...] # Cheap bus tickets from Helsinki to Lisbon\n\nfrom 205,45 €\n\n## Connecting you to the world\n\nEndless possibilities. Discover over 8,000 destinations across more than 40 countries.\n\n## Comfort on the go\n\nKick back with free Wi-Fi, power outlets, and extra leg space. That's what modern buses are all about.\n\n## Choose, book, travel\n\nFrom your screen to your seat in seconds. You do the booking, we'll take care of the rest.\n\n## Go together",
+    "score": 0.4609561,
+    "raw_content": null,
+    "id": "3e1a39-00"
+   },
+   {
+    "url": "https://global.flixbus.com/bus-routes/bus-lisbon-airport-helsinki",
+    "title": "Bus Lisbon (Airport) to Helsinki - Buy affordable tickets",
+    "score": 0.43464127,
+    "content": "# Cheap bus tickets from Lisbon (Airport) to Helsinki\n\nfrom 198,95 €\n\n## Connecting you to the world\n\nEndless possibilities. Discover over 8,000 destinations across more than 40 countries.\n\n## Comfort on the go\n\nKick back with free Wi-Fi, power outlets, and extra leg space. That's what modern buses are all about.\n\n## Choose, book, travel\n\nFrom your screen to your seat in seconds. You do the booking, we'll take care of the rest.\n\n## Go together [...] 21:55. FlixBus runs daily rides between Lisbon (Airport) and Helsinki and when travelling with FlixBus, you can expect free Wifi, power sockets and a guaranteed seat for your journey. [...] Comfortable seats\n\nRelax with extra legroom and reclining seats\n\nLuggage storage\n\nSpace to safely stow your belongings\n\nToilets\n\nConveniently available on every FlixBus\n\nFirst time travelling with us?\n\nMore on our service\n\nOnboard services are subject to availability\n\n## Frequently asked questions\n\n### How long does it take from Lisbon (Airport) to Helsinki by bus?\n\n### How much is the bus ticket between Lisbon (Airport) and Helsinki?",
+    "raw_content": null,
+    "id": "0e435b-01"
+   },
+   {
+    "url": "https://www.flixbus.com/bus/helsinki",
+    "title": "Affordable Bus tickets to Helsinki",
+    "content": "FlixBus is the most affordable and convenient way to travel to Helsinki. Booking a ticket with FlixBus is very simple: you can choose between different payment methods, such as credit card, Paypal, Google and Apple Pay. Book your ticket online in advance on our website or the FlixBus App, or pay in cash onboard or at a sales point. On top, traveling by bus is one of the most environmentally-friendly options available, as you reduce traffic-related emissions and you can help the planet by [...] FlixBus Appand keep your ticket always with you!\n\n# Bus to Helsinki: find bus tickets\n\n## Connecting you to the world\n\n## Comfort on the go\n\n## Choose, book, travel\n\n## Go together\n\n## What to expect of your trip\n\n# 3\n\n#### Number of bus stops\n\n# 38\n\n#### Directly reachable cities\n\n#### Cheapest trip\n\n# From $8.48\n\n## Popular bus trips\n\n## Bus stations and stops in Helsinki\n\n### Helsinki, Bus Station (Kamppi)\n\n00101 Helsinki\n\nFinland\n\nView this address on Google Maps [...] Looking for affordable tickets to Helsinki? We've got you covered! FlixBus has many connections in Finland and in many other countries, so no matter where you're traveling from, we've got a trip for you. Hop on board and enjoy your trip with our free Wi-Fi and spacious seats. Booking your ticket is easy, whether you want to do it online, at a sales point, or with our FlixBus App. You can also use the App to manage your bookings and use the digital tickets to get on board. For the most",
+    "score": 0.2928986,
+    "raw_content": null,
+    "id": "0e180a-02"
+   }
+  ],
+  "response_time": 1.88,
+  "request_id": "976d8a03-ddcd-475b-9e51-234ff3319bc5"
+ }
+}

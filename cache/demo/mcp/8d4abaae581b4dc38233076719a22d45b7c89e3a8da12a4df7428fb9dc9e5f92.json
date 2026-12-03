@@ -1,0 +1,151 @@
+{
+ "request": {
+  "tool": "search-flight",
+  "args": {
+   "adults": 2,
+   "currency": "EUR",
+   "departureDate": "10/05/2027",
+   "flyFrom": "Helsinki",
+   "flyTo": "Lisbon",
+   "sort": "duration"
+  }
+ },
+ "saved_at": 1796306388.5190473,
+ "response": {
+  "status": "ok",
+  "count": 10,
+  "results": [
+   {
+    "mode": "flight",
+    "operator": "Finnair",
+    "depart": "2027-05-10T13:00",
+    "arrive": "2027-05-10T15:50",
+    "duration_min": 290,
+    "stops": 0,
+    "price_eur": 431.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/6gypqkwf78",
+    "details": "HEL → LIS; AY1739 HEL 13:00→LIS 15:50; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "KLM Royal Dutch Airlines",
+    "depart": "2027-05-10T18:25",
+    "arrive": "2027-05-10T22:55",
+    "duration_min": 390,
+    "stops": 1,
+    "price_eur": 433.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/pbyxg998ut",
+    "details": "HEL → AMS → LIS; KL1254 HEL 18:25→AMS 19:55 | KL1587 AMS 20:50→LIS 22:55; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "Ryanair",
+    "depart": "2027-05-10T11:00",
+    "arrive": "2027-05-10T15:35",
+    "duration_min": 395,
+    "stops": 1,
+    "price_eur": 443.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/nqt7ynug7c",
+    "details": "HEL → CRL → LIS; FR9327 HEL 11:00→CRL 12:45 | FR1300 CRL 13:45→LIS 15:35; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "KLM Royal Dutch Airlines",
+    "depart": "2027-05-10T14:00",
+    "arrive": "2027-05-10T18:45",
+    "duration_min": 405,
+    "stops": 1,
+    "price_eur": 433.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/r5c74336g9",
+    "details": "HEL → AMS → LIS; KL1252 HEL 14:00→AMS 15:30 | KL1585 AMS 16:40→LIS 18:45; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "KLM Royal Dutch Airlines, Transavia",
+    "depart": "2027-05-10T14:00",
+    "arrive": "2027-05-10T18:50",
+    "duration_min": 410,
+    "stops": 1,
+    "price_eur": 433.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/4zwpcwy8dq",
+    "details": "HEL → AMS → LIS; KL1252 HEL 14:00→AMS 15:30 | HV5955 AMS 16:45→LIS 18:50; different airlines: possibly a self-transfer on separate tickets, check on Kiwi; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "SAS",
+    "depart": "2027-05-10T11:15",
+    "arrive": "2027-05-10T16:10",
+    "duration_min": 415,
+    "stops": 1,
+    "price_eur": 310.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/7wdx4mpwd7",
+    "details": "HEL → CPH → LIS; SK1707 HEL 11:15→CPH 11:55 | SK2801 CPH 13:10→LIS 16:10; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "Finnair, TAP Portugal",
+    "depart": "2027-05-10T12:30",
+    "arrive": "2027-05-10T17:45",
+    "duration_min": 435,
+    "stops": 1,
+    "price_eur": 417.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/4p8fbwyjwd",
+    "details": "HEL → ARN → LIS; AY809 HEL 12:30→ARN 12:30 | TP781 ARN 14:10→LIS 17:45; different airlines: possibly a self-transfer on separate tickets, check on Kiwi; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "Norwegian Air Sweden, easyJet",
+    "depart": "2027-05-10T17:45",
+    "arrive": "2027-05-10T23:05",
+    "duration_min": 440,
+    "stops": 1,
+    "price_eur": 318.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/xkjvqnvpzq",
+    "details": "HEL → NCE → LIS; D82804 HEL 17:45→NCE 20:10 | U27612 NCE 21:25→LIS 23:05; different airlines: possibly a self-transfer on separate tickets, check on Kiwi; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "Finnair, TAP Portugal",
+    "depart": "2027-05-10T16:10",
+    "arrive": "2027-05-10T22:00",
+    "duration_min": 470,
+    "stops": 1,
+    "price_eur": 437.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/szsnqxn8p4",
+    "details": "HEL → MXP → LIS; AY1755 HEL 16:10→MXP 18:15 | TP827 MXP 20:00→LIS 22:00; different airlines: possibly a self-transfer on separate tickets, check on Kiwi; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   },
+   {
+    "mode": "flight",
+    "operator": "Finnair, Ryanair",
+    "depart": "2027-05-10T17:05",
+    "arrive": "2027-05-10T23:20",
+    "duration_min": 495,
+    "stops": 1,
+    "price_eur": 422.0,
+    "price_source": "live",
+    "source": "kiwi",
+    "url": "https://kiwi.com/u/z29p88twfv",
+    "details": "HEL → BUD → LIS; AY1255 HEL 17:05→BUD 18:25 | FR8859 BUD 20:25→LIS 23:20; different airlines: possibly a self-transfer on separate tickets, check on Kiwi; included bags for all travellers: 2 personal item, 0 cabin, 0 checked; price is the total for 2 adult(s)"
+   }
+  ],
+  "query": "Helsinki → Lisbon on 10/05/2027, 2 adults [sorted by duration]"
+ }
+}

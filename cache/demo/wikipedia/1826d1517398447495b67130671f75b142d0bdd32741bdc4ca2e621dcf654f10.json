@@ -1,0 +1,55 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "titles": "Belém, Lisbon",
+   "redirects": 1,
+   "format": "json",
+   "formatversion": 2,
+   "prop": "extracts|coordinates|description|info|pageprops",
+   "exintro": 1,
+   "explaintext": 1,
+   "inprop": "url",
+   "ppprop": "disambiguation"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306597.919913,
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 1633120,
+     "ns": 0,
+     "title": "Belém, Lisbon",
+     "extract": "Belém (locally [bɨˈlɐ̃j]) is a freguesia (civil parish) and district of Lisbon, the capital of Portugal. Belém is located in western Lisbon, to the west of Ajuda and Alcântara and directly east of Lisbon's border with Oeiras. Belém is famous as a museum district, as the home of many of the most notable monuments of Lisbon and Portugal alike, such as the Belém Tower, the Jerónimos Monastery, the Padrão dos Descobrimentos, and Belém Palace (official residence of the President of Portugal). The population in 2011 was 16,528.",
+     "coordinates": [
+      {
+       "lat": 38.699,
+       "lon": -9.209,
+       "primary": true,
+       "globe": "earth"
+      }
+     ],
+     "description": "District of Lisbon, Portugal",
+     "descriptionsource": "local",
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-12-02T21:00:16Z",
+     "lastrevid": 1385811018,
+     "length": 25360,
+     "fullurl": "https://en.wikipedia.org/wiki/Bel%C3%A9m,_Lisbon",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Bel%C3%A9m,_Lisbon&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Bel%C3%A9m,_Lisbon"
+    }
+   ]
+  }
+ }
+}

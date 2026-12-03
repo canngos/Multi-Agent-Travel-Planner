@@ -51,8 +51,8 @@ describe("run reducer on the recorded Lisbon demo", () => {
     expect(final.agents.planning_pipeline.status).toBe("done");
   });
 
-  it("pairs all 51 tool calls with their results", () => {
-    expect(final.toolOrder).toHaveLength(51);
+  it("pairs all 76 tool calls with their results", () => {
+    expect(final.toolOrder).toHaveLength(76);
     expect(Object.values(final.tools).every((t) => t.status !== "running")).toBe(true);
   });
 
@@ -64,13 +64,13 @@ describe("run reducer on the recorded Lisbon demo", () => {
   });
 
   it("runs each plan's review loop afresh; the loop's exit leaves no extra round", () => {
-    // in this recording each plan was approved in round 2 (a draft and one revision; code approved over the
-    // critic's REVISE), and the approval ended the loop. The first loop's exit must not end the second loop early.
+    // in this recording the first plan was approved in round 3 and the second in round 2, and each approval ended
+    // its loop. The first loop's exit must not end the second loop early.
     expect(replay.final_state!.review_verdict).toBe("APPROVED");
     expect(replay.final_state!.revision_log as unknown[]).toHaveLength(1);
     expect(final.agents.review_loop.rounds).toBe(2);
-    expect(final.agents.plan_critic.spans).toHaveLength(4);  // 2 rounds, then 2
-    expect(final.agents.itinerary_writer.spans).toHaveLength(4);  // a draft and a revision per plan
+    expect(final.agents.plan_critic.spans).toHaveLength(5);  // 3 rounds, then 2
+    expect(final.agents.itinerary_writer.spans).toHaveLength(5);  // a draft and its revisions, per plan
     expect(final.agents.review_loop.status).toBe("done");
     expect(final.agents.review_loop.spans).toHaveLength(2);  // one review per plan
     expect(final.escalated.review_loop).toBe(true);
@@ -91,7 +91,7 @@ describe("run reducer on the recorded Lisbon demo", () => {
   });
 
   it("collects the chat, the state keys and the guide", () => {
-    expect(final.chat.filter((m) => m.role === "user")).toHaveLength(8);
+    expect(final.chat.filter((m) => m.role === "user")).toHaveLength(7);
     expect(final.chat.filter((m) => m.author === "planning_pipeline")).toHaveLength(2);  // each plan shown for approval
     expect(final.state.plan_status).toBe("approved");
     expect(final.chat.filter((m) => m.author === "concierge").length).toBeGreaterThanOrEqual(3);

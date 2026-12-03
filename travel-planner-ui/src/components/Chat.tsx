@@ -15,7 +15,6 @@ export const DEMO_LINES = [
   APPROVE_TEXT,
   "Thanks! Which day do we visit Belém, and what does the tower cost?",
   "Could we take it a bit slower, with a relaxed pace, and stay somewhere cheaper?",
-  "Yes, please do that.",
   APPROVE_TEXT,
 ];
 

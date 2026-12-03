@@ -1,0 +1,41 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "list": "search",
+   "srsearch": "National Pantheon, Lisbon",
+   "srlimit": 1,
+   "format": "json",
+   "formatversion": 2
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306683.6654882,
+ "response": {
+  "batchcomplete": true,
+  "continue": {
+   "sroffset": 1,
+   "continue": "-||"
+  },
+  "query": {
+   "searchinfo": {
+    "totalhits": 480
+   },
+   "search": [
+    {
+     "ns": 0,
+     "title": "Pantheon",
+     "pageid": 23814,
+     "size": 4077,
+     "wordcount": 523,
+     "snippet": "memorial tomb <span class=\"searchmatch\">Pantheon</span> Theatre, Vincennes, Indiana, U.S. <span class=\"searchmatch\">Pantheon</span> of the House of Braganza, a royal site in <span class=\"searchmatch\">Lisbon</span>, Portugal <span class=\"searchmatch\">National</span> <span class=\"searchmatch\">Pantheon</span>, Portugal,",
+     "timestamp": "2026-09-22T18:27:46Z"
+    }
+   ]
+  }
+ }
+}

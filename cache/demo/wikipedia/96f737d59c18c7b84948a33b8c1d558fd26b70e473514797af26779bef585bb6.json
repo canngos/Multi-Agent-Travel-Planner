@@ -1,0 +1,55 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "titles": "Church of Santa Engrácia",
+   "redirects": 1,
+   "format": "json",
+   "formatversion": 2,
+   "prop": "extracts|coordinates|description|info|pageprops",
+   "exintro": 1,
+   "explaintext": 1,
+   "inprop": "url",
+   "ppprop": "disambiguation"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306693.768248,
+ "response": {
+  "batchcomplete": true,
+  "query": {
+   "pages": [
+    {
+     "pageid": 6221840,
+     "ns": 0,
+     "title": "Church of Santa Engrácia",
+     "extract": "The Church of Santa Engrácia (Portuguese: Igreja de Santa Engrácia, pronounced [iˈɣɾeʒɐ ðɨ ˈsɐ̃tɐ ẽˈɡɾasiɐ]) is a 17th-century monument in Lisbon, Portugal. Originally a church, it was converted into the National Pantheon (Panteão Nacional, pronounced [pɐ̃tiˈɐ̃w nɐsiuˈnal]), in which important Portuguese personalities are buried. It is located in the Alfama neighbourhood, close to another important Lisbon monument, the Monastery of São Vicente de Fora.",
+     "coordinates": [
+      {
+       "lat": 38.715,
+       "lon": -9.125,
+       "primary": true,
+       "globe": "earth"
+      }
+     ],
+     "description": "National mausoleum of Portugal",
+     "descriptionsource": "local",
+     "contentmodel": "wikitext",
+     "pagelanguage": "en",
+     "pagelanguagehtmlcode": "en",
+     "pagelanguagedir": "ltr",
+     "touched": "2026-11-26T15:14:32Z",
+     "lastrevid": 1376548149,
+     "length": 6677,
+     "fullurl": "https://en.wikipedia.org/wiki/Church_of_Santa_Engr%C3%A1cia",
+     "editurl": "https://en.wikipedia.org/w/index.php?title=Church_of_Santa_Engr%C3%A1cia&action=edit",
+     "canonicalurl": "https://en.wikipedia.org/wiki/Church_of_Santa_Engr%C3%A1cia"
+    }
+   ]
+  }
+ }
+}

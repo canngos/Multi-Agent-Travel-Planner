@@ -1,0 +1,41 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikipedia.org/w/api.php",
+  "params": {
+   "action": "query",
+   "list": "search",
+   "srsearch": "Panteão Nacional, Lisboa",
+   "srlimit": 1,
+   "format": "json",
+   "formatversion": 2
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306692.9141307,
+ "response": {
+  "batchcomplete": true,
+  "continue": {
+   "sroffset": 1,
+   "continue": "-||"
+  },
+  "query": {
+   "searchinfo": {
+    "totalhits": 5
+   },
+   "search": [
+    {
+     "ns": 0,
+     "title": "Church of Santa Engrácia",
+     "pageid": 6221840,
+     "size": 6677,
+     "wordcount": 630,
+     "snippet": "Originally a church, it was converted into the National Pantheon (<span class=\"searchmatch\">Panteão</span> <span class=\"searchmatch\">Nacional</span>, pronounced [pɐ̃tiˈɐ̃w nɐsiuˈnal]), in which important Portuguese personalities",
+     "timestamp": "2026-09-24T21:15:18Z"
+    }
+   ]
+  }
+ }
+}

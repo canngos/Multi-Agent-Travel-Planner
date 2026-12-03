@@ -1,0 +1,50 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "params": {},
+  "json": {
+   "query": "FlixBus Helsinki to Lisbon one-way ticket price",
+   "max_results": 3,
+   "search_depth": "basic",
+   "include_answer": true
+  },
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306380.8173835,
+ "response": {
+  "query": "FlixBus Helsinki to Lisbon one-way ticket price",
+  "follow_up_questions": null,
+  "answer": "The sources provide three one-way ticket prices for FlixBus from Helsinki to Lisbon: EUR 218, EUR 215, and EUR 208. The prices vary based on the departure time and duration of the journey. The sources don't provide a definitive answer to the exact price for today's date.",
+  "images": [],
+  "results": [
+   {
+    "url": "https://sharrybus.com/bus/country/finland/portugal",
+    "title": "Bus Finland to Portugal: pay later, low prices | Sharry",
+    "content": "| Payment | Departure | Duration | Arrival | Carrier | Price |\n ---  ---  --- |\n| Pay online  E-ticket | 19:30    Helsinki  Helsinki, Harbor Terminal 2 | 70:30  3 transfers | 18:00    Lisbon  Lisbon (Oriente) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  218 | [...] | Pay online  E-ticket | 16:30    Helsinki  Helsinki, Harbor Terminal 2 | 79:50  3 transfers | 00:20    Lisbon  Lisbon Sete Rios (Terminal) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  215 | [...] | Pay online  E-ticket | 16:30    Helsinki  Helsinki, Harbor Terminal 2 | 74:00  3 transfers | 18:30    Lisbon (Airport)  Lisbon (Airport) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  208 |",
+    "score": 0.60591567,
+    "raw_content": null,
+    "id": "f4634b-00"
+   },
+   {
+    "url": "https://global.flixbus.com/bus-routes/bus-lisbon-helsinki",
+    "title": "Bus Lisbon to Helsinki - Buy affordable tickets",
+    "score": 0.51850045,
+    "content": "## Looking for bus tickets from Lisbon to Helsinki?\n\nLook no further, we’ve got all the details you need to plan your bus trip! The journey Lisbon to Helsinki takes as little as\n\n70 hours 50 minutesand can cost as little as\n\n164,96 €. The first bus leaves at\n\n02:30and the last bus leaves at\n\n23:00. FlixBus runs\n\n4 rideseach day between Lisbon and Helsinki and when travelling with FlixBus, you can expect free Wifi, power sockets and a guaranteed seat for your journey. [...] Power Outlets\n\nKeep your devices charged on the go\n\nComfortable seats\n\nRelax with extra legroom and reclining seats\n\nLuggage storage\n\nSpace to safely stow your belongings\n\nToilets\n\nConveniently available on every FlixBus\n\nFirst time travelling with us?\n\nMore on our service\n\nOnboard services are subject to availability\n\n## Frequently asked questions\n\n### How long does it take from Lisbon to Helsinki by bus?\n\n### How much is the bus ticket between Lisbon and Helsinki? [...] # Cheap bus tickets from Lisbon to Helsinki\n\nfrom 164,96 €\n\n## Connecting you to the world\n\nEndless possibilities. Discover over 8,000 destinations across more than 40 countries.\n\n## Comfort on the go\n\nKick back with free Wi-Fi, power outlets, and extra leg space. That's what modern buses are all about.\n\n## Choose, book, travel\n\nFrom your screen to your seat in seconds. You do the booking, we'll take care of the rest.\n\n## Go together",
+    "raw_content": null,
+    "id": "62733a-01"
+   },
+   {
+    "url": "https://global.flixbus.com/bus-routes/bus-lisbon-airport-helsinki",
+    "title": "Bus Lisbon (Airport) to Helsinki - Buy affordable tickets",
+    "score": 0.3769671,
+    "content": "Comfortable seats\n\nRelax with extra legroom and reclining seats\n\nLuggage storage\n\nSpace to safely stow your belongings\n\nToilets\n\nConveniently available on every FlixBus\n\nFirst time travelling with us?\n\nMore on our service\n\nOnboard services are subject to availability\n\n## Frequently asked questions\n\n### How long does it take from Lisbon (Airport) to Helsinki by bus?\n\n### How much is the bus ticket between Lisbon (Airport) and Helsinki? [...] 21:55. FlixBus runs daily rides between Lisbon (Airport) and Helsinki and when travelling with FlixBus, you can expect free Wifi, power sockets and a guaranteed seat for your journey. [...] # Cheap bus tickets from Lisbon (Airport) to Helsinki\n\nfrom 198,95 €\n\n## Connecting you to the world\n\nEndless possibilities. Discover over 8,000 destinations across more than 40 countries.\n\n## Comfort on the go\n\nKick back with free Wi-Fi, power outlets, and extra leg space. That's what modern buses are all about.\n\n## Choose, book, travel\n\nFrom your screen to your seat in seconds. You do the booking, we'll take care of the rest.\n\n## Go together",
+    "raw_content": null,
+    "id": "3cb3e7-02"
+   }
+  ],
+  "response_time": 2.39,
+  "request_id": "a25baf1a-bd8f-4ac0-98a9-9b4ce084ac50"
+ }
+}

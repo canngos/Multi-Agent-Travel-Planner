@@ -4,7 +4,7 @@
   "url": "https://en.wikipedia.org/w/api.php",
   "params": {
    "action": "query",
-   "titles": "São Jorge Castle",
+   "titles": "Castelo de São Jorge",
    "redirects": 1,
    "format": "json",
    "formatversion": 2,
@@ -18,10 +18,16 @@
   "data": null,
   "response": "json"
  },
- "saved_at": 1795004838.2802446,
+ "saved_at": 1796306633.025441,
  "response": {
   "batchcomplete": true,
   "query": {
+   "redirects": [
+    {
+     "from": "Castelo de São Jorge",
+     "to": "São Jorge Castle"
+    }
+   ],
    "pages": [
     {
      "pageid": 2785024,
@@ -42,7 +48,7 @@
      "pagelanguage": "en",
      "pagelanguagehtmlcode": "en",
      "pagelanguagedir": "ltr",
-     "touched": "2026-11-17T19:28:42Z",
+     "touched": "2026-11-27T06:40:20Z",
      "lastrevid": 1379583700,
      "length": 22148,
      "fullurl": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle",

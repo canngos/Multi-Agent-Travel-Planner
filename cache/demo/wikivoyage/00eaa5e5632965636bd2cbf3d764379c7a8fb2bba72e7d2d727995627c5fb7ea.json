@@ -1,0 +1,26 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "https://en.wikivoyage.org/w/api.php",
+  "params": {
+   "action": "parse",
+   "page": "Lisbon/Alfama",
+   "prop": "wikitext",
+   "section": "5",
+   "format": "json"
+  },
+  "json": null,
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306319.8877556,
+ "response": {
+  "parse": {
+   "title": "Lisbon/Alfama",
+   "pageid": 186252,
+   "wikitext": {
+    "*": "==Eat==\n\n===Budget===\n\nAll these are around the Castelo de S. Jorge:\n\n* {{eat\n| name=Restaurante Santa Rita | alt= | url=https://www.facebook.com/Santa-Rita-Restaurante-112716822133458/ | email=teresajesus@santaritarestaurante.com\n| address=Rua de São Mamede 24c | lat=38.711364 | long=-9.134798 | directions=\n| phone=+351 21 808 4412 | tollfree= | fax=\n| hours= | price=Mains €5-9 (May 2017)\n| lastedit=2022-05-01\n| content=Authentic, cheap Portuguese dishes in a very busy, shared-table restaurant.\n}}\n* {{eat\n| name=Velha Gaiteira | alt= | url= | email=\n| address=R. Pedras Negras 17 | lat=38.710594 | long=-9.134412 | directions=\n| phone= | tollfree=\n| hours= | price=\n| lastedit=2022-05-01\n| content=A charming spot with a welcoming host. A delicious prix fixe meal was €12.50.\n}}\n* {{eat\n| name=O Trigueirinho | alt= | url= | email=\n| address=Largo dos Trigueiros 17 | lat=38.7138223 | long=-9.1357078 | directions=\n| phone= | tollfree=\n| hours= | price=\n| lastedit=2022-05-01 | content=}}\n* {{eat\n| name=Café Parreirinha | alt= | url= | email=\n| address=R. da Guia 4B | lat=38.7159988 | long= -9.1340794 | directions=\n| phone= | tollfree=\n| hours= | price=\n| lastedit=2022-05-01 | content=}}\n* {{eat\n| name=As Bifanas do Afonso | alt= | url= | email=\n| address=Portugal, R. da Madalena 146 | lat=38.7114850 | long=-9.1356911 | directions=\n| phone= | tollfree=\n| hours= | price=\n| lastedit=2022-05-01 | content=}}\n* {{eat\n| name=Taste of Pakistan | alt= | url= | email=\n| address=R. de São Pedro Mártir 46 | lat=38.7146372 | long=-9.1359040 | directions=\n| phone= | tollfree=\n| hours= | price=\n| lastedit=2022-05-01 | content=}}\n\n===Mid-range===\n\n* {{eat\n| name=Chapitô à Mesa | alt= | url=https://chapito.org/ | email=reservas@chapitoamesa.pt\n| address=Costa do Castelo 7 | lat=38.7116 | long=-9.134 | directions=\n| phone=+351 21 887 5077 | tollfree=\n| hours=Mon–Fri 12:00–00:00, Sat Sun 19:30–24:00 | price={{EUR|15-35}}\n| image=Lisbon Portugal 348 (5107941567).jpg\n| lastedit=2022-05-01\n| content=Great views are the main feature if you reserve terrace seat in advance. Good atmosphere; international-menu food is tasty but nothing special.\n}}\n* {{eat\n| name=Farol de Santa Luzia | alt= | url= | email=info@farolsantaluzia.com\n| address=Largo de Santa Luzia, 5 | lat=38.71178 | long=-9.13063 | directions=near 28/12 tram stops\n| phone=+351 21 886 3884 | tollfree= | fax=+351 218 885 356\n| hours=Mon-Sat 17:30-23:00 | price=~ €20/person| lastedit=\n| content=Great place to have typical Portuguese food before climbing to Castelo S. Jorge.\n}}\n* {{eat\n| name=Malmequer Bemmequer | alt= | url= | email=\n| address=Rua de São Miguel 23-25 | lat=38.7109 | long=-9.1293 | directions=\n| phone=+351 21 887 6535 | tollfree=\n| hours=Tue 19:00–21:00, Wed–Sun 12:00–15:00 & 19:00–21:00 | price=Mid-range\n| lastedit=2022-05-01\n| content=Friendly and inexpensive; long menu of traditional Portuguese dishes.\n}}\n* {{eat\n| name=Portuel Kosher Store | alt= | url=https://portuel-kosher-portugal.pt | email=store@portuel-kosher-portugal.pt\n| address=Rua Gomes Freire 146A | lat=38.7271 | long=-9.1416 | directions={{station|Picoas|yellow}}, {{rint|bus}} 774\n| phone=+351 21 354 0460 | tollfree=\n| hours=Mon–Thu 12:00–19:00, Fri 10:00–15:00, closed Sat Sun | price=\n| lastedit=2022-05-01\n| content=Lisbon's source for kosher groceries.\n}}\n\n===Splurge===\n\n* {{eat\n| name=Zambeze | alt= | url=https://zambezerestaurante.pt/en/home | email=zambezerestaurante@montebelohotels.com\n| address=Calçada Marquês de Tancos | lat=38.712266 | long=-9.135154 | directions=Alfama\n| phone=+351 21 887 7056 | tollfree=\n| hours= | price=\n| lastedit=2022-05-01\n| content=A [[Mozambique]] restaurant on a \"miradouro\", viewing spot, offering a great view of the river, the Baixa area, and beyond. An elevator can bring you up and down the deep slopes, making it easily reachable from the nearby Baixa area.\n}}"
+   }
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "params": {},
+  "json": {
+   "query": "Lisbon events May 2027 festival",
+   "max_results": 5,
+   "search_depth": "basic",
+   "include_answer": true
+  },
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306663.157528,
+ "response": {
+  "query": "Lisbon events May 2027 festival",
+  "follow_up_questions": null,
+  "answer": "In May 2027, Lisbon will host IndieLisboa, an international independent film festival running from April 29 to May 9, featuring competitions, Portuguese and international indie films, and film-industry events. The festival uses multiple venues across Lisbon. Additionally, Lisbon will have the UXLx from May 11–14, focusing on designing human experiences in the age of AI, and the NFC Summit from May 27–29, a community-run event for Web3 builders and artists.",
+  "images": [],
+  "results": [
+   {
+    "url": "https://portugalonline.com/portugal/events-calendar/may-events-portugal",
+    "title": "May Events in Portugal: Festivals, Fátima & Madeira 2027",
+    "score": 0.76559335,
+    "content": "IndieLisboa is one of Lisbon’s major annual film events, dedicated to independent and emerging cinema. The official festival has already announced its 24th edition for April 29 through May 9, 2027.\n\nThe program typically includes international and Portuguese competitions, short and feature films, experimental work, children’s programming and film-industry events. Screenings take place at multiple venues across Lisbon. [...] This is a good event for travelers who want a cultural reason to spend several evenings in Lisbon without restructuring the entire daytime itinerary. Visit museums, neighborhoods and monuments during the day, then choose screenings in the evening.\n\nTickets and venues:the festival uses several Lisbon cinemas and cultural spaces. Check the daily schedule before choosing a hotel solely around one venue because individual films may screen elsewhere.\n\n## May 12–13: Fátima Anniversary Pilgrimage [...] One of the great traditional celebrations of Minho, with a major procession on May 3, flower displays, folk music, fireworks and the Feira das Cruzes.\n\n### IndieLisboa\n\nLisbon’s international independent film festival returns with competitions, Portuguese cinema, international films and special programming.\n\n### Fátima Anniversary Pilgrimage\n\nOne of the most important pilgrimage dates of the year at the Sanctuary of Fátima, commemorating the reported apparitions of May 1917.",
+    "raw_content": null,
+    "id": "1d50b7-00"
+   },
+   {
+    "url": "https://festscanner.com/en/events/portugal/2027/may",
+    "title": "Events in Portugal in May 2027 | FestScanner",
+    "score": 0.7301937,
+    "content": "### LISBON’S #1 SUNSET BOAT PARTY - 22 May\n\nLove Riot Club @ The Magic Garden 2027 w/ Special Guests TBA\n\nLove Riot Club @ The Magic Garden 2027 w/ Special Guests TBA\n\n### Love Riot Club @ The Magic Garden 2027 w/ Special Guests TBA\n\nYARD FESTIVAL 2027\n\nYARD FESTIVAL 2027\n\n### YARD FESTIVAL 2027\n\nCoala Festival Portugal 2027\n\nCoala Festival Portugal 2027\n\n### Coala Festival Portugal 2027\n\nDnB Allstars Portugal 2027\n\nDnB Allstars Portugal 2027\n\nMAY 21+2+ 2 more dates [...] ### IBERANIME SANTARÉM 2027\n\nSanguijuelas del Guadiana - Porto\n\nSanguijuelas del Guadiana - Porto\n\n### Sanguijuelas del Guadiana - Porto\n\nSanguijuelas del Guadiana - Lisboa\n\nSanguijuelas del Guadiana - Lisboa\n\n### Sanguijuelas del Guadiana - Lisboa\n\nUnderoath\n\nUnderoath\n\n### Underoath\n\nRY X\n\nRY X\n\n### RY X\n\nRY X\n\nRY X\n\n### RY X\n\nThe Interrupters Lisbon\n\nThe Interrupters Lisbon\n\n### The Interrupters Lisbon\n\nThe World of Hans Zimmer Lisbon\n\nThe World of Hans Zimmer Lisbon [...] RY X no Coliseu Porto Ageas, Porto 2027\n\nRY X no Coliseu Porto Ageas, Porto 2027 \n\nFestScanner·Portugal·Events 2027·May\n\n# Eventsin Portugal, May 2027\n\n94 events in Portugal in May 2027. Dates, venues and links to the ticket sellers, updated daily.\n\n0Events\n\n20+Ticket sources\n\n## May 2027\n\n94RY X no Coliseu Porto Ageas, Porto 2027\n\nU2\n\nU2\n\nMAY 27+1+ 1 more date\n\n### U2\n\nCalema Lisbon\n\nMAY 28+1+ 1 more date\n\n### Calema Lisbon\n\nLISBON’S #1 SUNSET BOAT PARTY - 22 May\n\nMAY 22+9+ 9 more dates",
+    "raw_content": null,
+    "id": "53f5c3-01"
+   },
+   {
+    "url": "https://www.lisbontourism.org/lisbon-festivals-events-calendar",
+    "title": "Lisbon Festivals and Events Calendar: Month-by-Month Guide",
+    "score": 0.70740473,
+    "content": "| Month | Major Event |\n---|\n| February | Carnival (Torres Vedras: Feb 4–10 in 2027) |\n| April–May | IndieLisboa independent film festival (Apr 29–May 9 in 2027) |\n| April 25 | Liberty Day — celebrations across the city |\n| May | Labour Day events |\n| June | Festas de Santos Populares (Marchas Populares, street arraiais, Santo António) |\n| July | NOS Alive (Jul 8–10 in 2027), Out Jazz, Super Bock Super Rock |\n| August | Jazz em Agosto, Out Jazz continues | [...] Independent film festival across multiple Lisbon cinemas. Portuguese and international indie films, Q&As with directors, strong local following. The next edition runs from 29 April to 9 May 2027. The festival’s ticket table lists ordinary screenings at €5 and Cinemateca screenings at €3.20; check prices for the new edition when you book. One of the better European indie film events of its size.\n\n### Lisbon Half Marathon (usually mid-March)",
+    "raw_content": null,
+    "id": "af7406-02"
+   },
+   {
+    "url": "https://www.gaytravel4u.com/event/san-antonio-festival-lisbon",
+    "title": "Santo Antonio Festival Lisbon 2027",
+    "score": 0.5895392,
+    "content": "> \n> The highlight of the Santo Antonio Festival is the main procession where locals dress in stunning and elaborate costumes as they make their way along the Avenida da Liberdade. But this is no holy procession, this is a display that would rival carnival in Rio!\n> \n> For the best views of the parade head to the historic streets of Alfama, Bica, Bairro Alto, Castelo, and Madragoa.\n> [...] > \n> Historically, the event was known as “Festas dos Santos Populares,” meaning “Feasts of the Popular Saints,” but over time it has become more about street parties and a celebration of the city rather than religion.\n> \n> ### Basil & Sardines\n> \n> Events kick off in the early afternoon with many venues serving grilled sardines while folk music fills the vibrant and colorful streets of the city.\n> [...] ● gay cruising club + men's fetish & sex shop ● Bar with drinks & snacks. Play area with cruising zone, sling, cabins, glory holes, dark room. Lockers, condoms, lube, douche.\n\nMon – Thurs: 17h-02h Fri & Sat: 17h-03h Sun: 17h-02h\n\nBook with confidence. Get the best Prices from our partner Booking.com  \nWe have chosen hotels in Lisbon that keep you close to all the shops,restaurants & bars\n\nVideo Highlights of Santo Antonio Festival Lisbon",
+    "raw_content": null,
+    "id": "e0ff64-03"
+   },
+   {
+    "url": "https://www.femaleswitch.com/startup-events/tpost/must-attend-startup-events-lisbon",
+    "title": "Must Attend Startup Events in Lisbon, Portugal 2026–2027",
+    "score": 0.58118427,
+    "content": "If your customers are municipalities, this is where Portuguese city councils come to buy. Book meetings before the fair opens.\n\n### UXLx: 11–14 May 2027\n\nFour days on designing human experiences in the age of AI. Useful for founders who design their own product.\n\n### NFC Summit: 27–29 May 2027\n\nA community-run crowd of Web3 builders and artists at the city's startup campus.\n\n### Lisbon AI Summit: 1 June 2027",
+    "raw_content": null,
+    "id": "2efbd7-04"
+   }
+  ],
+  "response_time": 2.05,
+  "request_id": "66a98f1d-bc40-4923-89d3-8a1b81ca34d9"
+ }
+}

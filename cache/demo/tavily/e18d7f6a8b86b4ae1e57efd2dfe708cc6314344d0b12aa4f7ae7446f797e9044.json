@@ -1,0 +1,34 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "https://api.tavily.com/search",
+  "params": {},
+  "json": {
+   "query": "FlixBus bus Helsinki to Lisbon price",
+   "max_results": 1,
+   "search_depth": "basic",
+   "include_answer": true
+  },
+  "data": null,
+  "response": "json"
+ },
+ "saved_at": 1796306516.5672004,
+ "response": {
+  "query": "FlixBus bus Helsinki to Lisbon price",
+  "follow_up_questions": null,
+  "answer": "The sources provide three FlixBus bus routes from Helsinki to Lisbon with different departure times, durations, and prices. The first route departs Helsinki at 19:30 from Helsinki, Harbor Terminal 2, takes 70:30 hours with 3 transfers, and arrives in Lisbon at 18:00 at Lisbon (Oriente) for a price of EUR 218. The second route departs Helsinki at 14:55 from Helsinki, Bus Station (Kamppi), takes 74:50 hours with 3 transfers, and arrives in Lisbon at 17:45 at Lisbon (Zoological Garden) for a price of EUR 209. The third route departs Helsinki at 14:55 from Helsinki, Bus Station (Kamppi), takes 81:25 hours with 3 transfers, and arrives in Lisbon at 00:20 at Lisbon Sete Rios (Terminal) for a price of EUR 215.",
+  "images": [],
+  "results": [
+   {
+    "url": "https://sharrybus.com/bus/helsinki/lisbon",
+    "title": "Bus Helsinki Lisbon: buy ticket and pay later | Sharry",
+    "content": "| Payment | Departure | Duration | Arrival | Carrier | Price |\n ---  ---  --- |\n| Pay online  E-ticket | 19:30    Helsinki  Helsinki, Harbor Terminal 2 | 70:30  3 transfers | 18:00    Lisbon  Lisbon (Oriente) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  218 | [...] | Pay online  E-ticket | 14:55    Helsinki  Helsinki, Bus Station (Kamppi) | 74:50  3 transfers | 17:45    Lisbon  Lisbon (Zoological Garden) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  209 | [...] | Pay online  E-ticket | 14:55    Helsinki  Helsinki, Bus Station (Kamppi) | 81:25  3 transfers | 00:20    Lisbon  Lisbon Sete Rios (Terminal) | FlixBus  busarrowRightbusarrowRightbusarrowRightbus  FlixBusFlixBusFlixBusFlixBus  busarrowRightbusarrowRightbusarrowRightbus | EUR  215 |",
+    "score": 0.7851439,
+    "raw_content": null,
+    "id": "57f53c-00"
+   }
+  ],
+  "response_time": 2.66,
+  "request_id": "81381923-fba2-4052-a4e6-f65d3f955408"
+ }
+}
