@@ -237,6 +237,51 @@ def test_confirmation_ignores_coordinate_noise_and_interest_order():
     assert results[1] is None
 
 
+QWEN_SUMMARY = ("Here's the trip brief, please confirm:\n- **Destination:** Lisbon, Portugal\n"
+                "- **Dates:** 10–14 May 2027 (5 days and 4 nights)\n- **Origin:** Helsinki, Finland\n"
+                "- **Travellers:** 2 adults\n- **Budget:** mid, ~2,500 EUR total\n\nDoes this look right?")
+
+
+def _first_save_after(text, args, author="concierge", said_in="turn-0"):
+    """The first save_trip_brief call of turn-1, after `author` wrote `text` in invocation `said_in`."""
+    from types import SimpleNamespace
+    from travel_planner.agents.concierge import require_confirmation
+
+    def event(inv, who, words):
+        return SimpleNamespace(invocation_id=inv, author=who, content=SimpleNamespace(parts=[SimpleNamespace(text=words)]))
+    events = [event("turn-0", "user", "We fly from Helsinki, 10-14 May."), event(said_in, author, text),
+              event("turn-1", "user", "Yes, go ahead.")]
+    ctx = SimpleNamespace(state={}, invocation_id="turn-1", session=SimpleNamespace(events=events))
+    return require_confirmation(SimpleNamespace(name="save_trip_brief"), args, ctx)
+
+
+def test_a_summary_the_concierge_wrote_itself_counts_as_the_confirmation():
+    """Qwen3.8-27B writes the summary first and calls save_trip_brief only after the user's "yes": asking again
+    made every user confirm twice."""
+    args = {**FUTURE, "total_budget_eur": 2500}
+    assert _first_save_after(QWEN_SUMMARY, args) is None
+    assert _first_save_after(QWEN_SUMMARY.replace("~2,500", "2500"), args) is None
+
+
+@pytest.mark.parametrize("change", [
+    {"travellers": 3}, {"start_date": "2027-05-11"}, {"end_date": "2027-05-15"}, {"origin": "Tampere"},
+    {"destination": "Porto"}, {"total_budget_eur": 2000},
+])
+def test_a_summary_that_differs_from_the_saved_brief_still_needs_confirmation(change):
+    args = {**FUTURE, "total_budget_eur": 2500, **change}
+    assert _first_save_after(QWEN_SUMMARY, args)["status"] == "needs_confirmation"
+
+
+def test_only_a_summary_the_user_saw_and_answered_counts():
+    args = {**FUTURE, "total_budget_eur": 2500}
+    assert _first_save_after(QWEN_SUMMARY, args, said_in="turn-1")["status"] == "needs_confirmation"  # not seen yet
+    assert _first_save_after(QWEN_SUMMARY, args, author="planning_pipeline")["status"] == "needs_confirmation"
+    no_year = QWEN_SUMMARY.replace(" 2027", "")
+    assert _first_save_after(no_year, args)["status"] == "needs_confirmation"
+    days_not_dates = QWEN_SUMMARY.replace("10–14 May 2027 (5 days", "11–14 May 2027 (10 days")
+    assert _first_save_after(days_not_dates, args)["status"] == "needs_confirmation"
+
+
 @pytest.mark.parametrize("change, field", [
     ({"start_date": "2026-11-01", "end_date": "2026-11-05"}, "start_date"),  # in the past
     ({"end_date": "2027-06-30"}, "end_date"),  # 52 days

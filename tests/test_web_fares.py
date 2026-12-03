@@ -58,3 +58,20 @@ def test_one_traveller_gets_no_per_person_note():
     data, _ = _run({"outbound": [{**BUS, "fare_per_person_eur": 30}], "return": []}, travellers=1)
     assert data["outbound"][0]["price_eur"] == 30.0
     assert "per person" not in data["outbound"][0]["details"]
+
+
+def test_an_answer_wrapped_in_its_own_first_field_is_unwrapped_before_pricing():
+    """A live Qwen3.8-27B run for Riga wrapped the whole answer in "outbound", so no fare was priced and the
+    per-person field reached the plan, which then failed the schema."""
+    from travel_planner.agents._common import unwrap, unwrap_output
+    answer = {"outbound": [{**BUS, "fare_per_person_eur": 12.48}], "return": [{**BUS}], "fallback_links": [],
+              "notes": "ok"}
+    state = {"trip_brief": {"travellers": 2},
+             "ground_options": "```json\n" + json.dumps({"outbound": [answer]}) + "\n```"}
+    unwrap_output("ground_options")(SimpleNamespace(state=state))
+    price_web_fares(SimpleNamespace(state=state))
+    data, problems = check_output("ground_options", state["ground_options"])
+    assert not problems and data["notes"] == "ok" and len(data["return"]) == 1
+    assert data["outbound"][0]["price_eur"] == 24.96 and "fare_per_person_eur" not in data["outbound"][0]
+    plain = {"outbound": [BUS], "return": []}
+    assert unwrap(plain) is plain  # a normal answer (its options have no "outbound" field) is left alone

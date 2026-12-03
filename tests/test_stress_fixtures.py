@@ -97,6 +97,20 @@ def test_recommended_option_prefers_the_day_keeping_flight():
     assert best["depart"].endswith("18:55")
 
 
+def test_an_option_without_an_arrival_time_is_never_recommended():
+    # a live Qwen Tokyo run: the ground searcher wrote an "option" it called impractical (no arrival, 0 minutes),
+    # and the code check told the writer for four rounds to swap the flight for it
+    from travel_planner.agents.review_checks import recommended_option, usable_options
+    brief = {"start_date": "2027-04-05", "end_date": "2027-04-11", "travellers": 2, "budget_tier": "high"}
+    flight = {"mode": "flight", "operator": "Finnair", "depart": "2027-04-05T15:55", "arrive": "2027-04-06T10:40",
+              "duration_min": 825, "price_eur": 1075.0}
+    rail = {"mode": "train", "operator": "Russian Railways (Trans-Siberian) + ferry", "depart": "2027-04-05T07:00",
+            "arrive": None, "duration_min": 0, "price_eur": 416.0}
+    summary = {"outbound": [rail, flight]}
+    assert usable_options(summary, "outbound", brief) == [flight]
+    assert recommended_option(summary, "outbound", brief) is flight
+
+
 def test_unknown_fares_are_not_counted_silently():
     from travel_planner.agents.guide_writer import render_cost, travel_warnings
     from travel_planner.agents.review_checks import plan_cost

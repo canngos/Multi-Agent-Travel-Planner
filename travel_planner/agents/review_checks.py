@@ -772,11 +772,15 @@ def _fmt_option(o: dict, when: str) -> str:
 
 def usable_options(summary: dict, leg: str, brief: dict) -> list[dict]:
     """The leg's options in the transport summary that the travellers can take: a mode they accept, and arriving
-    at (or leaving from) the destination, not an airport far away. Each option once."""
+    at (or leaving from) the destination, not an airport far away, at a known time. Each option once.
+
+    An option without an arrival time cannot be planned or compared: with no arrival it loses no trip time and
+    looks best (a live Qwen run ranked a Trans-Siberian "option" its own searcher called impractical, with no
+    arrival and 0 minutes, above every flight to Tokyo)."""
     avoid = set(brief.get("avoid_modes") or [])
     found = {}
     for d in _dicts(summary.get(leg) if isinstance(summary.get(leg), (dict, list)) else []):
-        if not (d.get("operator") and d.get("depart") and d.get("mode")) or d.get("mode") in avoid:
+        if not (d.get("operator") and d.get("depart") and d.get("arrive") and d.get("mode")) or d.get("mode") in avoid:
             continue
         if far_airport(d, leg, brief.get("destination_lat"), brief.get("destination_lon")):
             continue
