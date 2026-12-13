@@ -21,3 +21,6 @@ output/
 
 # graphify knowledge-graph output
 graphify-out/
+
+# Final report is submitted separately
+docs/Final project report.docx
